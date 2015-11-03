@@ -3,10 +3,21 @@ Welcome to the ifcb-analysis wiki!
 Requirements:
 
 * MATLAB
+* MATLAB Image Processing Toolbox
+* MATLAB Neural Network Toolbox
+* MATLAB Statistics Toolbox
+* MATLAB Curve Fitting Toolbox
 * The DIPUM toolbox (which can be purchased [here](http://www.imageprocessingplace.com/DIPUM_Toolbox_2/DIPUM_Toolbox_2.htm))
+
+Plus optional but highly recommended:
+* MATLAB Parallel Computing Toolbox
 
 How to get the code:
 
 * [[Get code using GitHub Desktop for Windows or Mac]]
 * [[Get code using TortoiseGit for Windows]]
 * [[Get code using git command-line tools for Linux or Mac]]
+
+How use the code:
+
+* [[Blob extraction, feature extraction, and classifier application]]
