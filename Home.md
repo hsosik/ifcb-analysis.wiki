@@ -1,6 +1,6 @@
-Welcome to the ifcb-analysis wiki!
+##  Welcome to the ifcb-analysis wiki!
 
-Requirements:
+##  Requirements:
 
 * MATLAB
 * MATLAB Image Processing Toolbox
@@ -12,12 +12,12 @@ Requirements:
 Plus optional but highly recommended:
 * MATLAB Parallel Computing Toolbox
 
-How to get the code:
+## How to get the code:
 
 * [[Get code using GitHub Desktop for Windows or Mac]]
 * [[Get code using TortoiseGit for Windows]]
 * [[Get code using git command-line tools for Linux or Mac]]
 
-How use the code:
-
-* [[Blob extraction, feature extraction, and classifier application]]
+## How use the code:
+* [[Flow chart for IFCB data processing]] 
+* [[Instructions for Blob extraction, feature extraction, and classifier application]]
