@@ -19,5 +19,5 @@ Plus optional but highly recommended:
 * [[Get code using git command-line tools for Linux or Mac]]
 
 ## How use the code:
-* [[Flow chart for IFCB data processing]] 
+* [Flow chart for IFCB data processing](https://beagle.whoi.edu/redmine/attachments/download/1724/IFCB_proc_flowchart_2014.pdf)
 * [[Instructions for Blob extraction, feature extraction, and classifier application]]
