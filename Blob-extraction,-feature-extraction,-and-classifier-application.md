@@ -43,7 +43,7 @@ The function start_blob_batch_user_training.m takes three input variables:
 
 See example call by typing help at command line:
 
- >> help start_blob_batch_user_training
+ &gt&gt help start_blob_batch_user_training
 
 ## Instructions for feature extraction
 
