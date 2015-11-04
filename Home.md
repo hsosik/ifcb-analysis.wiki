@@ -20,10 +20,8 @@ Plus optional but highly recommended:
 
 ## How use the code:
 * [Flow chart for IFCB data processing](https://beagle.whoi.edu/redmine/attachments/download/1724/IFCB_proc_flowchart_2014.pdf)
-* [[Overview for blob extraction, feature extraction, and classifier application]]
-[baz](./Foo-Bar#baz) 
+* [Overview](./Blob-extraction,-feature-extraction,-and-classifier-application#Overview)
 * [Access to test data and products](./Blob-extraction,-feature-extraction,-and-classifier-application#access-to-test-data-and-products)
-* [[Access to test data and products]]
-* [[Instructions for blob extraction]]
+* [Instructions for blob extraction](./Blob-extraction,-feature-extraction,-and-classifier-application#blob-extraction)
 * [[Instructions for feature extraction]]
 * [[Instructions for classifier application]]
