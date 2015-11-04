@@ -22,6 +22,6 @@ Plus optional but highly recommended:
 * [Flow chart for IFCB data processing](https://beagle.whoi.edu/redmine/attachments/download/1724/IFCB_proc_flowchart_2014.pdf)
 * [Overview](./Blob-extraction,-feature-extraction,-and-classifier-application#Overview)
 * [Access to test data and products](./Blob-extraction,-feature-extraction,-and-classifier-application#access-to-test-data-and-products)
-* [Instructions for blob extraction](./Blob-extraction,-feature-extraction,-and-classifier-application#blob-extraction)
+* [Instructions for blob extraction](./Blob-extraction,-feature-extraction,-and-classifier-application#instructions-for-blob-extraction)
 * [[Instructions for feature extraction]]
 * [[Instructions for classifier application]]
