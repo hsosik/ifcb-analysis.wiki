@@ -23,5 +23,5 @@ Plus optional but highly recommended:
 * [Overview](./Blob-extraction,-feature-extraction,-and-classifier-application#Overview)
 * [Access to test data and products](./Blob-extraction,-feature-extraction,-and-classifier-application#access-to-test-data-and-products)
 * [Instructions for blob extraction](./Blob-extraction,-feature-extraction,-and-classifier-application#instructions-for-blob-extraction)
-* [[Instructions for feature extraction]]
-* [[Instructions for classifier application]]
+* [Instructions for feature extraction](./Blob-extraction,-feature-extraction,-and-classifier-application#instructions-for-feature-extraction)
+* [Instructions for classifier application](./Blob-extraction,-feature-extraction,-and-classifier-application#instructions-for-classifier-application)
