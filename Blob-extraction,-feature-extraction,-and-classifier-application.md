@@ -33,7 +33,7 @@ Blob images (B&W masks specifying location of target in image) are computed and 
 Start function where user must specify data access locations as input:
 /ifcb-analysis/feature_extraction/blob_extraction/start_blob_batch_user_training.m
 
-The function start_blob_batch_user_training.m takes three input variables: 
+The function **start_blob_batch_user_training** takes three input variables: 
 
 1. string specifying local directory for raw data, 
 
@@ -43,7 +43,7 @@ The function start_blob_batch_user_training.m takes three input variables:
 
 See example call by typing help at command line:
 
- &gt;&gt; help start_blob_batch_user_training
+ &gt;&gt; **help start_blob_batch_user_training**
 
 ## Instructions for feature extraction
 
