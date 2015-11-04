@@ -2,7 +2,9 @@
 
 This is a quick summary of current steps for IFCB image processing and classification for the case of data being accessed locally (i.e., not from IFCB Dashboard web services), and all processing and products being initiated manually via batch jobs run in MATLAB. 
 
-The major steps are 
+Prior to following the instructions below, be sure to [get the code](./#how-to-get-the-code) and add all the local clone ifcb-analysis folders to your [MATLAB search path](http://www.mathworks.com/help/matlab/matlab_env/what-is-the-matlab-search-path.html). As indicated on the [Requirements./#requirements] section, some toolboxes are necessary, and these must also be on the MATLAB search path. 
+
+The major processing steps are 
 
 1. [blob extraction](#instructions-for-blob-extraction) 
 
@@ -12,7 +14,9 @@ The major steps are
 
 These steps must be run in this order. 
 
-Prior to following the instructions below, be sure to [get the code](./#how-to-get-the-code) and add all the local clone ifcb-analysis folders to your [MATLAB search path](http://www.mathworks.com/help/matlab/matlab_env/what-is-the-matlab-search-path.html). As indicated on the [Requirements./#requirements] section, some toolboxes are necessary, and these must also be on the MATLAB search path. 
+You may also want to 
+
+1. [summarize classifier output](#summarize-random-forest-classification-results-by-class]
 
 ## Access to test data and products
 
@@ -100,4 +104,13 @@ The function **start_classify_batch_user_training** takes three inputs:
 
 This function only processes data for which features exist in the specified directory (feapath) and it will skip processing for cases where class files already exist. Hence it can be run repeatedly with no changes and, if new data is available, only it will be processed.
 
+## Summarize random forest classification results by class
 
+Once a set of classifier output files exist, they are summarized (in one mat-file) according to the number of targets identified in each class for each time point. Results are reported counting each targets winning class as the one with the highest score, and also counting only those targets whose highest score exceeds the threshold for maximum accuracy for that class (if not, the target counted as "unclassified").
+
+The function **countcells_allTBnew_user_training** takes three inputs: 
+1. string specifying location of class files with 'xxxx' replacing any 4-digit year if not fixed for data set
+1. string specifying location of raw data (*.hdr files)
+1. year or range of years to summarize.
+
+Default output is stored in 'summary_allTB.mat' in the subdirectory called 'summary' in the same location as the input class files.
