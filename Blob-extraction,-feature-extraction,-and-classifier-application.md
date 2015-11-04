@@ -42,7 +42,8 @@ The function start_blob_batch_user_training.m takes three input variables:
 3. false or true to optionally dis/enable parallel computing (default = false).
 
 See example call by typing help at command line:
->> help start_blob_batch_user_training
+
+ >> help start_blob_batch_user_training
 
 ## Instructions for feature extraction
 
