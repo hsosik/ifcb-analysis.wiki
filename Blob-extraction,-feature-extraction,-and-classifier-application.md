@@ -131,4 +131,4 @@ Default output is stored in 'summary_allTB.mat' in the subdirectory called 'summ
 
 See example call by typing help on the MATLAB command line:
 
- &gt;&gt; **countcells_allTBnew_user_training**
+ &gt;&gt; **help countcells_allTBnew_user_training**
