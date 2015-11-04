@@ -8,9 +8,11 @@ The major steps are
 
 2. [feature extraction](#instructions-for-feature-extraction)
 
-3. [classifier application](#instructions-for-classifier-application)(presumes a classifier already exists).
+3. [classifier application](#instructions-for-classifier-application) (presumes a classifier already exists).
 
 These steps must be run in this order. 
+
+Prior to following the instructions below, be sure to [get the code](./#how-to-get-the-code) and add all the local clone ifcb-analysis folders to your [MATLAB search path](http://www.mathworks.com/help/matlab/matlab_env/what-is-the-matlab-search-path.html). 
 
 ## Access to test data and products
 
