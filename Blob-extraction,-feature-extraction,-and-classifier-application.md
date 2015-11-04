@@ -4,7 +4,7 @@ This is a quick summary of current steps for IFCB image processing and classific
 
 The major steps are 
 
-1. [blob extraction](./#instructions-for-blob-extraction) 
+1. [blob extraction](#instructions-for-blob-extraction) 
 
 2. [feature extraction]()
 
