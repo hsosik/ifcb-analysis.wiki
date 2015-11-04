@@ -6,9 +6,9 @@ The major steps are
 
 1. [blob extraction](#instructions-for-blob-extraction) 
 
-2. [feature extraction]()
+2. [feature extraction]((#instructions-for-feature-extraction)
 
-3. [classifier application (presumes a classifier already exists)]().
+3. [classifier application]((#instructions-for-classifier-application)(presumes a classifier already exists).
 
 These steps must be run in this order. 
 
@@ -31,8 +31,14 @@ Blob images (B&W masks specifying location of target in image) are computed and 
 Start function where user must specify data access locations as input:
 /ifcb-analysis/feature_extraction/blob_extraction/start_blob_batch_user_training.m
 
-The function start_blob_batch_user_training.m takes three input variables: 1) string specifying local directory for raw data, 2) string specifying local directory to store the blob output, 3) false or true to optionally dis/enable parallel computing (default = false).
+The function start_blob_batch_user_training.m takes three input variables: 
+1) string specifying local directory for raw data, 
+2) string specifying local directory to store the blob output, 
+3) false or true to optionally dis/enable parallel computing (default = false).
 
 See example call by typing help at command line:
 >> help start_blob_batch_user_training
 
+## Instructions for feature extraction
+
+## Instructions for classifier application
