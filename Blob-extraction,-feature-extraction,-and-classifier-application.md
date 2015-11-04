@@ -6,9 +6,9 @@ The major steps are
 
 1. [blob extraction](#instructions-for-blob-extraction) 
 
-2. [feature extraction](#instructions-for-feature-extraction)
+1. [feature extraction](#instructions-for-feature-extraction)
 
-3. [classifier application](#instructions-for-classifier-application) (presumes a classifier already exists).
+1. [classifier application](#instructions-for-classifier-application) (presumes a classifier already exists).
 
 These steps must be run in this order. 
 
