@@ -4,7 +4,7 @@ This is a quick summary of current steps for IFCB image processing and classific
 
 The major steps are 
 
-1. [blob extraction]() 
+1. [blob extraction](#Instructions-for-blob-extraction) 
 
 2. [feature extraction]()
 
@@ -24,7 +24,7 @@ Example products and output are available here:
 
 NOTE: These links point to relatively large zip files (~1 GB).
 
-## Blob extraction
+## Instructions for blob extraction
 
 Blob images (B&W masks specifying location of target in image) are computed and stored on disk. The results are stored as png format images in zip files (one for each bin or roi file). Once the blob zip files exist, they can be accessed via web service for next steps in the processing or for manual inspection of the masks.
 
