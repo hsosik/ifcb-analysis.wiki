@@ -1,5 +1,7 @@
 ##  Welcome to the ifcb-analysis wiki!
 
+Here you will find information about analysis tools for Imaging FlowCytobot (IFCB) data. These tools including image annotation, image processing, and image classification routines written in MATLAB. 
+
 ##  Requirements:
 
 * MATLAB
