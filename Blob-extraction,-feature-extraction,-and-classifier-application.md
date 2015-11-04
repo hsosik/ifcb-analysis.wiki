@@ -50,41 +50,45 @@ See example call by typing help at the MATLAB command line:
 For each target a range of features are computed, some from the original images and some from the B&W blob images. Both image types are accessed and features are stored in local directories (currently all files for a year in one folder). Blob extraction must be completed before feature extraction. 
 
 **NOTE:** This step involves one MEX file and the version provided is compiled for 64-bit windows:
+
 /ifcb-analysis/feature_extraction/ModHausdorffDistMex.mexw64
+
 If you are using another operating system, compile the original cpp file available from here:
+
 http://www.mathworks.com/matlabcentral/fileexchange/30108-mex-modified-hausdorff-distance-for-2d-point-sets
 
 Start function where user must specify data access locations as input:
+
 /ifcb-analysis/feature_extraction/batch_features_bins/start_feature_batch_user_training.m
 
 Complete blob extraction first.
 
 The function **start_feature_batch_user_training** takes four input variables: 
 
-1) string specifying local directory for raw data
+1. string specifying local directory for raw data
 
-2) string specifying local directory to find the blob files
+2. string specifying local directory to find the blob files
 
-3) string specifying local directory to output the feature files
+3. string specifying local directory to output the feature files
 
-4) false or true to optionally dis/enable parallel computing (default = false).
+4. false or true to optionally dis/enable parallel computing (default = false).
 
 See example call by typing help at the MATLAB command line:
  &gt;&gt; **help start_feature_batch_user_training**
 
 ## Instructions for classifier application
 
-We are currently using a random forest algorithm (a supervised machine learning approach described by [Breiman](http://link.springer.com/article/10.1023%2FA%3A1010933404324). These instructions presume you have already built and evaluated a classifier (as described [here]()).
+We are currently using a random forest algorithm (a supervised machine learning approach described by [Breiman](http://link.springer.com/article/10.1023%2FA%3A1010933404324). These instructions presume you have already built and evaluated a classifier (as described [here](./make-and-evaluate-a-random-forest-classifier)).
 
 For each image target a set of features is presented to the random forest classifier (created with training set and MATLAB treebagger function) to generate classifications and associated scores. Feature extraction must be completed before classification can be done. The code will currently skip any data for which features do not exist. 
 
 Start function where user must specify data access locations and classifier to apply as input:
+
 /ifcb-analysis/classification/start_classify_batch_user_training.m
 
 Complete feature extraction first.
 
-Produce and store (and evaluate!) a random forest classifier first. See instructions here if you need to make a classifier:
-https://beagle.whoi.edu/redmine/projects/ifcb-image/wiki/Make_and_evaluate_random_forest_classifier
+Produce and store (and evaluate!) a random forest classifier first. See instructions [here](./make-and-evaluate-a-random-forest-classifier) if you need to make a classifier:
 
 The function **start_classify_batch_user_training** takes three inputs: 
 
