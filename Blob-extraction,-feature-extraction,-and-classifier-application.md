@@ -12,7 +12,7 @@ The major steps are
 
 These steps must be run in this order. 
 
-Prior to following the instructions below, be sure to [get the code](./#how-to-get-the-code) and add all the local clone ifcb-analysis folders to your [MATLAB search path](http://www.mathworks.com/help/matlab/matlab_env/what-is-the-matlab-search-path.html). 
+Prior to following the instructions below, be sure to [get the code](./#how-to-get-the-code) and add all the local clone ifcb-analysis folders to your [MATLAB search path](http://www.mathworks.com/help/matlab/matlab_env/what-is-the-matlab-search-path.html). As indicated on the [Requirements./#requirements] section, some toolboxes are necessary, and these must also be on the MATLAB search path. 
 
 ## Access to test data and products
 
@@ -41,10 +41,59 @@ The function **start_blob_batch_user_training** takes three input variables:
 
 3. false or true to optionally dis/enable parallel computing (default = false).
 
-See example call by typing help at command line:
+See example call by typing help at the MATLAB command line:
 
  &gt;&gt; **help start_blob_batch_user_training**
 
 ## Instructions for feature extraction
 
+For each target a range of features are computed, some from the original images and some from the B&W blob images. Both image types are accessed and features are stored in local directories (currently all files for a year in one folder). Blob extraction must be completed before feature extraction. 
+
+**NOTE:** This step involves one MEX file and the version provided is compiled for 64-bit windows:
+/ifcb-analysis/feature_extraction/ModHausdorffDistMex.mexw64
+If you are using another operating system, compile the original cpp file available from here:
+http://www.mathworks.com/matlabcentral/fileexchange/30108-mex-modified-hausdorff-distance-for-2d-point-sets
+
+Start function where user must specify data access locations as input:
+/ifcb-analysis/feature_extraction/batch_features_bins/start_feature_batch_user_training.m
+
+Complete blob extraction first.
+
+The function **start_feature_batch_user_training** takes four input variables: 
+
+1) string specifying local directory for raw data
+
+2) string specifying local directory to find the blob files
+
+3) string specifying local directory to output the feature files
+
+4) false or true to optionally dis/enable parallel computing (default = false).
+
+See example call by typing help at the MATLAB command line:
+ &gt;&gt; **help start_feature_batch_user_training**
+
 ## Instructions for classifier application
+
+We are currently using a random forest algorithm (a supervised machine learning approach described by [Breiman](http://link.springer.com/article/10.1023%2FA%3A1010933404324). These instructions presume you have already built and evaluated a classifier (as described [here]()).
+
+For each image target a set of features is presented to the random forest classifier (created with training set and MATLAB treebagger function) to generate classifications and associated scores. Feature extraction must be completed before classification can be done. The code will currently skip any data for which features do not exist. 
+
+Start function where user must specify data access locations and classifier to apply as input:
+/ifcb-analysis/classification/start_classify_batch_user_training.m
+
+Complete feature extraction first.
+
+Produce and store (and evaluate!) a random forest classifier first. See instructions here if you need to make a classifier:
+https://beagle.whoi.edu/redmine/projects/ifcb-image/wiki/Make_and_evaluate_random_forest_classifier
+
+The function **start_classify_batch_user_training** takes three inputs: 
+
+1. classifier file (full path)
+
+2. string specifying location of feature files
+
+3. string specifying location of output files from classification.
+
+This function only processes data for which features exist in the specified directory (feapath) and it will skip processing for cases where class files already exist. Hence it can be run repeatedly with no changes and, if new data is available, only it will be processed.
+
+
