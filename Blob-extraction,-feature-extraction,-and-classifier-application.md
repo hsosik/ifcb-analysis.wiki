@@ -46,7 +46,7 @@ The function **start_blob_batch_user_training** takes three input variables:
 
 3. false or true to optionally dis/enable parallel computing (default = false).
 
-See example call by typing help at the MATLAB command line:
+See example call by typing help on the MATLAB command line:
 
  &gt;&gt; **help start_blob_batch_user_training**
 
@@ -78,7 +78,7 @@ The function **start_feature_batch_user_training** takes four input variables:
 
 1. false or true to optionally dis/enable parallel computing (default = false).
 
-See example call by typing help at the MATLAB command line:
+See example call by typing help on the MATLAB command line:
 
  &gt;&gt; **help start_feature_batch_user_training**
 
@@ -106,7 +106,7 @@ The function **start_classify_batch_user_training** takes three inputs:
 
 This function only processes data for which features exist in the specified directory (feapath) and it will skip processing for cases where class files already exist. Hence it can be run repeatedly with no changes and, if new data is available, only it will be processed.
 
-See example call by typing help at the MATLAB command line:
+See example call by typing help on the MATLAB command line:
 
  &gt;&gt; **help start_classify_batch_user_training**
 
@@ -128,3 +128,7 @@ The function **countcells_allTBnew_user_training** takes three inputs:
 1. year or range of years to summarize
 
 Default output is stored in 'summary_allTB.mat' in the subdirectory called 'summary' in the same location as the input class files.
+
+See example call by typing help on the MATLAB command line:
+
+ &gt;&gt; **countcells_allTBnew_user_training**
