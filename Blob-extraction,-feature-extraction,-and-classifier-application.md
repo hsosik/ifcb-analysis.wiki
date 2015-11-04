@@ -26,12 +26,13 @@ NOTE: These links point to relatively large zip files (~1 GB).
 
 ## Blob extraction
 
-Blob images (B&W masks specifying location of target in image) are computed and stored on disk. (Previously, blob images were computed during the feature extraction step and not saved.) The results are stored as png format images in zip files (one for each bin or roi file). Once the blob zip files exist, they can be accessed via web service for next steps in the processing or for manual inspection of the masks.
+Blob images (B&W masks specifying location of target in image) are computed and stored on disk. The results are stored as png format images in zip files (one for each bin or roi file). Once the blob zip files exist, they can be accessed via web service for next steps in the processing or for manual inspection of the masks.
 
 Start function where user must specify data access locations as input:
 /ifcb-analysis/feature_extraction/blob_extraction/start_blob_batch_user_training.m
 
-1. The function start_blob_batch_user_training.m takes three input variables: 1) string specifying local directory for raw data, 2) string specifying local directory to store the blob output, 3) false or true to optionally dis/enable parallel computing (default = false).
+The function start_blob_batch_user_training.m takes three input variables: 1) string specifying local directory for raw data, 2) string specifying local directory to store the blob output, 3) false or true to optionally dis/enable parallel computing (default = false).
+
 See example call by typing help at command line:
 >> help start_blob_batch_user_training
-2. Check out the relevant subdirectories from the SVN repository to make sure you have all the required m-files, then make sure the local subdirs (e.g., ../trunk/webservice_tools/, etc.) are saved in the MATLAB path.
+
