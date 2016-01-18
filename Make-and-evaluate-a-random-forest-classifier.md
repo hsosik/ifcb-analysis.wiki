@@ -14,7 +14,7 @@ This system produces output files that should be stored in a centralized, shared
 
 ## Compile features for the training set
 
-Once manually annotation is complete for an adequate number of images for each class, features should be compiled to produce the training data.  
+Once manual annotation is complete for an adequate number of images for each class, features must be compiled to produce the training data. Note: this presumes standard feature files have already been produced for the data set. This step is compiling feature results for the selected training images into one matrix.  
 
 Start function where user must specify data access locations as input:
 
@@ -28,7 +28,7 @@ The function **compile_train_features_user_training** takes five input variables
 
 3. maximum number of example images to include for a class, 
 
-4. minimum number of examples images that must exist for a class to be included in the classifier, 
+4. minimum number of example images that must exist for a class to be included in the classifier, 
 
 5. cell array containing a list of any classes that should not be included (use empty cell {} if none).
 
