@@ -1,5 +1,3 @@
-# UNDER CONSTRUCTION
-
 For IFCB image classification, we currently using a random forest algorithm (a supervised machine learning approach described by [Breiman](http://link.springer.com/article/10.1023%2FA%3A1010933404324)). Because this is a supervised approach, it requires a training set of example images for each class. The classifier is constructed on the basis of "features" or properties of the images (not the images themselves). Steps for prerequisite image processing and feature extraction are described [here](./Blob-extraction,-feature-extraction,-and-classifier-application#Overview). 
 
 ## Create a training set of annotated (labeled by class) IFCB images
@@ -12,11 +10,15 @@ Start function for manual annotation of images:
 
 This system produces output files that should be stored in a centralized, shared location for everyone contributing annotations for a data set (do not produce separate files in different locations as they will be difficult to integrate later if multiple annotators are working on the same sample files). A useful convention is to save them in a folder named 'manual' located as a project or data set subfolder.
 
+**NOTE:** If you have trouble initiating startMC with your most recent configuration, try resetting with default (and then load your config from the menu and correct any errors):
+
+**startMC('default')**
+
 ## Compile features for the training set
 
 Once manual annotation is complete for an adequate number of images for each class, features must be compiled to produce the training data. Note: this presumes standard feature files have already been produced for the data set. This step is compiling feature results for the selected training images into one matrix.  
 
-Start function where user must specify data access locations as input:
+Start function where user must specify data access locations and parameters as input:
 
 /ifcb-analysis/classification/compile_train_features_user_training.m
 
@@ -37,10 +39,25 @@ See example call by typing help on the MATLAB command line:
  &gt;&gt; **help compile_train_features_user_training**
 
 
-
 ## Train (make) the classifier
 
+Once features are compiled, it is simple to construct a classifier. 
+
+Start function where user must specify data access locations and number of trees as input:
+
 /ifcb-analysis/classification/make_TreeBaggerClassifier_user_training.m
+
+The function **make_TreeBaggerClassifier_user_training** takes three input variables: 
+
+1. string specifying local directory for compiled training set (features) and classifier output, 
+
+2. string specifying name of file that contains your training features, 
+
+3. number of decision trees to include in the assemblage (forest). 
+
+See example call by typing help on the MATLAB command line:
+
+ &gt;&gt; **help make_TreeBaggerClassifier_user_training**
 
 ## Evaluate the classifier
 
