@@ -84,7 +84,7 @@ See example call by typing help on the MATLAB command line:
 
 ## Instructions for classifier application
 
-We are currently using a random forest algorithm (a supervised machine learning approach described by [Breiman](http://link.springer.com/article/10.1023%2FA%3A1010933404324). These instructions presume you have already built and evaluated a classifier (as described [here](./make-and-evaluate-a-random-forest-classifier)).
+We are currently using a random forest algorithm (a supervised machine learning approach described by [Breiman](http://link.springer.com/article/10.1023%2FA%3A1010933404324)). These instructions presume you have already built and evaluated a classifier (as described [here](./make-and-evaluate-a-random-forest-classifier)).
 
 For each image target a set of features is presented to the random forest classifier (created with training set and MATLAB treebagger function) to generate classifications and associated scores. Feature extraction must be completed before classification can be done. The code will currently skip any data for which features do not exist. 
 
