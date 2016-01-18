@@ -38,6 +38,7 @@ See example call by typing help on the MATLAB command line:
 
  &gt;&gt; **help compile_train_features_user_training**
 
+**Note:** This function uses the simplest possible approach - random selection of maxn images from all manually annotated images in each class. Once a complex data set (or long time series) is available, more complicated approaches for selection will likely provide better results. [There are other scripts in the code base for stratified random over time, for instance.]
 
 ## Train (make) the classifier
 
