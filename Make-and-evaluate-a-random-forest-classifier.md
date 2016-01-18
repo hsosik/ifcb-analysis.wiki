@@ -1,6 +1,6 @@
 # UNDER CONSTRUCTION
 
-For IFCB image classification, we currently using a random forest algorithm (a supervised machine learning approach described by [Breiman](http://link.springer.com/article/10.1023%2FA%3A1010933404324)). Because this is a supervised approach, it requires a training set of example images for each class. The classifier is constructed on the basis of "features" or properties of the images (not the images themselves). Steps for prerequisite image processing and feature extraction are described [here](). 
+For IFCB image classification, we currently using a random forest algorithm (a supervised machine learning approach described by [Breiman](http://link.springer.com/article/10.1023%2FA%3A1010933404324)). Because this is a supervised approach, it requires a training set of example images for each class. The classifier is constructed on the basis of "features" or properties of the images (not the images themselves). Steps for prerequisite image processing and feature extraction are described [here](./Blob-extraction,-feature-extraction,-and-classifier-application#Overview). 
 
 ## Create a training set of annotated (labeled by class) IFCB images
 
