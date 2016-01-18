@@ -2,7 +2,7 @@
 
 This is a quick summary of current steps for IFCB image processing and classification for the case of data being accessed locally (i.e., not from IFCB Dashboard web services), and all processing and products being initiated manually via batch jobs run in MATLAB. 
 
-Prior to following the instructions below, be sure to [get the code](./#how-to-get-the-code) and add all the local clone ifcb-analysis folders to your [MATLAB search path](http://www.mathworks.com/help/matlab/matlab_env/what-is-the-matlab-search-path.html). As indicated on the [Requirements./#requirements] section, some toolboxes are necessary, and these must also be on the MATLAB search path. 
+Prior to following the instructions below, be sure to [get the code](./#how-to-get-the-code) and add all the local clone ifcb-analysis folders to your [MATLAB search path](http://www.mathworks.com/help/matlab/matlab_env/what-is-the-matlab-search-path.html). As indicated in the [requirements](./#requirements) section, some toolboxes are necessary, and these must also be on the MATLAB search path. 
 
 The major processing steps are 
 
