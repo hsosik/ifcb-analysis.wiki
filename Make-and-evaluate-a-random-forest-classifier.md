@@ -4,17 +4,39 @@ For IFCB image classification, we currently using a random forest algorithm (a s
 
 ## Create a training set of annotated (labeled by class) IFCB images
 
-Manual identification of images into desired classes can be done with the "Manual Classify" interface developed in the Sosik laboratory. A tutorial for its use will be forthcoming; in the meantime, please contact us for instructions to get started; send email to hsosik@whoi.edu. If you have cloned the whole ifcb-analysis repository, you can start using the interface. 
+Manual identification of images into desired classes can be done with the "Manual Classify" interface developed in the Sosik laboratory. A tutorial for its use will be forthcoming; in the meantime, please contact us for instructions to get started; send email to hsosik@whoi.edu. If the whole ifcb-analysis repository has been cloned locally, manual classify interface should be ready to use. 
 
 Start function for manual annotation of images:
 
 /ifcb-analysis/manualclassify/startMC.m
 
-This system produces output files that should be stored in a centralized, shared location for everyone contributing annotations for you data set. A useful convention is to save them in a folder named 'manual' located as a project or data set subfolder.
+This system produces output files that should be stored in a centralized, shared location for everyone contributing annotations for a data set (do not produce separate files in different locations as they will be difficult to integrate later if multiple annotators are working on the same sample files). A useful convention is to save them in a folder named 'manual' located as a project or data set subfolder.
 
 ## Compile features for the training set
 
+Once manually annotation is complete for an adequate number of images for each class, features should be compiled to produce the training data.  
+
+Start function where user must specify data access locations as input:
+
 /ifcb-analysis/classification/compile_train_features_user_training.m
+
+The function **compile_train_features_user_training** takes five input variables: 
+
+1. string specifying local directory for manual annotation results from Manual Classify, 
+
+2. string specifying local directory to access feature files, 
+
+3. maximum number of example images to include for a class, 
+
+4. minimum number of examples images that must exist for a class to be included in the classifier, 
+
+5. cell array containing a list of any classes that should not be included (use empty cell {} if none).
+
+See example call by typing help on the MATLAB command line:
+
+ &gt;&gt; **help compile_train_features_user_training**
+
+
 
 ## Train (make) the classifier
 
