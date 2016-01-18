@@ -59,6 +59,18 @@ See example call by typing help on the MATLAB command line:
 
  &gt;&gt; **help make_TreeBaggerClassifier_user_training**
 
+**Note:** Construct enough trees to ensure that the "out-of-bag" error rate is approaching the asymptotic value (see Figure 1 produced by classifier_oob_analysis described below). But avoid more than needed to avoid excessively large classifier files on disk and unnecessarily slow application to unknowns.
+
 ## Evaluate the classifier
 
+At the end of making you classifier with make_TreeBaggerClassifier_user_training.m, a series of evaluation graphs and statistics are displayed. Those can be recreated at any time by running this function:
+
 /ifcb-analysis/classification/classifier_oob_analysis.m
+
+The function **classifier_oob_analysis** takes one input variable: 
+
+1. string specifying complete location of classifier (directory and filename)
+
+See example call by typing help on the MATLAB command line:
+
+ &gt;&gt; **help classifier_oob_analysis**
