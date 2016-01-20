@@ -22,7 +22,7 @@ Start function where user must specify data access locations and parameters as i
 
 /ifcb-analysis/classification/compile_train_features_user_training.m
 
-The function **compile_train_features_user_training** takes five input variables: 
+The function **compile_train_features_user_training** takes four to six input variables: 
 
 1. string specifying local directory for manual annotation results from Manual Classify, 
 
@@ -32,13 +32,17 @@ The function **compile_train_features_user_training** takes five input variables
 
 4. minimum number of example images that must exist for a class to be included in the classifier, 
 
-5. cell array containing a list of any classes that should not be included (use empty cell {} if none).
+5. (optional) cell array containing a list of any classes that should not be included (use empty cell {} if none and case where class grouping option is used),
+
+6. (optional) nested cell array containing list of any sets of classes that should be grouped together for the purposes of automated classification.
 
 See example call by typing help on the MATLAB command line:
 
  &gt;&gt; **help compile_train_features_user_training**
 
 **Note:** This function uses the simplest possible approach - random selection of maxn images from all manually annotated images in each class. Once a complex data set (or long time series) is available, more complicated approaches for selection will likely provide better results. [There are other scripts in the code base for stratified random over time, for instance.]
+
+**Note:** If any classes are grouped, the resulting new (grouped) class label must be added to the list of classes to display in Manual Classify if there is a need to display results starting from classifier output, including the grouped class (otherwise images in the group class will be diverted to the default class for display). 
 
 ## Train (make) the classifier
 
