@@ -90,7 +90,7 @@ For each image target a set of features is presented to the random forest classi
 
 Start function where user must specify data access locations and classifier to apply as input:
 
-/ifcb-analysis/classification/start_classify_batch_user_training.m
+/ifcb-analysis/classification/batch_classification/start_classify_batch_user_training.m
 
 Complete feature extraction first.
 
@@ -117,7 +117,7 @@ Once a set of classifier output files exist, they are summarized (in one mat-fil
 
 Start function where user must specify data access locations as input:
 
-/ifcb-analysis/analyze_by_class/countcells_allTBnew_user_training.m
+/ifcb-analysis/classification/countcells_allTBnew_user_training.m
 
 The function **countcells_allTBnew_user_training** takes three inputs: 
 
