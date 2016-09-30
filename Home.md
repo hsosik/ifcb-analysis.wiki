@@ -28,3 +28,4 @@ Plus optional but highly recommended:
 * [Instructions for feature extraction](./Blob-extraction,-feature-extraction,-and-classifier-application#instructions-for-feature-extraction)
 * [Instructions for classifier application](./Blob-extraction,-feature-extraction,-and-classifier-application#instructions-for-classifier-application)
 * [[Make and evaluate a random forest classifier]]
+*[[Instructions for manual annotation of images]]
