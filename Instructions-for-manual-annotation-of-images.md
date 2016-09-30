@@ -13,4 +13,4 @@ Assume there will be more than one user of an IFCB data set or time series. Even
 1. Open MATLAB and type startMC on the command line.
 ![note1boring](https://cloud.githubusercontent.com/assets/14059636/19000397/50eb2baa-8710-11e6-94da-29f8babcab3b.png)
 1. A small window will open with three buttons: Edit Configuration, Start Manual Classify, and Quit. Click on Edit Configuration.
-![note2](https://cloud.githubusercontent.com/assets/14059636/19000219/64a1170a-870f-11e6-9dc2-36644386ae3a.png)
+![note2boring](https://cloud.githubusercontent.com/assets/14059636/19000434/93227fa0-8710-11e6-820d-78d066b796f9.png)
