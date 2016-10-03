@@ -1,4 +1,4 @@
-##[[Instructions for manual annotation of images#Summary:|Summary:]]
+##[[Advice to users|Advice to users]]
 
 ## **Summary:**
 
