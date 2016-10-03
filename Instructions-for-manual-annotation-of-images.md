@@ -90,7 +90,14 @@ Browse to select the location where your manual files are or will be stored. Ide
 Once files are selected, they should appear with their corresponding paths in the green panel on the right of the side window under Manual result files and Image files. When all of the paths are correct all of the text will be black.  
 
 **Start from classifier**  
-If you have already run an automated classifier on your data, you may wish to start from those results and use manual annotation to correct any errors or further refine broad or mixed group classes. To enable this option, click the box next to **Start from classifier** and then browse to the correct **Class file path**. Note that a third box in the right hand green panel should also appear and list the corresponding class files.
+If you have already run an automated classifier on your data, you may wish to start from those results and use manual annotation to correct any errors or further refine broad or mixed group classes. To enable this option, click the box next to **Start from classifier** and then browse to the correct **Class file path**. Note that a third box in the right hand green panel should also appear and list the corresponding class files.  
+
+##Creating or loading a **Category List**  
+In the peach panel, you need to create or load an existing class list. It is advisable to use the _same list within one lab group_ and share the list and alert others if you are adding to the list. Once your list is established, always add to the end of it, not to the beginning or the middle.  
+
+**Load/Edit**  
+This button will open a window where you can either type in a new class list or load one from a file.  
+After your list is loaded, you need to select categories to view, indicated by blue highlighting (default is all categories selected). De-select individual categories using Ctrl+click. Or, uncheck highlight all and select individual categories using Ctrl+click. At least one category must be highlighted to proceed with manual classification.
 
 ## Start Manual Classify
 
