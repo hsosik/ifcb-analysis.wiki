@@ -136,7 +136,7 @@ Now annotations can begin. The best way to become efficient at annotations using
 * Click on 1 or more images that you wish to assign to the destination class. You may click anywhere within a ROI box to include it. When you are done selecting, press the Enter key to store the results. Little red numbers corresponding to the destination class will appear in the location of every click.
 * If desired, choose a new destination class and repeat the previous step.   
 * To advance to a new screen, press the Enter key twice in a row (once to record any image clicks, and the second time to advance). There may or may not be more pages of images in the current class. If not, then the next class will be displayed. 
-* To return to a previous screen, press the left arrow (<--) key followed by the Enter key. 
+* To return to a previous screen, press the left arrow (**&larr;**) key followed by the Enter key. 
 Either way, it is when you advance to the next class or switch categories by any function that the clicked images with red numbers will move to their respective destination categories. This information is saved in the manual result file every time you switch which class you are viewing.  
 * If you return to the previous class, you will see that those images are no longer present. The remaining images will also reposition to fill the blank spaces.  
 * After a ROI is annotated, but before advancing to the next page, you can change an annotation by selecting a different destination class and clicking on the same ROI again. While both red numbers will still be displayed, the most recent annotation trumps previous annotations  
