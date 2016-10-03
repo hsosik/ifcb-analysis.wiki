@@ -109,7 +109,7 @@ Now annotations can begin. The best way to become efficient at annotations using
 **Class = Category**  
 
 **Important features of Manual Classify:**  
--Class list in red along the left (and possibly right) of the screen. Use this to select the destination class when annotating images.  
+* Class list in red along the left (and possibly right) of the screen. Use this to select the destination class when annotating images.  
 * Name of the current class and file in red at the top of the screen.  
 * Images in the current class displayed in the middle of the screen.  
 * Menu options in the upper left of the screen. 
