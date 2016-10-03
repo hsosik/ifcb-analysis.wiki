@@ -38,4 +38,5 @@ This feature is most useful if viewing very large or small images, and especiall
 **Show**  
 This is a drop down menu for defining a size range of images to view.  
 If **All** is selected, all images will be displayed.  
-If **Larger** or **Smaller** is selected, boxes will appear to define the size threshold. This feature is most useful if you are only interested in analyzing certain classes that you know are always above or below a size threshold. Good record keeping is important for further analysis of any data files annotated with size thresholds in place. 
+If **Larger** or **Smaller** is selected, boxes will appear to define the size threshold. This feature is most useful if you are only interested in analyzing certain classes that you know are always above or below a size threshold. Good record keeping is important for further analysis of any data files annotated with size thresholds in place.  
+>Hint: You can always complete annotations with a size threshold enabled and then do a complete review, and make any additional missed annotations, on a second round with the threshold disabled. 
