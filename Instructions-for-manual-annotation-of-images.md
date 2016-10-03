@@ -73,4 +73,11 @@ Browse to select the location where your manual files are or will be stored. Ide
 >Hint: You may also type or copy/paste a drive location directly in the text box.  
 
 **File selection**  
-1. Choose a file selection mode. Pick either **Select ROI files** (use this option if you want to choose one or more raw data files to annotate) or **Select existing manual files** (generally use this option if you want to continue working with files that are already partially annotated). 
+1. Choose a file selection mode. Pick either **Select ROI files** (use this option if you want to choose one or more raw data files to annotate) or **Select existing manual files** (generally use this option if you want to continue working with files that are already partially annotated).  
+>Note: The behavior of the Manual Classification module does not depend on which method you use to choose one or more files to annotate. Use whichever file selection mode seems most convenient.  
+
+1. Choose one or more files to annotate. Pick either check All files in chosen path or Browse to select files. The latter option opens a new window showing all files available in the selected drive location; click on one file OR use shift-click to select multiple consecutive files OR use ctrl-click to select multiple non-consecutive files. 
+>Hint: You may wish to avoid using the **All files in chosen path** option if you have a very large number of files in the same drive location. This can lead to delays in checking the status of all files during configuration stages.  
+Hint: After you select some files, you may add more to your list by clicking the button now labeled **Select more files.**
+Hint: You may clear your list of selected files at any time, by clicking **Clear all files.** 
+
