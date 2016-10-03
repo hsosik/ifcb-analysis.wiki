@@ -1,4 +1,4 @@
-##[[Advice to users|Advice to users]]
+##[[Advice to users|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#advice-to-users-1]]
 
 ## **Summary:**
 
