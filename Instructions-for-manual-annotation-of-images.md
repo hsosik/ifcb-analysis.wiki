@@ -105,14 +105,14 @@ The ManageMCconfig window will close.  Now click **Start Manual Classify.**
 Now annotations can begin. The best way to become efficient at annotations using manual classify is to try it yourself. But, here are a few important points and a description of the simplest case.
 >Note:
 **Current class** = The currently viewed class.
-**Destination class** = Class to which you are moving ROIs.
+**Destination class** = Class to which you are moving ROIs.  
 **Class = Category**  
 
 **Important features of Manual Classify:**  
--Class list in red along the left (and possibly right) of the screen. Use this to select the destination class when annotating images.
--Name of the current class and file in red at the top of the screen.
--Images in the current class displayed in the middle of the screen. 
--menu options in the upper left of the screen. 
+-Class list in red along the left (and possibly right) of the screen. Use this to select the destination class when annotating images.  
+* Name of the current class and file in red at the top of the screen.  
+* Images in the current class displayed in the middle of the screen.  
+* Menu options in the upper left of the screen. 
 
 
 ## Quit
