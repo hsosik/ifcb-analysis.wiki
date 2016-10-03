@@ -151,11 +151,11 @@ How to take advantage of “Select all”: If select all is used effectively, it
 
 For example: When viewing class “_Chaetoceros_”, you see some _Chaetoceros_, but more chains of _Thalassiosira_. _Thalassiosira_ will be your destination class.  
 
-Select _Thalassiosira_ in the list of classes (destination class).  
-Click “SELECT all page” and press “enter”.  
-Select _Chaetoceros_ in the list of classes (current class).  
-Click on all of the _Chaetoceros_ and press enter so that they remain in the current class and do not get moved to _Thalassiosira_.  
-If you want to check to see if you missed any _Chaetoceros_, jump (ctrl+J) to _Thalassiosira_ and look for mistakes. Then jump back to _Chaetoceros_ to continue viewing all classes in order.
+1. Select _Thalassiosira_ in the list of classes (destination class).  
+1. Click “SELECT all page” and press “enter”.  
+1. Select _Chaetoceros_ in the list of classes (current class).  
+1. Click on all of the _Chaetoceros_ and press enter so that they remain in the current class and do not get moved to _Thalassiosira_.  
+1. If you want to check to see if you missed any _Chaetoceros_, jump (ctrl+J) to _Thalassiosira_ and look for mistakes. Then jump back to _Chaetoceros_ to continue viewing all classes in order.
 
 
 
