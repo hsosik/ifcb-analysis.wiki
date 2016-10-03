@@ -86,6 +86,7 @@ Browse to select the location where your manual files are or will be stored. Ide
  >Hint: After you select some files, you may add more to your list by clicking the button now labeled **Select more files.**  
 
  >Hint: You may clear your list of selected files at any time, by clicking **Clear all files.**  
+
 Once files are selected, they should appear with their corresponding paths in the green panel on the right of the side window under Manual result files and Image files. When all of the paths are correct all of the text will be black. 
 
 ## Start Manual Classify
