@@ -1,5 +1,9 @@
 ## **Summary:**
 
+Manual annotation allows one or more people to specify class labels (e.g., taxonomic names or other identifying strings) and then identify images that belong in each class. This can be used for class-specific data analysis (such as producing a time series of class-specific concentration or biomass) and is also necessary to produce training sets for supervised classification. 
+
+The software system described here runs in MATLAB. It enables display of a series of images from IFCB ROI files (or from a series of image files such as produced by the VPR) and produces output files that map between images and class numbers / labels. At present the output files, record only the last annotation (class label) assigned to any image, so new class assignments will overwrite any previous ones (on and image-by-image basis).
+
 Running **startMC** allows you to:  
 1) Edit the configuration file required for manual classification of ROI files from IFCB images  
 2) Manually annotate images  
