@@ -34,3 +34,8 @@ This defines the largest number of images that will be loaded at one time. For e
 
 **Image scale factor**  
 This feature is most useful if viewing very large or small images, and especially if viewing small images on a small or high resolution screen such as a laptop. This is a linear scaling factor, so values >1 show images larger than their original pixel resolution size and values <1 show them smaller. Any decimal value >0 is acceptable (though if you choose a very large number, some images may be only partially displayed if the scaled version is larger than the pixels available).  
+
+**Show**  
+This is a drop down menu for defining a size range of images to view.  
+If **All** is selected, all images will be displayed.  
+If **Larger** or **Smaller** is selected, boxes will appear to define the size threshold. This feature is most useful if you are only interested in analyzing certain classes that you know are always above or below a size threshold. Good record keeping is important for further analysis of any data files annotated with size thresholds in place. 
