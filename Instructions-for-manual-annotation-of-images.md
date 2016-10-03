@@ -114,27 +114,30 @@ After your list is loaded, you need to select categories to view, indicated by h
 **Return to StartMC Panel**
 Use the File pull down menu to save your configuration file and click the **Return** button (or select Quit from the File menu).   
 
-The configuration editor window will close.  Now click **Start Manual Classify** from the start panel.  
+The configuration editor window will close.  Now click **Start Manual Classify** from the startMC panel.  
 
 ## **Manual Annotation**  
 Now annotations can begin. The best way to become efficient at annotations using manual classify is to try it yourself. But, here are a few important points and a description of the simplest case.
 >Note:
-**Current class** = The currently viewed class.
-**Destination class** = Class to which you are moving ROIs.  
-**Class = Category**  
+**Current class** = The currently viewed class. The class label is displayed in red text across the top of the image mosaic. 
+**Destination class** = Class to which you are moving ROIs. This is the selected class in the numbered category list along the left side of the screen (and continues onto the right side if your list is longer than **max in left category list** as set in the configuration). 
+**Class = Category** (used interchangeably)  
 
 **Important features of Manual Classify:**  
-* Class list in red along the left (and possibly right) of the screen. Use this to select the destination class when annotating images.  
+* Your entire class list appears in red along the left (and possibly right) of the screen. Use this to select the destination class when annotating images. If your list is long enough, the box will appear with a scroll bar.   
 * Name of the current class and file in red at the top of the screen.  
-* Images in the current class displayed in the middle of the screen.  
-* Menu options in the upper left of the screen.  
+* Images in the current class are displayed within the central axes (and show up on more than one screen if necessary).  
+* Menu options appear along the upper left of the screen.  
 
 ![manual classify screen edited](https://cloud.githubusercontent.com/assets/14059636/19049530/d6706b5e-8978-11e6-96f6-31cff5bca309.PNG)  
 
 **Basic operation of Manual Classify:**  
-* Select a destination class by clicking on a class other than the current class. It will be highlighted blue.  
-* Click on 1 or more images and then press “enter”. Little red numbers corresponding to the destination class will appear in the location of every click.  
-* Press enter again. There may or may not be more pages of images in the current class. Either way, it is when you advance to the next class or switch categories by any function that the clicked images with red numbers will move to their respective destination categories. This information is saved in the manual result file every time you switch which class you are viewing.  
+* Select a destination class by clicking on a class within the list. The selected call will be highlighted blue.  
+* Click on 1 or more images that you wish to assign to the destination class. You may click anywhere within a ROI box to include it. When you are done selecting, press the Enter key to store the results. Little red numbers corresponding to the destination class will appear in the location of every click.
+* If desired, choose a new destination class and repeat the previous step.   
+* To advance to a new screen, press the Enter key twice in a row (once to record any image clicks, and the second time to advance). There may or may not be more pages of images in the current class. If not, then the next class will be displayed. 
+* To return to a previous screen, press the left arrow (<--) key followed by the Enter key. 
+Either way, it is when you advance to the next class or switch categories by any function that the clicked images with red numbers will move to their respective destination categories. This information is saved in the manual result file every time you switch which class you are viewing.  
 * If you return to the previous class, you will see that those images are no longer present. The remaining images will also reposition to fill the blank spaces.  
 * After a ROI is annotated, but before advancing to the next page, you can change an annotation by selecting a different destination class and clicking on the same ROI again. While both red numbers will still be displayed, the most recent annotation trumps previous annotations  
 >Note: there is an example of this in the “select all” section.  
