@@ -38,15 +38,21 @@ These instructions assume a blank slate in the configuration editor (default con
 Check this option to display images within each class by size (images with largest y-dimension will be shown first). Otherwise images will be displayed in the order in which they were acquired (lowest ROI number first).
 
 **Images in a set**  
-This defines the largest number of images that will be loaded at one time. For example, if there are 1200 images in one class, or you are viewing an un-classified file of 1200 images, and **Images in a set = 200,** the annotation software will load the images in six sets of 200. This can be helpful for reducing loading time, or jumping to the middle of a large class. 100-200 typically works well, but any value is acceptable. Choose a very large number (e.g., 20000) if you want all images in a class to load at once.
+This defines the largest number of images that will be loaded at one time. 
+> For example, if there are 1200 images in one class, or you are viewing an un-classified file of 1200 images, and **Images in a set = 200,** the annotation software will load the images in six sets of 200. This can be helpful for reducing loading time, or jumping to the middle of a large class. 100-200 typically works well, but any value is acceptable. 
+***
+> Choose a very large number (e.g., 20000) if you want all images in a class to load at once.
 
 **Image scale factor**  
-This feature is most useful if viewing very large or small images, and especially if viewing small images on a small or high resolution screen such as a laptop. This is a linear scaling factor, so values >1 show images larger than their original pixel resolution size and values <1 show them smaller. Any decimal value >0 is acceptable (though if you choose a very large number, some images may be only partially displayed if the scaled version is larger than the pixels available).  
+This feature is most useful if viewing very large or small images, and especially if viewing small images on a small or high resolution screen such as a laptop. 
+> This is a linear scaling factor, so values >1 show images larger than their original pixel resolution size and values <1 show them smaller. Any decimal value >0 is acceptable (though if you choose a very large number, some images may be only partially displayed if the scaled version is larger than the pixels available).  
 
 **Show**  
 This is a drop down menu for defining a size range of images to view.  
 If **All** is selected, all images will be displayed.  
-If **Larger** or **Smaller** is selected, boxes will appear to define the size threshold. This feature is most useful if you are only interested in analyzing certain classes that you know are always above or below a size threshold. Good record keeping is important for further analysis of any data files annotated with size thresholds in place.  
+If **Larger** or **Smaller** is selected, boxes will appear to define the size threshold. 
+> This feature is most useful if you are only interested in analyzing certain classes that you know are always above or below a size threshold. Good record keeping is important for further analysis of any data files annotated with size thresholds in place.  
+***
 >Hint: You can always complete annotations with a size threshold enabled and then do a complete review, and make any additional missed annotations, on a second round with the threshold disabled.  
 
 **Verbose mode**  
@@ -56,7 +62,7 @@ Checking or unchecking Verbose mode does not affect the function of manual class
 The class list can extend on the left and right sides of the screen, starting in the upper left side. If the list is longer than the screen height on one side, it will be displayed with a scroll bar. Since scrolling can be inefficient, it is generally best to split long lists between the left and right sides. You may limit the number of classes displayed on the left side by setting this value. The remaining classes in your list will then be displayed on the right. The number of classes that fit in a pane without scrolling depends on screen size and resolution and **font size** setting.
 
 **List font size**  
-Set the point size of the text in the class list panes. Usually the default (8) works well.  
+Set the point size of the text in the class list panes. The default value (8) usually works well.  
 
 **Default category**  
 If you are starting from unclassified files, all of your images will start out in your default category. Any images that are not annotated will be labeled with the default category number in the manual result files. It is not advisable to change the default category within a data set.  
@@ -83,16 +89,14 @@ Browse to select the location where your manual files are or will be stored. Ide
 **File selection**  
 
 1. Choose a file selection mode. Pick either **Select ROI files** (use this option if you want to choose one or more raw data files to annotate) or **Select existing manual files** (generally use this option if you want to continue working with files that are already partially annotated).  
-
-
-  >Note: The behavior of the Manual Classification module does not depend on which method you use to choose one or more files to annotate. Use whichever file selection mode seems most convenient.
+>Note: The behavior of the Manual Classification module does not depend on which method you use to choose one or more files to annotate. Use whichever file selection mode seems most convenient.
 
 1. Choose one or more files to annotate. Pick either check All files in chosen path or Browse to select files. The latter option opens a new window showing all files available in the selected drive location; click on one file OR use shift-click to select multiple consecutive files OR use ctrl-click to select multiple non-consecutive files.  
 
- >Hint: You may wish to avoid using the **All files in chosen path** option if you have a very large number of files in the same drive location. This can lead to delays in checking the status of all files during configuration stages.  
-
- >Hint: After you select some files, you may add more to your list by clicking the button now labeled **Select more files.**  
-
+>Hint: You may wish to avoid using the **All files in chosen path** option if you have a very large number of files in the same drive location. This can lead to delays in checking the status of all files during configuration stages.  
+***
+>Hint: After you select some files, you may add more to your list by clicking the button now labeled **Select more files.**  
+***
  >Hint: You may clear your list of selected files at any time, by clicking **Clear all files.**  
 
 Once files are selected, they should appear with their corresponding paths in the green panel on the right of the side window under Manual result files and Image files. When all of the paths are correct all of the text will be black.  
@@ -105,9 +109,12 @@ In the peach panel, you need to create or load an existing class list. It is adv
 
 **Load/Edit**  
 This button will open a window where you can either type in a new class list or load one from a file.  
-After your list is loaded, you need to select categories to view, indicated by blue highlighting (default is all categories selected). De-select individual categories using Ctrl+click. Or, uncheck highlight all and select individual categories using Ctrl+click. At least one category must be highlighted to proceed with manual classification.  
-Finally, save the configuration file and click **Return.**  
-The ManageMCconfig window will close.  Now click **Start Manual Classify.** 
+After your list is loaded, you need to select categories to view, indicated by highlighting (default is all categories selected). De-select individual categories using Ctrl+click. Or, uncheck highlight all and select individual categories using Ctrl+click. At least one category must be highlighted to proceed with manual classification.  
+
+**Return to StartMC Panel**
+Use the File pull down menu to save your configuration file and click the **Return** button (or select Quit from the File menu).   
+
+The configuration editor window will close.  Now click **Start Manual Classify** from the start panel.  
 
 ## **Manual Annotation**  
 Now annotations can begin. The best way to become efficient at annotations using manual classify is to try it yourself. But, here are a few important points and a description of the simplest case.
