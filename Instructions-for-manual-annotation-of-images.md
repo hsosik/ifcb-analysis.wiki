@@ -21,7 +21,7 @@ Assume there will be more than one user of an IFCB data set or time series. Even
 1. A small window will open with three buttons: [Edit Configuration](#Edit-Configuration), Start Manual Classify, and Quit. Click on Edit Configuration.
 >Hint: If you started with a previous configuration, you can skip Edit Configuration and proceed to Start Manual Classification, if desired.
 
-##**Edit Configuration**
+## Edit Configuration
 
 These instructions assume a blank slate in the configuration editor (default configuration), or that you have not previously used Manual Classify on your computer. At any time, you can return to the default configuration from the configuration editor menu:  **File -> Reset default configuration (Ctrl +R).** 
 
