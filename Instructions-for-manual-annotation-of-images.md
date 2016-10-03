@@ -10,7 +10,10 @@ Assume there will be more than one user of an IFCB data set or time series. Even
 
 ## **To run manual classify:**  
 1. If you have not already cloned the ifcb-analysis code repository, installed MATLAB, and configured paths in MATLAB, follow the instructions here.  
-1. Open MATLAB and type startMC on the command line.
+1. Open MATLAB and type startMC on the command line.  
+
+> Testing how a note looks
+
 ![note1boring](https://cloud.githubusercontent.com/assets/14059636/19000397/50eb2baa-8710-11e6-94da-29f8babcab3b.png)
 1. A small window will open with three buttons: Edit Configuration, Start Manual Classify, and Quit. Click on Edit Configuration.
 ![note2boring](https://cloud.githubusercontent.com/assets/14059636/19000434/93227fa0-8710-11e6-820d-78d066b796f9.png)
