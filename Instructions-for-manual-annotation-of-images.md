@@ -112,7 +112,8 @@ Now annotations can begin. The best way to become efficient at annotations using
 * Class list in red along the left (and possibly right) of the screen. Use this to select the destination class when annotating images.  
 * Name of the current class and file in red at the top of the screen.  
 * Images in the current class displayed in the middle of the screen.  
-* Menu options in the upper left of the screen. 
+* Menu options in the upper left of the screen.  
+![manual classify screen edited](https://cloud.githubusercontent.com/assets/14059636/19049530/d6706b5e-8978-11e6-96f6-31cff5bca309.PNG)
 
 
 ## Quit
