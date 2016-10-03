@@ -130,6 +130,10 @@ Now annotations can begin. The best way to become efficient at annotations using
 
 1. Back arrow followed by “enter” backs up to the previous page or class.  
 1. Change class:  
+ a.	Next class (or Ctrl+N)
+b.	Previous class (or Ctrl +P)
+c.	Jump to selected class (or Ctrl +J). This is the only case in which the blue highlighted class is associated with the class to view instead of the destination class for annotations. Click on the class to jump to, and press Ctrl +J. 
+
 1. Change file:  
 1. Change set: Only available if there is more than one set in the current class. This will depend on your set size in the configuration file and the number of images in a class. Change set is just a drop down menu of all of the numbers of the first image in each set. Select one of them to switch to it.  
 1. Options: Here you can access and change some of the same options that are in the configuration editor without quitting manual classify. But, after editing the options you will be returned to the first set of the current class. 
