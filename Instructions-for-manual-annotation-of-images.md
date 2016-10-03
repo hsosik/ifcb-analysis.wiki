@@ -88,6 +88,9 @@ Browse to select the location where your manual files are or will be stored. Ide
  >Hint: You may clear your list of selected files at any time, by clicking **Clear all files.**  
 
 ## Start Manual Classify
+
+## Quit
+Clicking the Quit button from the startMC panel, closes the panel and returns to the MATLAB command prompt. If the Quit button is grayed out, ensure that you have already quit from the Edit Configuration and Manual Classifications windows.
   
 
 
