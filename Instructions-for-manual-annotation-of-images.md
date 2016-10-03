@@ -58,4 +58,12 @@ Enter a number specifying the length (in micrometers) of the scale bar to be sho
 
 **Pixels per micron**  
 Enter a number that specifies how many pixels correspond to each micrometer of length in your images.  
->Hint: You can derive an estimate for your instrument by evaluating known-sized cells and/or beads. Keep in mind that the optical halo around cells and beads may differ and that conversion will depend on image quality (focus). 
+>Hint: You can derive an estimate for your instrument by evaluating known-sized cells and/or beads. Keep in mind that the optical halo around cells and beads may differ and that conversion will depend on image quality (focus).  
+
+**Alphabetize category list**  
+If checked, the class selection list will display in alphabetical order.
+If unchecked, the list will display in order of class numbers. 
+
+##**File selection (green panels in Manage MCconfig)**  
+In this section you will configure all of the paths (folders) and select files to annotate. Your selections will be displayed in the green panel on the right side of the window. If your selections are displayed in red text, your path/file combinations cannot be found at the specified drive location.  
+>Hint: You will not be able to annotate images if you see selected path/file combinations that appear in red text. Double check and appropriately modify your file locations until everything is black. 
