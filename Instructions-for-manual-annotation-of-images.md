@@ -87,7 +87,10 @@ Browse to select the location where your manual files are or will be stored. Ide
 
  >Hint: You may clear your list of selected files at any time, by clicking **Clear all files.**  
 
-Once files are selected, they should appear with their corresponding paths in the green panel on the right of the side window under Manual result files and Image files. When all of the paths are correct all of the text will be black. 
+Once files are selected, they should appear with their corresponding paths in the green panel on the right of the side window under Manual result files and Image files. When all of the paths are correct all of the text will be black.  
+
+**Start from classifier**  
+If you have already run an automated classifier on your data, you may wish to start from those results and use manual annotation to correct any errors or further refine broad or mixed group classes. To enable this option, click the box next to **Start from classifier** and then browse to the correct **Class file path**. Note that a third box in the right hand green panel should also appear and list the corresponding class files.
 
 ## Start Manual Classify
 
