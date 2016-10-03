@@ -127,6 +127,7 @@ Now annotations can begin. The best way to become efficient at annotations using
 * The case described here is the simplest case. There are many possible combinations of selecting classes, clicking on ROIs, and advancing through classes. At this point, just try clicking around and see what happens.  
 
 **Additional functions available in the menus or using ctrl+:**  
+
 1. Back arrow followed by “enter” backs up to the previous page or class.  
 1. Change class:  
 1. Change file:  
