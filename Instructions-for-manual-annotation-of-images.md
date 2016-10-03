@@ -1,6 +1,6 @@
 ###Quick Topic Links:  
 [[Advice to users|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#advice-to-users-1]]  
-[[To run manual classify|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#to-run-manual-classify]]  
+[[Getting Started|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#getting-started]]  
 [[The configuration editor|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#edit-configuration]]  
 [[Manual Annotation|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#manual-annotation]]  
 [[Troubleshooting|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#troubleshooting]]
@@ -19,7 +19,7 @@ Running **startMC** allows you to:
 ## **Advice to users:**  
 Assume there will be more than one user of an IFCB data set or time series. Even if starting with one user, future collaborators, graduate students or technicians may also contribute to image annotation, or lead associated side projects. With this assumption, everyone in the user group should work from the same class list and the same result files stored in a common location. Combining result files from two users after the fact will be tricky. In addition, always back up manual result files! Other IFCB data products (e.g., blob images, feature files) can be reproduced with computing time, but manual result files represent many hours of work that cannot be automatically reproduced.
 
-## **To run manual classify:**  
+## **Getting Started**  
 1. If you have not already cloned the ifcb-analysis code repository, installed MATLAB, and configured paths in MATLAB, follow the instructions [here](https://github.com/hsosik/ifcb-analysis/wiki).  
 1. Open MATLAB and type startMC on the command line.  
 
