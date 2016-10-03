@@ -66,4 +66,11 @@ If unchecked, the list will display in order of class numbers.
 
 ##**File selection (green panels in Manage MCconfig)**  
 In this section you will configure all of the paths (folders) and select files to annotate. Your selections will be displayed in the green panel on the right side of the window. If your selections are displayed in red text, your path/file combinations cannot be found at the specified drive location.  
->Hint: You will not be able to annotate images if you see selected path/file combinations that appear in red text. Double check and appropriately modify your file locations until everything is black. 
+>Hint: You will not be able to annotate images if you see selected path/file combinations that appear in red text. Double check and appropriately modify your file locations until everything is black.  
+
+**Manual result path**  
+Browse to select the location where your manual files are or will be stored. Ideally, this should be a common location shared with other users in your lab/group.  
+>Hint: You may also type or copy/paste a drive location directly in the text box.  
+
+**File selection**  
+1. Choose a file selection mode. Pick either **Select ROI files** (use this option if you want to choose one or more raw data files to annotate) or **Select existing manual files** (generally use this option if you want to continue working with files that are already partially annotated). 
