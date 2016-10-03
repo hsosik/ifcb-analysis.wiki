@@ -114,7 +114,16 @@ Now annotations can begin. The best way to become efficient at annotations using
 * Images in the current class displayed in the middle of the screen.  
 * Menu options in the upper left of the screen.  
 
-![manual classify screen edited](https://cloud.githubusercontent.com/assets/14059636/19049530/d6706b5e-8978-11e6-96f6-31cff5bca309.PNG)
+![manual classify screen edited](https://cloud.githubusercontent.com/assets/14059636/19049530/d6706b5e-8978-11e6-96f6-31cff5bca309.PNG)  
+
+**Basic operation of Manual Classify:**  
+Select a destination class by clicking on a class other than the current class. It will be highlighted blue.  
+Click on 1 or more images and then press “enter”. Little red numbers corresponding to the destination class will appear in the location of every click.  
+Press enter again. There may or may not be more pages of images in the current class. Either way, it is when you advance to the next class or switch categories by any function that the clicked images with red numbers will move to their respective destination categories. This information is saved in the manual result file every time you switch which class you are viewing.  
+If you return to the previous class, you will see that those images are no longer present. The remaining images will also reposition to fill the blank spaces.  
+After a ROI is annotated, but before advancing to the next page, you can change an annotation by selecting a different destination class and clicking on the same ROI again. While both red numbers will still be displayed, the most recent annotation trumps previous annotations  
+>Note: there is an example of this in the “select all” section.  
+The case described here is the simplest case. There are many possible combinations of selecting classes, clicking on ROIs, and advancing through classes. At this point, just try clicking around and see what happens. 
 
 
 ## Quit
