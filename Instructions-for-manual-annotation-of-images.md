@@ -124,8 +124,14 @@ Now annotations can begin. The best way to become efficient at annotations using
 * After a ROI is annotated, but before advancing to the next page, you can change an annotation by selecting a different destination class and clicking on the same ROI again. While both red numbers will still be displayed, the most recent annotation trumps previous annotations  
 >Note: there is an example of this in the “select all” section.  
 
-* The case described here is the simplest case. There are many possible combinations of selecting classes, clicking on ROIs, and advancing through classes. At this point, just try clicking around and see what happens.
+* The case described here is the simplest case. There are many possible combinations of selecting classes, clicking on ROIs, and advancing through classes. At this point, just try clicking around and see what happens.  
 
+**Additional functions available in the menus or using ctrl+:**  
+1. Back arrow followed by “enter” backs up to the previous page or class.  
+1. Change class:  
+1. Change file:  
+1. Change set: Only available if there is more than one set in the current class. This will depend on your set size in the configuration file and the number of images in a class. Change set is just a drop down menu of all of the numbers of the first image in each set. Select one of them to switch to it.  
+1. Options: Here you can access and change some of the same options that are in the configuration editor without quitting manual classify. But, after editing the options you will be returned to the first set of the current class. 
 
 ## Quit
 Clicking the Quit button from the startMC panel, closes the panel and returns to the MATLAB command prompt. If the Quit button is grayed out, ensure that you have already quit from the Edit Configuration and Manual Classifications windows.
