@@ -97,7 +97,9 @@ In the peach panel, you need to create or load an existing class list. It is adv
 
 **Load/Edit**  
 This button will open a window where you can either type in a new class list or load one from a file.  
-After your list is loaded, you need to select categories to view, indicated by blue highlighting (default is all categories selected). De-select individual categories using Ctrl+click. Or, uncheck highlight all and select individual categories using Ctrl+click. At least one category must be highlighted to proceed with manual classification.
+After your list is loaded, you need to select categories to view, indicated by blue highlighting (default is all categories selected). De-select individual categories using Ctrl+click. Or, uncheck highlight all and select individual categories using Ctrl+click. At least one category must be highlighted to proceed with manual classification.  
+Finally, save the configuration file and click **Return.**  
+The ManageMCconfig window will close.  Now click **Start Manual Classify.** 
 
 ## Start Manual Classify
 
