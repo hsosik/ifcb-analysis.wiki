@@ -1,6 +1,6 @@
-###[[Advice to users|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#advice-to-users-1]]  
-###[[To run manual classify|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#to-run-manual-classify]]  
-###[[The configuration editor|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#edit-configuration]]
+[[Advice to users|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#advice-to-users-1]]  
+[[To run manual classify|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#to-run-manual-classify]]  
+[[The configuration editor|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#edit-configuration]]
 
 ## **Summary:**
 
