@@ -39,4 +39,11 @@ This feature is most useful if viewing very large or small images, and especiall
 This is a drop down menu for defining a size range of images to view.  
 If **All** is selected, all images will be displayed.  
 If **Larger** or **Smaller** is selected, boxes will appear to define the size threshold. This feature is most useful if you are only interested in analyzing certain classes that you know are always above or below a size threshold. Good record keeping is important for further analysis of any data files annotated with size thresholds in place.  
->Hint: You can always complete annotations with a size threshold enabled and then do a complete review, and make any additional missed annotations, on a second round with the threshold disabled. 
+>Hint: You can always complete annotations with a size threshold enabled and then do a complete review, and make any additional missed annotations, on a second round with the threshold disabled.  
+
+**Verbose mode**  
+Checking or unchecking Verbose mode does not affect the function of manual classify. If working in Verbose mode, more information about class and set progress is displayed in the MATLAB command window.  
+
+**Max in left category list**
+The class list can extend on the left and right sides of the screen, starting in the upper left side. If the list is longer than the screen height on one side, it will be displayed with a scroll bar. Since scrolling can be inefficient, it is generally best to split long lists between the left and right sides. You may limit the number of classes displayed on the left side by setting this value. The remaining classes in your list will then be displayed on the right. The number of classes that fit in a pane without scrolling depends on screen size and resolution and **font size** setting.
+
