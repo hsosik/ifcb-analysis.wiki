@@ -155,7 +155,12 @@ For example: When viewing class “_Chaetoceros_”, you see some _Chaetoceros_,
 1. Click “SELECT all page” and press “enter”.  
 1. Select _Chaetoceros_ in the list of classes (current class).  
 1. Click on all of the _Chaetoceros_ and press enter so that they remain in the current class and do not get moved to _Thalassiosira_.  
-1. If you want to check to see if you missed any _Chaetoceros_, jump (ctrl+J) to _Thalassiosira_ and look for mistakes. Then jump back to _Chaetoceros_ to continue viewing all classes in order.
+1. If you want to check to see if you missed any _Chaetoceros_, jump (ctrl+J) to _Thalassiosira_ and look for mistakes. Then jump back to _Chaetoceros_ to continue viewing all classes in order.  
+
+Once again, this is a good time to experiment with the available options, and see what is most efficient for you and your dataset.  
+
+**Troubleshooting**  
+
 
 
 
