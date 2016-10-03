@@ -1,4 +1,4 @@
-###Quick Topic Links:  
+##Quick Topic Links:  
 [[Advice to users|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#advice-to-users-1]]  
 [[Getting Started|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#getting-started]]  
 [[Configuration Editor|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#edit-configuration]]  
@@ -167,14 +167,8 @@ For example: When viewing class “_Chaetoceros_”, you see some _Chaetoceros_,
 
 Once again, this is a good time to experiment with the available options, and see what is most efficient for you and your dataset.  
 
-###**Troubleshooting**  
-
-
-
-
-
 ## Quit
 Clicking the Quit button from the startMC panel, closes the panel and returns to the MATLAB command prompt. If the Quit button is grayed out, ensure that you have already quit from the Edit Configuration and Manual Classifications windows.
-  
 
-
+***
+#**Troubleshooting**  
