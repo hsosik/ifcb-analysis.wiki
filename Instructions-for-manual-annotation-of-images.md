@@ -16,8 +16,15 @@ Assume there will be more than one user of an IFCB data set or time series. Even
 1. If you have not already cloned the ifcb-analysis code repository, installed MATLAB, and configured paths in MATLAB, follow the instructions [here](https://github.com/hsosik/ifcb-analysis/wiki).  
 1. Open MATLAB and type startMC on the command line.  
 
-      > _Hint: This will launch the with most recent configuration (if one exists). You can type startMC(‘default’) to force start up with the default configuration. You can also force start up with a specific saved configuration by inserting the saved configuration file name: e.g., startMC(‘your_config_path and_filename_here’)._
+      > Hint: This will launch the with most recent configuration (if one exists). You can type startMC(‘default’) to force start up with the default configuration. You can also force start up with a specific saved configuration by inserting the saved configuration file name: e.g., startMC(‘your_config_path and_filename_here’).
 
 1. A small window will open with three buttons: Edit Configuration, Start Manual Classify, and Quit. Click on Edit Configuration.
 >Hint: If you started with a previous configuration, you can skip Edit Configuration and proceed to Start Manual Classification, if desired.
 
+##**The Configuration editor**
+
+These instructions assume a blank slate in the configuration editor (default configuration), or that you have not previously used Manual Classify on your computer. At any time, you can return to the default configuration from the configuration editor menu:  **File -> Reset default configuration (Ctrl +R).** 
+
+###**Display Settings (Blue panel in the configuration editor):**
+**Display images by size**  
+Check this option to display images within each class by size (images with largest y-dimension will be shown first). Otherwise images will be displayed in the order in which they were acquired (lowest ROI number first).
