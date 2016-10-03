@@ -18,10 +18,10 @@ Assume there will be more than one user of an IFCB data set or time series. Even
 
       > Hint: This will launch with the most recent configuration (if one exists). You can type startMC(‘default’) to force start up with the default configuration. You can also force start up with a specific saved configuration by inserting the saved configuration file name: e.g., startMC(‘your_config_path and_filename_here’).
 
-1. A small window will open with three buttons: [Edit Configuration](#Edit-Configuration), Start Manual Classify, and Quit. Click on Edit Configuration.
+1. A small window will open with three buttons: [Edit Configuration](#Edit-Configuration), [Start Manual Classify](#Start-Manual-Classify), and Quit. Click on Edit Configuration.
 >Hint: If you started with a previous configuration, you can skip Edit Configuration and proceed to Start Manual Classification, if desired.
 
-## Edit Configuration
+##**Edit Configuration**
 
 These instructions assume a blank slate in the configuration editor (default configuration), or that you have not previously used Manual Classify on your computer. At any time, you can return to the default configuration from the configuration editor menu:  **File -> Reset default configuration (Ctrl +R).** 
 
@@ -87,6 +87,7 @@ Browse to select the location where your manual files are or will be stored. Ide
 
  >Hint: You may clear your list of selected files at any time, by clicking **Clear all files.**  
 
+## Start Manual Classify
   
 
 
