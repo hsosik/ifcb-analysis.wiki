@@ -150,11 +150,12 @@ Now annotations can begin. The best way to become efficient at annotations using
 How to take advantage of “Select all”: If select all is used effectively, it can really save time spent clicking. If more than half the ROIs on a page need to be moved to the same class, click select all. Then, “unclick” ROIs that should not move, or have a different destination class.  
 
 For example: When viewing class “_Chaetoceros_”, you see some _Chaetoceros_, but more chains of _Thalassiosira_. _Thalassiosira_ will be your destination class.  
-1.	Select Thalassiosira in the list of classes.
-2.	Click “SELECT all page” and press “enter”.
-3.	Select Chaetoceros in the list of classes.
-4.	Click on all of the Chaetoceros and press enter so that they do not get moved to Thalassiosira.  
-5.	If you want to check to see if you missed any Chaetoceros, jump (ctrl+J) to Thalassiosira and look for mistakes. Then jump back to Chaetoceros to continue viewing all classes in order.
+
+Select _Thalassiosira_ in the list of classes (destination class).  
+Click “SELECT all page” and press “enter”.  
+Select _Chaetoceros_ in the list of classes (current class).  
+Click on all of the _Chaetoceros_ and press enter so that they remain in the current class and do not get moved to _Thalassiosira_.  
+If you want to check to see if you missed any _Chaetoceros_, jump (ctrl+J) to _Thalassiosira_ and look for mistakes. Then jump back to _Chaetoceros_ to continue viewing all classes in order.
 
 
 
