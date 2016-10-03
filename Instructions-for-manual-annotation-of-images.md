@@ -12,9 +12,10 @@ Manual annotation allows one or more people to specify class labels (e.g., taxon
 The software system described here runs in MATLAB. It enables display of a series of images from IFCB ROI files (or from a series of image files such as produced by the VPR) and produces output files that map between images and class numbers / labels. At present the output files, record only the last annotation (class label) assigned to any image, so new class assignments will overwrite any previous ones (on an image-by-image basis).
 
 Running **startMC** allows you to:  
-1) Edit the configuration file required for manual classification of ROI files from IFCB images  
-2) Manually annotate images  
-3) Save result files of all annotations
+
+1. Edit the configuration file required for manual classification of ROI files from IFCB images  
+1. Manually annotate images  
+1. Save result files of all annotations
 
 ## **Advice to users:**  
 Assume there will be more than one user of an IFCB data set or time series. Even if starting with one user, future collaborators, graduate students or technicians may also contribute to image annotation, or lead associated side projects. With this assumption, everyone in the user group should work from the same class list and the same result files stored in a common location. Combining result files from two users after the fact will be tricky. In addition, always back up manual result files! Other IFCB data products (e.g., blob images, feature files) can be reproduced with computing time, but manual result files represent many hours of work that cannot be automatically reproduced.
