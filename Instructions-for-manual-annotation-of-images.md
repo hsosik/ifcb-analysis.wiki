@@ -28,3 +28,9 @@ These instructions assume a blank slate in the configuration editor (default con
 ###**Display Settings (Blue panel in the configuration editor):**
 **Display images by size**  
 Check this option to display images within each class by size (images with largest y-dimension will be shown first). Otherwise images will be displayed in the order in which they were acquired (lowest ROI number first).
+
+**Images in a set**
+This defines the largest number of images that will be loaded at one time. For example, if there are 1200 images in one class, or you are viewing an un-classified file of 1200 images, and **Images in a set = 200,** the annotation software will load the images in six sets of 200. This can be helpful for reducing loading time, or jumping to the middle of a large class. 100-200 typically works well, but any value is acceptable. Choose a very large number (e.g., 20000) if you want all images in a class to load at once.
+
+**Image scale factor**
+This feature is most useful if viewing very large or small images, and especially if viewing small images on a small or high resolution screen such as a laptop. This is a linear scaling factor, so values >1 show images larger than their original pixel resolution size and values <1 show them smaller. Any decimal value >0 is acceptable (though if you choose a very large number, some images may be only partially displayed if the scaled version is larger than the pixels available).  
