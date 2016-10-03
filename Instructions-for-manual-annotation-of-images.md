@@ -47,3 +47,15 @@ Checking or unchecking Verbose mode does not affect the function of manual class
 **Max in left category list**  
 The class list can extend on the left and right sides of the screen, starting in the upper left side. If the list is longer than the screen height on one side, it will be displayed with a scroll bar. Since scrolling can be inefficient, it is generally best to split long lists between the left and right sides. You may limit the number of classes displayed on the left side by setting this value. The remaining classes in your list will then be displayed on the right. The number of classes that fit in a pane without scrolling depends on screen size and resolution and **font size** setting.
 
+**List font size**  
+Set the point size of the text in the class list panes. Usually the default (8) works well.  
+
+**Default category**  
+If you are starting from unclassified files, all of your images will start out in your default category. Any images that are not annotated will be labeled with the default category number in the manual result files. It is not advisable to change the default category within a data set.  
+
+**Scale bar length**  
+Enter a number specifying the length (in micrometers) of the scale bar to be shown with each panel of images. 
+
+**Pixels per micron**  
+Enter a number that specifies how many pixels correspond to each micrometer of length in your images.  
+>Hint: You can derive an estimate for your instrument by evaluating known-sized cells and/or beads. Keep in mind that the optical halo around cells and beads may differ and that conversion will depend on image quality (focus). 
