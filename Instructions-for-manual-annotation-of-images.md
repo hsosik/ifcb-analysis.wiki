@@ -123,6 +123,7 @@ This button will open the **Manage Class Labels** window where you can either ty
 Once your list is complete, save it and click the **Back to MCconfig** button. The **Manage Class Labels** window will close. 
 
 **Highlight categories to view**
+
 After your class list is loaded, select the categories you wish to view in the Manual Classify window. Most commonly, check the highlight all box (default).
  
 If you wish to de-select individual categories, use Ctrl+click. 
