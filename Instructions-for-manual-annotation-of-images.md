@@ -27,7 +27,7 @@ Assume there will be more than one user of an IFCB data set or time series. Even
       > Hint: This will launch with the most recent configuration (if one exists). You can type startMC(‘default’) to force start up with the default configuration. You can also force start up with a specific saved configuration by inserting the saved configuration file name: e.g., `startMC(‘your_config_path and_filename_here’)` or, if your file is saved in the default path or most recently used path, `startMC('your_filename_here')`.
 
 1. A small window will open with three buttons: [Edit Configuration](#edit-configuration), [Start Manual Classify](#manual-annotation), and [Quit](#quit). Click on Edit Configuration.  
-![startmc](https://cloud.githubusercontent.com/assets/14059636/19080022/b5dc619e-8a23-11e6-989f-63ec915dda1f.png)  
+![startmcsmaller](https://cloud.githubusercontent.com/assets/14059636/19080109/001e2a08-8a24-11e6-84ed-0324447811bc.png)
 
 >Hint: If you started with a previous configuration, you can skip Edit Configuration and proceed to [Manual Annotation](#manual-annotation), if desired.
 
