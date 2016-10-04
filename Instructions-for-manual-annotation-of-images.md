@@ -50,12 +50,12 @@ Select a linear scaling factor, where values >1 show images larger than their or
 >  This feature is most useful if viewing very large or small images, and especially if viewing small images on a small or high resolution screen such as a laptop. Any decimal value >0 is acceptable (though if you choose a very large number, some images may be only partially displayed if the scaled version is larger than the pixels available).  
 
 **Show**  
-This is a drop down menu for defining a size range of images to view.  
-If **All** is selected, all images will be displayed.  
-If **Larger** or **Smaller** is selected, boxes will appear to define the size threshold. 
-> This feature is most useful if you are only interested in analyzing certain classes that you know are always above or below a size threshold. Good record keeping is important for further analysis of any data files annotated with size thresholds in place.  
+Select from a drop down menu to define a size range of images to view.  
+Choosing **All** (default) means all images will be displayed.  
+If **Larger** or **Smaller** is selected, additional boxes will appear to enter size thresholds. 
+> This feature is most useful if you are only interested in analyzing certain classes that you know are always above or below a given size threshold. Good record keeping is important for further analysis of any data files annotated with size thresholds in place.  
 ***
->Hint: You can always complete annotations with a size threshold enabled and then do a complete review, and make any additional missed annotations, on a second round with the threshold disabled.  
+>Hint: You can always complete annotations with a size threshold enabled and then do on a second round with the threshold disabled to make any additional missed annotations.  
 
 **Verbose mode**  
 Checking or unchecking Verbose mode does not affect the function of manual classify. If working in Verbose mode, more information about class and set progress is displayed in the MATLAB command window.  
