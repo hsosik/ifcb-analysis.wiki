@@ -121,13 +121,13 @@ In the peach panel, you need to create or load an existing class list. It is adv
 This button will open a window where you can either type in a new class list or load one from a file.  
 After your list is loaded, you need to select categories to view, indicated by highlighting (default is all categories selected). De-select individual categories using Ctrl+click. Or, uncheck highlight all and select individual categories using Ctrl+click. At least one category must be highlighted to proceed with manual classification.  
 
-**Return to StartMC Panel**
 Use the File pull down menu to save your configuration file and click the **Return** button (or select Quit from the File menu).   
-
-The configuration editor window will close.   
-
+ 
 ### Saving and Loading Configuration Files
-From the File menu in the **Edit Configuration** window, you can save configuration settings to a file. From the same menu, saved configurations can be loaded from a file at the start of the next session. After loading a file, make any desired changes in settings as described in [Edit Configuration](#edit-configuration), save the revised settings if desired, then **Return to startMC** and begin annotations. 
+From the File menu in the **Edit Configuration** window, you can save configuration settings to a file. From the same menu, saved configurations can be loaded from a file at the start of the next session. After loading a file, make any desired changes in settings as described in [Edit Configuration](#edit-configuration), save the revised settings if desired. 
+
+### Close the Configuration Editor
+Once your configuration settings are complete. Press the **Return to startMC** button. The configuration editor window will close. You are now ready to proceed to [**Start Manual Classify**](./manual-annotation).
 
 ## **Manual Annotation**  
 Once a configuration has been loaded from a file or manually defined in [Edit Configuration](#edit-configuration), annotations can be made. 
