@@ -41,7 +41,7 @@ Check this option to display images within each class by size (images with large
 
 **Images in a set**  
 This defines the largest number of images that will be loaded at one time. 
-> For example, if there are 1200 images in one class, or you are viewing an un-classified file of 1200 images, and **Images in a set = 200,** the annotation software will load the images in six sets of 200. This can be helpful for reducing loading time, or jumping to the middle of a large class. 100-200 typically works well, but any value is acceptable. 
+> For example, if there are 1200 images in one class and **Images in a set = 200,** the annotation software will load the images in six sets of 200. This can be helpful for reducing loading time, or jumping to the middle of a class containing many images. 
 ***
 > Choose a very large number (e.g., 20000) if you want all images in a class to load at once.
 
