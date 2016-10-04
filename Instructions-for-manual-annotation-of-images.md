@@ -125,7 +125,7 @@ Use the File pull down menu to save your configuration file and click the **Retu
 
 The configuration editor window will close.   
 
-## Saving and Loading Configuration Files
+### Saving and Loading Configuration Files
 From the File menu in the **Edit Configuration** window, you can save configuration settings to a file. From the same menu, saved configurations can be loaded from a file at the start of the next session. After loading a file, make any desired changes in settings as described in [Edit Configuration](#edit-configuration), save the revised settings if desired, then **Return to startMC** and begin annotations. 
 
 ## **Manual Annotation**  
