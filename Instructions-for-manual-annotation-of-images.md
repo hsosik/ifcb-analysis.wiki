@@ -120,6 +120,9 @@ Use the File pull down menu to save your configuration file and click the **Retu
 
 The configuration editor window will close.  Now click **Start Manual Classify** from the startMC panel.  
 
+## Saving and Loading Configuration Files
+From the File menu in the **Edit Configuration** window, you can save configuration settings to a file. From the same menu, saved configurations can be loaded from a file at the start of the next session. After loading a file, make any desired changes in settings as described in [Edit Configuration](#edit-configuration), save the revised settings if desired, then **Return to startMC** and begin annotations. 
+
 ## **Manual Annotation**  
 Once a configuration has been loaded from a file or manually defined in [Edit Configuration](#edit-configuration), annotations can be made. There are a number of ways to set and efficiently make annotations. Here are a few important points and a description of the simplest case.
 
