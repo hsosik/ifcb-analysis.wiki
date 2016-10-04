@@ -118,16 +118,24 @@ If you have already run an automated classifier on your data, you may wish to st
 In the peach panel, you need to create or load an existing class list. It is advisable to use the _same list within one lab group_ and share the list and alert others if you are adding to the list. Once your list is established, always add to the end of it, not to the beginning or the middle.  
 
 **Load/Edit**  
-This button will open a window where you can either type in a new class list or load one from a file.  
-After your list is loaded, you need to select categories to view, indicated by highlighting (default is all categories selected). De-select individual categories using Ctrl+click. Or, uncheck highlight all and select individual categories using Ctrl+click. At least one category must be highlighted to proceed with manual classification.  
+This button will open the **Manage Class Labels** window where you can either type in a new class list or load / save a list from a file. Use the **Add class to end of list** button to enter new class labels. If you need to change a label (e.g., correct a spelling error), select the **Edit existing class** check box and then edit directly in the cell of the label you wish to change. 
+>Note: Change existing labels with caution, if you have annotations already stored with the old label. 
+Once your list is complete, save it and click the **Back to MCconfig** button. The **Manage Class Labels** window will close. 
 
-Use the File pull down menu to save your configuration file and click the **Return** button (or select Quit from the File menu).   
+**Highlight categories to view**
+After your class list is loaded, select the categories you wish to view in the Manual Classify window. Most commonly, check the highlight all box (default).
  
+If you wish to de-select individual categories, use Ctrl+click. 
+
+If you wish to select only one or a few categories, uncheck the **highlight all** option and select individual categories with Ctrl+click (or Ctrl+Shift+click to select consecutive entries from the list). 
+
+At least one category must be highlighted to proceed with manual classification.  
+
 ### Saving and Loading Configuration Files
 From the File menu in the **Edit Configuration** window, you can save configuration settings to a file. From the same menu, saved configurations can be loaded from a file at the start of the next session. After loading a file, make any desired changes in settings as described in [Edit Configuration](#edit-configuration), save the revised settings if desired. 
 
 ### Close the Configuration Editor
-Once your configuration settings are complete. Press the **Return to startMC** button. The configuration editor window will close. You are now ready to proceed to [**Start Manual Classify**](./manual-annotation).
+Once your configuration settings are complete. Press the **Return to startMC** button. The configuration editor window will close. You are now ready to proceed to [**Manual Annotation**](#manual-annotation). 
 
 ## **Manual Annotation**  
 Once a configuration has been loaded from a file or manually defined in [Edit Configuration](#edit-configuration), annotations can be made. 
