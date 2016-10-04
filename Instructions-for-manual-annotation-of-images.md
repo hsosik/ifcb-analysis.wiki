@@ -38,7 +38,8 @@ Assume there will be more than one user of an IFCB data set or time series. Even
 These instructions assume a blank slate in the configuration editor (default configuration), or that you have not previously used Manual Classify on your computer. At any time, you can return to the default configuration from the configuration editor menu:  **File -> Reset default configuration (Ctrl +R).** 
 > Note: If you already have a saved configuration file, proceed to [Saving and Loading Configuration Files](#saving-and-loading-configuration-files)
 
-**LETS ADD A SCREENSHOT HERE -- MAYBE THIS ONE SHOULD HAVE ARROWS POINTING TO Display settings / File selection, etc.??**
+![cofiguration editor](https://cloud.githubusercontent.com/assets/14059636/19083319/adee7c22-8a2f-11e6-9181-7b6cbb4b44d5.png)
+
 
 ###**Display Settings (Blue panel in the configuration editor):**
 **Display images by size**  
