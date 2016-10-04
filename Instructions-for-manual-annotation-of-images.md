@@ -155,16 +155,14 @@ There are a number of ways to set up and efficiently make annotations. Here are 
 * Click on one or more images that you wish to assign to the destination class. You may click anywhere within a ROI box to include it. When you are done selecting, press the **Enter** key to store those results. Little red numbers corresponding to the destination class will appear in the location of every click. 
 * If desired, choose a new destination class and repeat the previous step.   
 * To advance to a new page of images, press the **Enter** key. Usually, this will mean pressing **Enter** twice in a row, once to record the most recent set of image clicks and a second time to advance to the next pages of images. There may or may not be more than one page of images in the current class. If not, then the next class will be displayed. 
-* To return to a previous screen, press the left arrow (**&larr;**) key followed by the Enter key. 
+* To return to a previous screen, press the left arrow (**&larr;**) key followed by the Enter key.  
 >In the case that a left arrow, Enter sequence is pressed to return to a previous class, pages will be displayed again from the start of that class.  
 * Whenever you advance to the next class (or switch current class by any other approach, see below), the clicked images with red numbers will be relocated to appear in their new destination categories. The annotation information is saved in the manual result file every time you hit the Enter key after initially clicking the ROIs, but the screen views are only updated to reflect the new assignments when you change the current class being viewed.  
-> At any time, you can change the class assigned to an image by selecting a different destination class and clicking on the ROI, even if you have already clicked that same ROI once or more). For example, if the same ROI is clicked twice before changing current class, two red numbers will still be displayed on the ROI, but the stored results will reflect only the last destination class selected. ????????Note, there is an example of this in the “select all” section.  
+> At any time, you can change the class assigned to an image by selecting a different destination class and clicking on the ROI, even if you have already clicked that same ROI once or more). For example, if the same ROI is clicked twice before changing current class, two red numbers will still be displayed on the ROI, but the stored results will reflect only the last destination class selected.   
 
-* ???REMOVE THIS???The case described here is the simplest case. There are many possible combinations of selecting classes, clicking on ROIs, and advancing through classes. At this point, just try clicking around and see what happens.  
 
 **Additional functions available in the menus or using ctrl+:**  
 
-1. Back arrow followed by “enter” backs up to the previous page or class.  
 1. Change class:  
   *  Next class (or Ctrl+N)  
   *  Previous class (or Ctrl +P)  
