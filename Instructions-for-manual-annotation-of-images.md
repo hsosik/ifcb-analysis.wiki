@@ -120,13 +120,17 @@ After your list is loaded, you need to select categories to view, indicated by h
 **Return to StartMC Panel**
 Use the File pull down menu to save your configuration file and click the **Return** button (or select Quit from the File menu).   
 
-The configuration editor window will close.  Now click **Start Manual Classify** from the startMC panel.  
+The configuration editor window will close.   
 
 ## Saving and Loading Configuration Files
 From the File menu in the **Edit Configuration** window, you can save configuration settings to a file. From the same menu, saved configurations can be loaded from a file at the start of the next session. After loading a file, make any desired changes in settings as described in [Edit Configuration](#edit-configuration), save the revised settings if desired, then **Return to startMC** and begin annotations. 
 
 ## **Manual Annotation**  
-Once a configuration has been loaded from a file or manually defined in [Edit Configuration](#edit-configuration), annotations can be made. There are a number of ways to set and efficiently make annotations. Here are a few important points and a description of the simplest case.
+Once a configuration has been loaded from a file or manually defined in [Edit Configuration](#edit-configuration), annotations can be made. 
+
+From the startMC panel, click the **Start Manual Classify** button. The full screen Manaul Classification window should appear. 
+
+There are a number of ways to set up and efficiently make annotations. Here are a few important points and a description of the simplest case.
 
 >**Current class** = The currently viewed class. The class label is displayed in red text across the top of the image mosaic. 
 >
