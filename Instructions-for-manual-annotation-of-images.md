@@ -26,16 +26,17 @@ Assume there will be more than one user of an IFCB data set or time series. Even
 
       > Hint: This will launch with the most recent configuration (if one exists). You can type startMC(‘default’) to force start up with the default configuration. You can also force start up with a specific saved configuration by inserting the saved configuration file name: e.g., `startMC(‘your_config_path and_filename_here’)` or, if your file is saved in the default path or most recently used path, `startMC('your_filename_here')`.
 
-1. A small window will open with three buttons: [Edit Configuration](#edit-configuration), [Start Manual Classify](#manual-annotation), and [Quit](#quit). Click on Edit Configuration.
->Hint: If you started with a previous configuration, you can skip Edit Configuration and proceed to Start Manual Classification, if desired.
+1. A small window will open with three buttons: [Edit Configuration](#edit-configuration), [Start Manual Classify](#manual-annotation), and [Quit](#quit). Click on Edit Configuration. **LETS ADD A SCREENSHOT HERE**
+>Hint: If you started with a previous configuration, you can skip Edit Configuration and proceed to [Manual Annotation](#manual-annotation), if desired.
 
-> Note: When startMC is running, the startMC window will remain open though its buttons will be inactive any time you have either the Edit Configuration or the Manual Classification window open. You will also see the original MATLAB window with command prompt, but that instance of MATLAB is busy running startMC and it cannot effectively be used for any other operations (until you Quit from startMC). You can launch another instance of MATLAB if you need to use MATLAB at the same time as startMC. 
+> Note: When startMC is running, the startMC window will remain open though its buttons will be inactive any time you have either the Edit Configuration or the Manual Classify window open. You will also see the original MATLAB window with command prompt, but that instance of MATLAB is busy running startMC and it cannot effectively be used for any other operations (until you Quit from startMC). You can launch another instance of MATLAB if you need to use MATLAB at the same time as startMC. 
 
 ##**Edit Configuration**
 
 These instructions assume a blank slate in the configuration editor (default configuration), or that you have not previously used Manual Classify on your computer. At any time, you can return to the default configuration from the configuration editor menu:  **File -> Reset default configuration (Ctrl +R).** 
 > Note: If you already have a saved configuration file, proceed to [Saving and Loading Configuration Files](#saving-and-loading-configuration-files)
 
+**LETS ADD A SCREENSHOT HERE -- MAYBE THIS ONE SHOULD HAVE ARROWS POINTING TO Display settings / File selection, etc.??**
 
 ###**Display Settings (Blue panel in the configuration editor):**
 **Display images by size**  
