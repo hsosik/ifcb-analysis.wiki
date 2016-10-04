@@ -152,9 +152,9 @@ There are a number of ways to set up and efficiently make annotations. Here are 
 
 **Basic operation of Manual Classify:**  
 * Select a destination class by clicking on a class within the list. The selected class will be highlighted blue.  
-* Click on one or more images that you wish to assign to the destination class. You may click anywhere within a ROI box to include it. When you are done selecting, press the Enter key to store those results. Little red numbers corresponding to the destination class will appear in the location of every click. 
+* Click on one or more images that you wish to assign to the destination class. You may click anywhere within a ROI box to include it. When you are done selecting, press the **Enter** key to store those results. Little red numbers corresponding to the destination class will appear in the location of every click. 
 * If desired, choose a new destination class and repeat the previous step.   
-* To advance to a new page of images, press the Enter key. Usually, this will mean pressing Enter twice in a row, once to record the most recent set of image clicks and a second time to advance to the next pages of images). There may or may not be more than one page of images in the current class. If not, then the next class will be displayed. 
+* To advance to a new page of images, press the **Enter** key. Usually, this will mean pressing **Enter** twice in a row, once to record the most recent set of image clicks and a second time to advance to the next pages of images). There may or may not be more than one page of images in the current class. If not, then the next class will be displayed. 
 * To return to a previous screen, press the left arrow (**&larr;**) key followed by the Enter key. 
 >In the case that a left arrow, Enter sequence is pressed to return to a previous class, pages will be displayed again from the start of that class.  
 * Whenever you advance to the next class (or switch current class by any other approach, see below), the clicked images with red numbers will be relocated to appear in their new destination categories. The annotation information is saved in the manual result file every time you hit the Enter key after initially clicking the ROIs, but the screen views are only updated to reflect the new assignments when you change the current class being viewed.  
