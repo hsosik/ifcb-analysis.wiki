@@ -182,7 +182,7 @@ There are a number of ways to set up and efficiently make annotations. Here are 
 1. **SELECT all page** The rectangle around “SELECT all page”, to the upper left of the displayed ROIs, functions exactly the same as selecting a single ROI. Click on a destination class and then click “SELECT all page” and press “enter” and a red number will appear there. This is equivalent to clicking on every ROI on the page individually.  
 1. **SELECT remaining in class** For this case, select the destination class, and then click the circle to the left of the text. The ROIs on the current page and all subsequent pages of the class will be moved to the destination class.  
 
-How to take advantage of “Select all”: If select all is used effectively, it can really save time spent clicking. If more than half the ROIs on a page need to be moved to the same class, click select all. Then, “unclick” ROIs that should not move, or have a different destination class.  
+If select all is used effectively, it can really save time spent clicking. If more than half the ROIs on a page need to be moved to the same class, click select all. Then, “unclick” ROIs that should not move, or have a different destination class.  
 
 For example: When viewing class “_Chaetoceros_”, you see some _Chaetoceros_, but more chains of _Thalassiosira_. _Thalassiosira_ will be your destination class.  
 
