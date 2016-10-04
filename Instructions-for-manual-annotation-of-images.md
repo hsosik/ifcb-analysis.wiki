@@ -122,11 +122,12 @@ The configuration editor window will close.  Now click **Start Manual Classify**
 
 ## **Manual Annotation**  
 Once a configuration has been loaded from a file or manually defined in [Edit Configuration](#edit-configuration), annotations can be made. There are a number of ways to set and efficiently make annotations. Here are a few important points and a description of the simplest case.
->Note:
 
-**Current class** = The currently viewed class. The class label is displayed in red text across the top of the image mosaic. 
-**Destination class** = Class to which you are moving ROIs. This is the selected class in the numbered category list along the left side of the screen (and continues onto the right side if your list is longer than **max in left category list** as set in the configuration). 
-**Class = Category** (used interchangeably)  
+>**Current class** = The currently viewed class. The class label is displayed in red text across the top of the image mosaic. 
+>
+>**Destination class** = Class to which you are moving ROIs. This is the selected class in the numbered category list along the left side of the screen (and continues onto the right side if your list is longer than **max in left category list** as set in the configuration). 
+>
+>**Class = Category** (used interchangeably)  
 
 **Important features of Manual Classify:**  
 * Your entire class list appears in red along the left (and possibly right) of the screen. Use this to select the destination class when annotating images. If your list is long enough, the box will appear with a scroll bar.   
