@@ -148,7 +148,7 @@ There are a number of ways to set up and efficiently make annotations. Here are 
 * Images in the current class are displayed within the central axes (and show up on more than one screen if necessary).  
 * Menu options appear along the upper left of the screen.  
 
-![manual classify screen edited](https://cloud.githubusercontent.com/assets/14059636/19049530/d6706b5e-8978-11e6-96f6-31cff5bca309.PNG)  
+![manual classify screen edited outlining](https://cloud.githubusercontent.com/assets/14059636/19086194/27d4d4d6-8a3b-11e6-81ca-95a8a284589d.PNG)  
 
 **Basic operation of Manual Classify:**  
 * Select a destination class by clicking on a class within the list. The selected class will be highlighted blue.  
