@@ -46,8 +46,8 @@ This defines the largest number of images that will be loaded at one time.
 > Choose a very large number (e.g., 20000) if you want all images in a class to load at once.
 
 **Image scale factor**  
-This feature is most useful if viewing very large or small images, and especially if viewing small images on a small or high resolution screen such as a laptop. 
-> This is a linear scaling factor, so values >1 show images larger than their original pixel resolution size and values <1 show them smaller. Any decimal value >0 is acceptable (though if you choose a very large number, some images may be only partially displayed if the scaled version is larger than the pixels available).  
+Select a linear scaling factor, where values >1 show images larger than their original pixel resolution size and values <1 show them smaller. Default = 1 shows unscaled images and is almost always acceptable. 
+>  This feature is most useful if viewing very large or small images, and especially if viewing small images on a small or high resolution screen such as a laptop. Any decimal value >0 is acceptable (though if you choose a very large number, some images may be only partially displayed if the scaled version is larger than the pixels available).  
 
 **Show**  
 This is a drop down menu for defining a size range of images to view.  
