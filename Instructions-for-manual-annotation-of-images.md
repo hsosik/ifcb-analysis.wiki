@@ -129,7 +129,7 @@ From the File menu in the **Edit Configuration** window, you can save configurat
 ## **Manual Annotation**  
 Once a configuration has been loaded from a file or manually defined in [Edit Configuration](#edit-configuration), annotations can be made. 
 
-From the startMC panel, click the **Start Manual Classify** button. The full screen Manaul Classification window should appear. 
+From the startMC panel, click the **Start Manual Classify** button. The full screen Manaul Classify window should appear. 
 
 There are a number of ways to set up and efficiently make annotations. Here are a few important points and a description of the simplest case.
 
