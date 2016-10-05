@@ -207,7 +207,7 @@ Once again, this is a good time to experiment with the available options, and se
 Clicking the Quit button from the startMC panel, closes the panel and returns to the MATLAB command prompt. If the Quit button is grayed out, ensure that you have already quit from the Edit Configuration and Manual Classifications windows.
 
 ***
-#**Troubleshooting**  
+##**Troubleshooting**  
 * Errors occur that prevent the Edit Configuration screen successfully displaying  
 
 1. Restart with the default configuration: **startMC('default)**  
