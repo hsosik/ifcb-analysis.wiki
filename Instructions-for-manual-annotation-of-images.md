@@ -209,7 +209,11 @@ Clicking the Quit button from the startMC panel, closes the panel and returns to
 ***
 ##**Troubleshooting**  
 
-####* Some items appear off the top, bottom, or sides of the ManageMCconfig window
+####* Some items appear off the top, bottom, or sides of the ManageMCconfig window  
+
+Quit manual classify and Exit from MATLAB. 
+Adjust your screen resolution to the highest resolution available.
+Open MATLAB again and run startMC. 
 
 ####* Errors occur that prevent the Edit Configuration screen successfully displaying  
 
