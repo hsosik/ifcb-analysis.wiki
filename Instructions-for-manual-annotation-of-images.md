@@ -210,5 +210,5 @@ Clicking the Quit button from the startMC panel, closes the panel and returns to
 #**Troubleshooting**  
 Errors occur that prevent the Edit Configuration screen successfully displaying  
  Restart with the default configuration: **startMC('default)**  
- Then load and edit an existing configuration, if desired ([Saving and Loading Configuration Files](#Saving-and-Loading-Configuration-Files))
+ Then load and edit an existing configuration, if desired ([Saving and Loading Configuration Files](#saving-and-loading-configuration-files)) [Manual Annotation](#manual-annotation),
 
