@@ -208,6 +208,9 @@ Clicking the Quit button from the startMC panel, closes the panel and returns to
 
 ***
 ##**Troubleshooting**  
+
+####* 	Some items appear off the top, bottom, or sides of the ManageMCconfig window
+
 ####* Errors occur that prevent the Edit Configuration screen successfully displaying  
 
 1. Restart with the default configuration: **startMC('default)**  
