@@ -213,3 +213,7 @@ Clicking the Quit button from the startMC panel, closes the panel and returns to
 1. Restart with the default configuration: **startMC('default)**  
 1. Then load and edit an existing configuration, if desired ([Saving and Loading Configuration Files](#saving-and-loading-configuration-files)).
 
+* Nothing happens when I click the **Start Manual Classify** button from the starMC panel.  
+
+1. Return to the Edit Configuration panel and make sure one or more categories are highlighted (for display) in the class list pane.  
+1. If the problem persists: You may have no images to display in the selected categories. This will be reported on the MATLAB command line with the message “No images in class:”.  Return to Edit Configuration and choose new categories or new ROI files. 
