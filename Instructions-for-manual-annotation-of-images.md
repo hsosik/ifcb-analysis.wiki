@@ -151,7 +151,7 @@ There are a number of ways to set up and efficiently make annotations. Here are 
 >
 >**Class = Category** (used interchangeably)  
 
-**Important features of Manual Classify:**  
+####**Important features of Manual Classify:**  
 * Your entire class list appears in red along the left (and possibly right) of the screen. Use this to select the destination class when annotating images. If your list is long enough, the box will appear with a scroll bar.   
 * Name of the current class and file in red at the top of the screen.  
 * Images in the current class are displayed within the central axes (and show up on more than one screen if necessary).  
@@ -159,7 +159,7 @@ There are a number of ways to set up and efficiently make annotations. Here are 
 
 ![manual classify screen edited outlining](https://cloud.githubusercontent.com/assets/14059636/19086194/27d4d4d6-8a3b-11e6-81ca-95a8a284589d.PNG)  
 
-**Basic operation of Manual Classify:**  
+####**Basic operation of Manual Classify:**  
 * Select a destination class by clicking on a class within the list. The selected class will be highlighted blue.  
 * Click on one or more images that you wish to assign to the destination class. You may click anywhere within a ROI box to include it. When you are done selecting, press the **Enter** key to store those results. Little red numbers corresponding to the destination class will appear in the location of every click. 
 * If desired, choose a new destination class and repeat the previous step.   
@@ -171,7 +171,7 @@ There are a number of ways to set up and efficiently make annotations. Here are 
  > At any time, you can change the class assigned to an image by selecting a different destination class and clicking on the ROI, even if you have already clicked that same ROI once or more). For example, if the same ROI is clicked twice before changing current class, two red numbers will still be displayed on the ROI, but the stored results will reflect only the last destination class selected.   
 
 
-**Additional functions available in the menus or using ctrl+:**  
+####**Additional functions available in the menus or using ctrl+:**  
 
 1. Change class:  
   *  Next class (or Ctrl+N)  
@@ -186,7 +186,7 @@ There are a number of ways to set up and efficiently make annotations. Here are 
 1. Change set: Only available if there is more than one set in the current class. This will depend on your set size in the configuration file and the number of images in a class. Change set is a drop down menu of all of the numbers of the first image in each set.  
 1. Options: Here you can access and change some of the same options that are in the configuration editor without quitting manual classify. But, after editing the options you will be returned to the first set of the current class.  
 
-**Select All:**  
+####**Select All:**  
 
 1. **SELECT all page** The rectangle around “SELECT all page”, to the upper left of the displayed ROIs, functions exactly the same as selecting a single ROI. Click on a destination class and then click “SELECT all page” and press “enter” and a red number will appear there. This is equivalent to clicking on every ROI on the page individually.  
 1. **SELECT remaining in class** For this case, select the destination class, and then click the circle to the left of the text. The ROIs on the current page and all subsequent pages of the class will be moved to the destination class.  
