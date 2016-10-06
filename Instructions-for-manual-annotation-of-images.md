@@ -16,10 +16,10 @@ Running **startMC** allows you to:
 1. Edit the configuration file required for manual classification of ROI files from IFCB images  
 1. Manually annotate images  
 1. Save result files of all annotations
-
+***
 ## **Advice to users:**  
 Assume there will be more than one user of an IFCB data set or time series. Even if starting with one user, future collaborators, graduate students or technicians may also contribute to image annotation, or lead associated side projects. With this assumption, everyone in the user group should work from the same class list and the same result files stored in a common location. Combining result files from two users after the fact will be tricky. In addition, always back up manual result files! Other IFCB data products (e.g., blob images, feature files) can be reproduced with computing time, but manual result files represent many hours of work that cannot be automatically reproduced.
-
+***
 ## **Getting Started**  
 1. If you have not already cloned the ifcb-analysis code repository, installed MATLAB, and configured paths in MATLAB, follow the instructions [here](https://github.com/hsosik/ifcb-analysis/wiki).  
 1. Open MATLAB and type `startMC` on the command line.  
@@ -32,7 +32,7 @@ Assume there will be more than one user of an IFCB data set or time series. Even
 >Hint: If you started with a previous configuration, you can skip Edit Configuration and proceed directly to [Manual Annotation](#manual-annotation), if desired.
 
 > Note: When startMC is running, the startMC window will remain open though its buttons will be inactive any time you have either the Edit Configuration or the Manual Classify window open. You will also see the original MATLAB window with command prompt, but that instance of MATLAB is busy running startMC and it cannot effectively be used for any other operations (until you Quit from startMC). You can launch another instance of MATLAB if you need to use MATLAB at the same time as startMC. 
-
+***
 ##**Edit Configuration**
 
 These instructions assume a blank slate in the configuration editor (default configuration), or that you have not previously used Manual Classify on your computer. At any time, you can return to the default configuration from the configuration editor menu:  **File -> Reset default configuration (Ctrl +R).** 
@@ -137,7 +137,7 @@ From the File menu in the **Edit Configuration** window, you can save configurat
 
 #### Close the Configuration Editor
 Once your configuration settings are complete. Press the **Return to startMC** button. The configuration editor window will close. You are now ready to proceed to [**Manual Annotation**](#manual-annotation). 
-
+***
 ## **Manual Annotation**  
 Once a configuration has been loaded from a file or manually defined in [Edit Configuration](#edit-configuration), annotations can be made. 
 
