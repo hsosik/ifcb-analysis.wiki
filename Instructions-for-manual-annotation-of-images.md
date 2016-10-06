@@ -45,17 +45,17 @@ These instructions assume a blank slate in the configuration editor (default con
 **Display images by size**  
 Check this option to display images within each class by size (images with largest y-dimension will be shown first). Otherwise images will be displayed in the order in which they were acquired (lowest ROI number first).
 
-**Images in a set**  
+####**Images in a set**  
 This defines the largest number of images that will be loaded at one time. 
 > For example, if there are 1200 images in one class and **Images in a set = 200,** the annotation software will load the images in six sets of 200. This can be helpful for reducing loading time, or jumping to the middle of a class containing many images. 
 ***
 > Choose a very large number (e.g., 20000) if you want all images in a class to load at once.
 
-**Image scale factor**  
+####**Image scale factor**  
 Select a linear scaling factor, where values >1 show images larger than their original pixel resolution size and values <1 show them smaller. Default = 1 shows unscaled images and is almost always acceptable. 
 >  This feature is most useful if viewing very large or small images, and especially if viewing small images on a small or high resolution screen such as a laptop. Any decimal value >0 is acceptable (though if you choose a very large number, some images may be only partially displayed if the scaled version is larger than the pixels available).  
 
-**Show**  
+####**Show**  
 Select from a drop down menu to define a size range of images to view.  
 Choosing **All** (default) means all images will be displayed.  
 If **Larger** or **Smaller** is selected, additional boxes will appear to enter size thresholds. 
@@ -63,28 +63,28 @@ If **Larger** or **Smaller** is selected, additional boxes will appear to enter 
 ***
 >Hint: You can always complete annotations with a size threshold enabled and then do on a second round with the threshold disabled to make any additional missed annotations.  
 
-**Verbose mode**  
+####**Verbose mode**  
 Checking or unchecking Verbose mode does not affect the function of manual classify. If working in Verbose mode, more information about class and set progress is displayed in the MATLAB command window.  
 
-**Max in left category list**  
+####**Max in left category list**  
 The class list can extend on the left and right sides of the screen, starting in the upper left side. If the list is longer than the screen height, it will be displayed with a scroll bar. You may limit the number of classes displayed on the left side by setting this value; the remaining classes in your list will then be displayed on the right. 
 
 >Hint: Since scrolling can be inefficient, it is generally best to split long lists between the left and right sides of the screen. The number of classes that fit in a pane without scrolling depends on screen size and resolution and **font size** setting.
 
-**List font size**  
+####**List font size**  
 Set the point size of the text in the class list panes. The default value (8) usually works well.  
 
-**Default category**  
+####**Default category**  
 If you are starting from unclassified files, all of your images will start out in your default category. Any images that are not annotated will be labeled with the default category number in the manual result files. It is not advisable to change the default category within a data set.  
 
-**Scale bar length**  
+####**Scale bar length**  
 Enter a number specifying the length (in micrometers) of the scale bar to be shown with each panel of images. 
 
-**Pixels per micron**  
+####**Pixels per micron**  
 Enter a number that specifies how many pixels correspond to each micrometer of length in your images.  
 >Hint: You can derive an estimate for your instrument by evaluating known-sized cells and/or beads. Keep in mind that the optical halo around cells and beads may differ and that conversion will depend on image quality (focus).  
 
-**Alphabetize category list**  
+####**Alphabetize category list**  
 If checked, the class selection list will display in alphabetical order.
 If unchecked, the list will display in order of class numbers. 
 
@@ -92,11 +92,11 @@ If unchecked, the list will display in order of class numbers.
 In this section you will configure all of the paths (folders) and select files to annotate. Your selections will be displayed in the green panel on the right side of the window. If your selections are displayed in red text, your path/file combinations cannot be found at the specified drive location.  
 >Hint: You will not be able to annotate images if you see selected path/file combinations that appear in red text. Double check and appropriately modify your file locations until everything is black.  
 
-**Manual result path**  
+####**Manual result path**  
 Browse to select the location where your manual files are or will be stored. Ideally, this should be a common location shared with other users in your lab/group.  
 >Hint: You may also type or copy/paste a drive location directly in the text box.  
 
-**File selection**  
+####**File selection**  
 
 1. Choose a file selection mode. Pick either **Select ROI files** (use this option if you want to choose one or more raw data files to annotate) or **Select existing manual files** (generally use this option if you want to continue working with files that are already partially annotated).  
 >Note: The behavior of the Manual Classification module does not depend on which method you use to choose one or more files to annotate. Use whichever file selection mode seems most convenient.
@@ -111,18 +111,18 @@ Browse to select the location where your manual files are or will be stored. Ide
 
 Once files are selected, they should appear with their corresponding paths in the green panel on the right of the side window under Manual result files and Image files. When all of the paths are correct all of the text will be black.  
 
-**Start from classifier**  
+####**Start from classifier**  
 If you have already run an automated classifier on your data, you may wish to start from those results and use manual annotation to correct any errors or further refine broad or mixed group classes. To enable this option, click the box next to **Start from classifier** and then browse to the correct **Class file path**. Note that a third box in the right hand green panel should also appear and list the corresponding class files.  
 
 ###Creating or loading a **Category List**  
 In the peach panel, you need to create or load an existing class list. It is advisable to use the _same list within one lab group_ and share the list and alert others if you are adding to the list. Once your list is established, always add to the end of it, not to the beginning or the middle.  
 
-**Load/Edit**  
+####**Load/Edit**  
 This button will open the **Manage Class Labels** window where you can either type in a new class list or load / save a list from a file. Use the **Add class to end of list** button to enter new class labels. If you need to change a label (e.g., correct a spelling error), select the **Edit existing class** check box and then edit directly in the cell of the label you wish to change. 
 >Note: Change existing labels with caution, if you have annotations already stored with the old label. 
 Once your list is complete, save it and click the **Back to MCconfig** button. The **Manage Class Labels** window will close. 
 
-**Highlight categories to view**
+####**Highlight categories to view**
 
 After your class list is loaded, select the categories you wish to view in the Manual Classify window. Most commonly, check the highlight all box (default).
  
@@ -132,10 +132,10 @@ If you wish to select only one or a few categories, uncheck the **highlight all*
 
 At least one category must be highlighted to proceed with manual classification.  
 
-### Saving and Loading Configuration Files
+#### Saving and Loading Configuration Files
 From the File menu in the **Edit Configuration** window, you can save configuration settings to a file. From the same menu, saved configurations can be loaded from a file at the start of the next session. After loading a file, make any desired changes in settings as described in [Edit Configuration](#edit-configuration), save the revised settings if desired. 
 
-### Close the Configuration Editor
+#### Close the Configuration Editor
 Once your configuration settings are complete. Press the **Return to startMC** button. The configuration editor window will close. You are now ready to proceed to [**Manual Annotation**](#manual-annotation). 
 
 ## **Manual Annotation**  
