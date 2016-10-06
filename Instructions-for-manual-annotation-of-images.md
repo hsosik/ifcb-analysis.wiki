@@ -26,7 +26,7 @@ Assume there will be more than one user of an IFCB data set or time series. Even
 
 ***  
 
-## **Getting Started**  
+# **Getting Started**  
 1. If you have not already cloned the ifcb-analysis code repository, installed MATLAB, and configured paths in MATLAB, follow the instructions [here](https://github.com/hsosik/ifcb-analysis/wiki).  
 1. Open MATLAB and type `startMC` on the command line.  
 
@@ -41,7 +41,7 @@ Assume there will be more than one user of an IFCB data set or time series. Even
 
 ***  
 
-##**Edit Configuration**
+#**Edit Configuration**
 
 These instructions assume a blank slate in the configuration editor (default configuration), or that you have not previously used Manual Classify on your computer. At any time, you can return to the default configuration from the configuration editor menu:  **File -> Reset default configuration (Ctrl +R).** 
 > Note: If you already have a saved configuration file, proceed to [Saving and Loading Configuration Files](#saving-and-loading-configuration-files)
@@ -146,7 +146,7 @@ From the File menu in the **Edit Configuration** window, you can save configurat
 #### Close the Configuration Editor
 Once your configuration settings are complete. Press the **Return to startMC** button. The configuration editor window will close. You are now ready to proceed to [**Manual Annotation**](#manual-annotation). 
 ***
-## **Manual Annotation**  
+# **Manual Annotation**  
 Once a configuration has been loaded from a file or manually defined in [Edit Configuration](#edit-configuration), annotations can be made. 
 
 From the startMC panel, click the **Start Manual Classify** button. The full screen Manaul Classify window should appear. 
@@ -215,7 +215,7 @@ Once again, this is a good time to experiment with the available options, and se
 Clicking the Quit button from the startMC panel, closes the panel and returns to the MATLAB command prompt. If the Quit button is grayed out, ensure that you have already quit from the Edit Configuration and Manual Classifications windows.
 
 ***
-##**Troubleshooting**  
+#**Troubleshooting**  
 
 ####* Some items appear off the top, bottom, or sides of the ManageMCconfig window  
 
