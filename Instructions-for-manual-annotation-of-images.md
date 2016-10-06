@@ -6,6 +6,7 @@
 [[Troubleshooting|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#troubleshooting]]  
 
 ***
+
 ## **Summary:**
 
 Manual annotation allows one or more people to specify class labels (e.g., taxonomic names or other identifying strings) and then identify images that belong in each class. This can be used for class-specific data analysis (such as producing a time series of class-specific concentration or biomass) and is also necessary to produce training sets for supervised classification. 
