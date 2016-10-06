@@ -42,7 +42,7 @@ These instructions assume a blank slate in the configuration editor (default con
 
 
 ###**Display Settings (Blue panel in the configuration editor):**
-**Display images by size**  
+####**Display images by size**  
 Check this option to display images within each class by size (images with largest y-dimension will be shown first). Otherwise images will be displayed in the order in which they were acquired (lowest ROI number first).
 
 ####**Images in a set**  
