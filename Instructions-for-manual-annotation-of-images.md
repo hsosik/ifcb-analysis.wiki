@@ -1,4 +1,4 @@
-##Quick Topic Links:  
+#Quick Topic Links:  
 [[Advice to users|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#advice-to-users-1]]  
 [[Getting Started|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#getting-started]]  
 [[Configuration Editor|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#edit-configuration]]  
@@ -7,7 +7,7 @@
 
 ***
 
-## **Summary:**
+# **Summary:**
 
 Manual annotation allows one or more people to specify class labels (e.g., taxonomic names or other identifying strings) and then identify images that belong in each class. This can be used for class-specific data analysis (such as producing a time series of class-specific concentration or biomass) and is also necessary to produce training sets for supervised classification. 
 
@@ -21,7 +21,7 @@ Running **startMC** allows you to:
 
 ***  
 
-## **Advice to users:**  
+# **Advice to users:**  
 Assume there will be more than one user of an IFCB data set or time series. Even if starting with one user, future collaborators, graduate students or technicians may also contribute to image annotation, or lead associated side projects. With this assumption, everyone in the user group should work from the same class list and the same result files stored in a common location. Combining result files from two users after the fact will be tricky. In addition, always back up manual result files! Other IFCB data products (e.g., blob images, feature files) can be reproduced with computing time, but manual result files represent many hours of work that cannot be automatically reproduced.  
 
 ***  
