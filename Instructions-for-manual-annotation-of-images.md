@@ -217,12 +217,13 @@ There are a number of ways to set up and efficiently make annotations. The secti
 
 > Note: After editing **Options**, the current class will be displayed starting from the first page of images.   
 
-####**Select All** buttons on [Manual Classify screen](#manual-classify-window-example) 
+####**SELECT All** buttons on [Manual Classify screen](#manual-classify-window-example) 
 
-1. **SELECT all page** The rectangle around “SELECT all page”, to the upper left of the displayed ROIs, functions exactly the same as selecting a single ROI. Click on a destination class and then click “SELECT all page” and press “enter” and a red number will appear there. This is equivalent to clicking on every ROI on the page individually.  
-1. **SELECT remaining in class** For this case, select the destination class, and then click the circle to the left of the text. The ROIs on the current page and all subsequent pages of the class will be moved to the destination class.  
+1. **SELECT all page** The rectangle around “SELECT all page”, to the upper left of the displayed ROIs, functions similarly to selecting a single ROI. Click on a destination class and then click anywhere with the grey box around “SELECT all page”; press “Enter” and a red number will appear there. **This is equivalent to clicking on every ROI on the page individually.**
+  
+1. **SELECT remaining in class** For this case, select the destination class, and then click the **SELECT remaining in class** button (to the left of the text). In this case, the ROIs on the current page and all subsequent pages of the current class will be moved to the destination class. NOTE: No ROIs on previous pages of the class will be affected. 
 
-If select all is used effectively, it can really save time spent clicking. If more than half the ROIs on a page need to be moved to the same class, click select all. Then, “unclick” ROIs that should not move, or have a different destination class.  
+If these SELECT all features are used effectively, they can save a lot of time spent clicking. If more than half the ROIs on a page need to be moved to the *same* class, use select all. Then, continue with separate destination classes and ROI selections to correct any cases that you did not want to include in the select all operation. **Remember**, only that last destination class selected for a ROI is stored in the result file. 
 
 For example: When viewing class “_Chaetoceros_”, you see some _Chaetoceros_, but more chains of _Thalassiosira_. _Thalassiosira_ will be your destination class.  
 
