@@ -162,7 +162,7 @@ There are a number of ways to set up and efficiently make annotations. The secti
 >
 >**Current class** = The currently viewed class. The class label is displayed in red text across the top of the image mosaic. 
 >
->**Destination class** = Class to which you are moving ROIs. This is the selected class in the numbered category list along the left side of the screen (and continues onto the right side if your list is longer than **max in left category list** as set in the configuration). 
+>**Destination class** = Class to which you are moving ROIs. This is the selected class in the numbered category list along the left side of the screen (or in the continuation on the right side if your list is longer than **max in left category list** as set in the configuration). 
 >
 >**Class = Category** (used interchangeably)  
 
