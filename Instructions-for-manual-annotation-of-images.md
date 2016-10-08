@@ -154,7 +154,7 @@ Once your configuration settings are complete, press the **Return to startMC** b
 # **Manual Annotation**  
 Once a configuration has been loaded from a file or manually defined in [Edit Configuration](#edit-configuration), annotations can be made. 
 
-From the [startMC panel](#startmc-panel), click the **Start Manual Classify** button. The full screen Manaul Classify window should appear. 
+From the [startMC panel](#startmc-panel), click the **Start Manual Classify** button. The full screen [Manual Classify window](#manual-classify-window-example) should appear. 
 
 There are a number of ways to set up and efficiently make annotations. Here are a few important points and a description of the simplest case.
 
@@ -170,6 +170,7 @@ There are a number of ways to set up and efficiently make annotations. Here are 
 * Images in the current class are displayed within the central axes (and show up on more than one screen if necessary).  
 * Menu options appear along the upper left of the screen.  
 
+#####Manual Classify window example
 ![manual classify screen edited outlining](https://cloud.githubusercontent.com/assets/14059636/19086194/27d4d4d6-8a3b-11e6-81ca-95a8a284589d.PNG)  
 
 ####**Basic operation of Manual Classify:**  
