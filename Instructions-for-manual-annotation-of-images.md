@@ -33,6 +33,7 @@ Assume there will be more than one user of an IFCB data set or time series. Even
       > Hint: This will launch with the most recent configuration (if one exists). You can type startMC(‘default’) to force start up with the default configuration. You can also force start up with a specific saved configuration by inserting the saved configuration file name: e.g., `startMC(‘your_config_path and_filename_here’)` or, if your file is saved in the default path or most recently used path, `startMC('your_filename_here')`.
 
 1. A small window will open with three buttons: [Edit Configuration](#edit-configuration), [Start Manual Classify](#manual-annotation), and [Quit](#quit). Click on Edit Configuration.  
+#####startMC panel
 ![startmcsmaller](https://cloud.githubusercontent.com/assets/14059636/19080109/001e2a08-8a24-11e6-84ed-0324447811bc.png)
 
 >Hint: If you started with a previous configuration, you can skip Edit Configuration and proceed directly to [Manual Annotation](#manual-annotation), if desired.
@@ -153,7 +154,7 @@ Once your configuration settings are complete, press the **Return to startMC** b
 # **Manual Annotation**  
 Once a configuration has been loaded from a file or manually defined in [Edit Configuration](#edit-configuration), annotations can be made. 
 
-From the startMC panel, click the **Start Manual Classify** button. The full screen Manaul Classify window should appear. 
+From the [startMC panel](#startmc-panel), click the **Start Manual Classify** button. The full screen Manaul Classify window should appear. 
 
 There are a number of ways to set up and efficiently make annotations. Here are a few important points and a description of the simplest case.
 
