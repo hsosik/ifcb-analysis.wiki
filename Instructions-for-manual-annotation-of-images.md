@@ -61,7 +61,7 @@ This defines the largest number of images that will be loaded at one time.
 
 ####**Image scale factor**  
 Select a linear scaling factor, where values >1 show images larger than their original pixel resolution size and values <1 show them smaller. Default = 1 shows unscaled images and is almost always acceptable. 
->  This feature is most useful if viewing very large or small images, and especially if viewing small images on a small or high resolution screen such as a laptop. Any decimal value >0 is acceptable (though if you choose a very large number, some images may be only partially displayed if the scaled version is larger than the pixels available).  
+>  This feature is most useful if viewing very large or small images, and especially if viewing small images on a small or high resolution screen such as a laptop. Any decimal value >0 is acceptable (though if you choose a very large number, some images may be only partially displayed if the scaled version is larger than the pixels available on your screen).  
 
 ####**Show**  
 Select from a drop down menu to define a size range of images to view.  
