@@ -85,7 +85,7 @@ Set the point size of the text in the class list panes. The default value (8) us
 ####**Default category**  
 Select from a pull down list to specify a class label. If you are starting from unclassified files, all of your images will start out in this default category. Any images that are not annotated will be labeled with the default category number in the manual result files. It is not advisable to change the default category within a data set.  
 
->Hint: It can be helpful to include a miscellaneous class label (e.g., 'other') in your category list and to use that as your default. It can also be efficient to set the default class to be the image type most common in a dataset (e.g., 'miscellaneous nanoplankton').   
+>Hint: It can be helpful to include a miscellaneous class label (e.g., 'other') in your category list and to use that as your default. It can also be efficient to set the default class to the image type most common in a dataset (e.g., 'miscellaneous nanoplankton').   
 
 ####**Scale bar length**  
 Enter a number specifying the length (in micrometers) of the scale bar to be shown with each panel of images. 
