@@ -241,10 +241,11 @@ Clicking the **Quit** button from the [startMC panel](#startmc-panel) closes the
 ***
 #**Troubleshooting**  
 
-####* Some items appear off the top, bottom, or sides of the ManageMCconfig window  
+####* Some items appear off the top, bottom, or sides of the ManageMCconfig or the Manual Classify window  
 
 1. Quit manual classify and Exit from MATLAB. 
-1. Adjust your screen resolution to the highest resolution available.  
+1. Adjust your screen resolution to the highest resolution available.
+1. In MSWindows, ensure that your display options have "size of text, apps, and other items" set to 100% (or less).    
 1. Open MATLAB again and run startMC. 
 
 ####* Errors occur that prevent the Edit Configuration screen successfully displaying  
@@ -252,7 +253,7 @@ Clicking the **Quit** button from the [startMC panel](#startmc-panel) closes the
 1. Restart with the default configuration: **startMC('default)**  
 1. Then load and edit an existing configuration, if desired ([Saving and Loading Configuration Files](#saving-and-loading-configuration-files)).
 
-####* Nothing happens when I click the **Start Manual Classify** button from the starMC panel.  
+####* Nothing happens when I click the **Start Manual Classify** button from the startMC panel.  
 
 1. Return to the Edit Configuration panel and make sure one or more categories are highlighted (for display) in the class list pane.  
-1. If the problem persists: You may have no images to display in the selected categories. This will be reported on the MATLAB command line with the message “No images in class:”.  Return to Edit Configuration and choose new categories or new ROI files. 
+1. If the problem persists: You may have no images to display in the selected categories. This will be reported on the MATLAB command line with the message “No images in class:”. Return to Edit Configuration and choose new categories or new ROI files. 
