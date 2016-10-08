@@ -145,7 +145,7 @@ If you wish to select only one or a few categories, uncheck the **highlight all*
 At least one category must be highlighted to proceed with manual classification.  
 
 #### Saving and Loading Configuration Files
-From the File menu in the **Edit Configuration** window, you can save configuration settings to a file. From the same menu, saved configurations can be loaded from a file at the start of the next session. After loading a file, make any desired changes in settings as described in [Edit Configuration](#edit-configuration), save the revised settings if desired. 
+From the File menu in the [**Edit Configuration**](#managemcconfig-example) window, you can save configuration settings to a file. From the same menu, saved configurations can be loaded from a file at the start of the next session. After loading a file, make any desired changes in settings as described in [Edit Configuration](#edit-configuration), save the revised settings if desired. 
 
 #### Close the Configuration Editor
 Once your configuration settings are complete. Press the **Return to startMC** button. The configuration editor window will close. You are now ready to proceed to [**Manual Annotation**](#manual-annotation). 
