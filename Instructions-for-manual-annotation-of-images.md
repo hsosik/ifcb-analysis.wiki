@@ -189,7 +189,9 @@ There are a number of ways to set up and efficiently make annotations. The secti
  > At any time, you can change the class assigned to an image by selecting a different destination class and clicking on the ROI, even if you have already clicked that same ROI once or more). For example, if the same ROI is clicked twice before changing current class, two red numbers will still be displayed on the ROI, but the stored results will reflect only the last destination class selected.   
 
 
-####**Additional functions available in the menus or using ctrl+:**  
+####**Additional functions available in the menus (or via Ctrl+ hotkey sequences):**  
+
+> The hotkey designations are reliable in MATLAB running under MSWindows, but seem to be bug prone under current Mac OS installations. 
 
 1. Change class:  
   *  Next class (or Ctrl+N)  
