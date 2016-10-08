@@ -191,12 +191,16 @@ There are a number of ways to set up and efficiently make annotations. The secti
 
 ####**Additional functions available in the menus (or via Ctrl+ hotkey sequences):**  
 
-> The hotkey designations are reliable in MATLAB running under MSWindows, but seem to be bug prone under current Mac OS installations. 
+> Warning: The hotkey designations are reliable in MATLAB running under MSWindows, but seem to be bug prone under current Mac OS installations. 
 
 1. Change class:  
   *  Next class (or Ctrl+N)  
   *  Previous class (or Ctrl +P)  
-  *  Jump to selected class (or Ctrl +J). This is the only case in which the blue highlighted class is associated with the class to view instead of the destination class for annotations. Click on the class to jump to, and press Ctrl +J. 
+  *  Jump to selected class (or Ctrl +J). This is the only case in which the blue highlighted class is associated with the class to view instead of the destination class for annotations. Click on the class to jump to and press Ctrl +J. Now the class selected from the list will be the new current class and should appear in the label above the image mosaic as usual. 
+
+> If the user requests a class jump to a class that contains no images, the current class will not change and a red text note along the bottom of the display will indicated that the jump was not made since the requested class is empty. 
+
+> If the user requests next or previous class, the current class disaplayed will be the next one in sequence (forward or backward) that contains images to display. Any classes that contain no images will be skipped. 
 
 1. Change file:  
  * Next File (or Ctrl+L) : Move to the next file in the list in the configuration file.  
