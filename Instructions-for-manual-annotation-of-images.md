@@ -131,6 +131,7 @@ You need to create or load an existing list of class labels. It is advisable to 
 ####**Load/Edit**  
 This button will open the **Manage Class Labels** window where you can either type in a new class list or load / save a list from a file. Use the **Add class to end of list** button to enter new class labels. If you need to change a label (e.g., correct a spelling error), select the **Edit existing class** check box and then edit directly in the cell of the label you wish to change. 
 >Note: Change existing labels with caution, if you have annotations already stored with the old label. 
+
 Once your list is complete, save it and click the **Back to MCconfig** button. The **Manage Class Labels** window will close. 
 
 ####**Highlight categories to view**
