@@ -210,10 +210,10 @@ There are a number of ways to set up and efficiently make annotations. The secti
  * Jump to selected file (or Ctrl+M): Open a list of all of files (specified during configuration) and move to the one selected by the user. 
 
 1. Change set: 
-* This menu option is only available if there is more than one set in the current class. This will depend on your set size in the configuration file and the number of images in a class. Choose the set you wish to display by selecting from the drop down menu that shows the consecutive numbers of the first image in each set.   
+ * This menu option is only available if there is more than one set in the current class. This will depend on your set size in the configuration file and the number of images in a class. Choose the set you wish to display by selecting from the drop down menu that shows the consecutive numbers of the first image in each set.   
 
 1. Options: 
-* This menu item allows the user to make on-the-fly changes to some the same options that are set in the configuration editor. These changes only apply during the current session (change them in the configuration editor if you want them to be saved for future sessions). 
+ * This menu item allows the user to make on-the-fly changes to some the same options that are set in the configuration editor. These changes only apply during the current session (change them in the configuration editor if you want them to be saved for future sessions). 
 
 > Note: After editing options, the current class will be displayed starting from the first page of images.   
 
