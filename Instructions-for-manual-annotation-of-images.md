@@ -209,8 +209,13 @@ There are a number of ways to set up and efficiently make annotations. The secti
  * Previous File (or Ctrl+K): Move to the next file in the list in the configuration file.  
  * Jump to selected file (or Ctrl+M): Open a list of all of files (specified during configuration) and move to the one selected by the user. 
 
-1. Change set: Only available if there is more than one set in the current class. This will depend on your set size in the configuration file and the number of images in a class. Change set is a drop down menu of all of the numbers of the first image in each set.  
-1. Options: Here you can access and change some of the same options that are in the configuration editor without quitting manual classify. But, after editing the options you will be returned to the first set of the current class.  
+1. Change set: 
+* This menu option is only available if there is more than one set in the current class. This will depend on your set size in the configuration file and the number of images in a class. Choose the set you wish to display by selecting from the drop down menu that shows the consecutive numbers of the first image in each set.   
+
+1. Options: 
+* This menu item allows the user to make on-the-fly changes to some the same options that are set in the configuration editor. These changes only apply during the current session (change them in the configuration editor if you want them to be saved for future sessions). 
+
+> Note: After editing options, the current class will be displayed starting from the first page of images.   
 
 ####**Select All:**  
 
