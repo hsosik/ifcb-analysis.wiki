@@ -200,7 +200,9 @@ There are a number of ways to set up and efficiently make annotations. The secti
 
 > If the user requests a jump to a class that contains no images, the jump will be aborted. The current class will not change and a red text note along the bottom of the display will indicate that the jump was not made since the requested class is empty. 
 
-> If the user requests a change to next or previous class, the new current class displayed will be the next one in sequence (forward or backward) that contains images to display. Any classes that contain no images will be skipped. 
+> If the user requests a change to next or previous class, any classes that contain no images will be skipped. The new current class displayed will be the next one in sequence (forward or backward) that contains images to display. 
+
+> If the user requests a change to the previous class while the first class is already the current class, no change will be made. If the user requests a change to the next class while the last class is already the current class, the display will advance to the start of the next file.
 
 1. Change file:  
  * Next File (or Ctrl+L): Move to the next file in the list in the configuration file.  
