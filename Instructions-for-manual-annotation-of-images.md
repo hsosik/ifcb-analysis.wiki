@@ -215,9 +215,9 @@ There are a number of ways to set up and efficiently make annotations. The secti
 1. Options: 
  * This menu item allows the user to make on-the-fly changes to some the same options that are set in the configuration editor. These changes only apply during the current session (change them in the configuration editor if you want them to be saved for future sessions). 
 
-> Note: After editing options, the current class will be displayed starting from the first page of images.   
+> Note: After editing **Options**, the current class will be displayed starting from the first page of images.   
 
-####**Select All:**  
+####**Select All** buttons on [Manual Classify screen](#manual-classify-window-example) 
 
 1. **SELECT all page** The rectangle around “SELECT all page”, to the upper left of the displayed ROIs, functions exactly the same as selecting a single ROI. Click on a destination class and then click “SELECT all page” and press “enter” and a red number will appear there. This is equivalent to clicking on every ROI on the page individually.  
 1. **SELECT remaining in class** For this case, select the destination class, and then click the circle to the left of the text. The ROIs on the current page and all subsequent pages of the class will be moved to the destination class.  
