@@ -156,8 +156,10 @@ Once a configuration has been loaded from a file or manually defined in [Edit Co
 
 From the [startMC panel](#startmc-panel), click the **Start Manual Classify** button. The full screen [Manual Classify window](#manual-classify-window-example) should appear. 
 
-There are a number of ways to set up and efficiently make annotations. Here are a few important points and a description of the simplest case.
+There are a number of ways to set up and efficiently make annotations. The sections below provide a few important points and a description of the simplest case.
 
+>Some terminology:
+>
 >**Current class** = The currently viewed class. The class label is displayed in red text across the top of the image mosaic. 
 >
 >**Destination class** = Class to which you are moving ROIs. This is the selected class in the numbered category list along the left side of the screen (and continues onto the right side if your list is longer than **max in left category list** as set in the configuration). 
