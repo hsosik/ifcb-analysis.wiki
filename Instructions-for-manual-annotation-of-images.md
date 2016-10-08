@@ -195,8 +195,8 @@ There are a number of ways to set up and efficiently make annotations. The secti
 
 1. Change class:  
   *  Next class (or Ctrl+N)  
-  *  Previous class (or Ctrl +P)  
-  *  Jump to selected class (or Ctrl +J). This is the only case in which the blue highlighted class is associated with the class to view instead of the destination class for annotations. Click on the class to jump to and press Ctrl +J. Now the class selected from the list will be the new current class and should appear in the label above the image mosaic as usual. 
+  *  Previous class (or Ctrl+P)  
+  *  Jump to selected class (or Ctrl+J). This is the only case in which the blue highlighted class is associated with the class to view instead of the destination class for annotations. Click on the class to jump to and press Ctrl +J. Now the class selected from the list will be the new current class and should appear in the label above the image mosaic as usual. 
 
 > If the user requests a jump to a class that contains no images, the jump will be aborted. The current class will not change and a red text note along the bottom of the display will indicate that the jump was not made since the requested class is empty. 
 
@@ -204,8 +204,8 @@ There are a number of ways to set up and efficiently make annotations. The secti
 
 1. Change file:  
  * Next File (or Ctrl+L) : Move to the next file in the list in the configuration file.  
- * Previous File (or Ctrl + K)  
- * Jump to selected file (or Ctrl + M): Opens a list of all of the files in the configuration file to choose from. 
+ * Previous File (or Ctrl+K)  
+ * Jump to selected file (or Ctrl+M): Opens a list of all of the files in the configuration file to choose from. 
 
 1. Change set: Only available if there is more than one set in the current class. This will depend on your set size in the configuration file and the number of images in a class. Change set is a drop down menu of all of the numbers of the first image in each set.  
 1. Options: Here you can access and change some of the same options that are in the configuration editor without quitting manual classify. But, after editing the options you will be returned to the first set of the current class.  
