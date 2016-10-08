@@ -65,11 +65,11 @@ Select a linear scaling factor, where values >1 show images larger than their or
 
 ####**Show**  
 Select from a drop down menu to define a size range of images to view.  
-Choosing **All** (default) means all images will be displayed.  
-If **Larger** or **Smaller** is selected, additional boxes will appear to enter size thresholds. 
+Choose **All** (default) to display all images in a file, irrespective of image size.  
+If **Larger** or **Smaller** is selected, additional boxes will appear to enter ROI size thresholds. 
 > This feature is most useful if you are only interested in analyzing certain classes that you know are always above or below a given size threshold. Good record keeping is important for further analysis of any data files annotated with size thresholds in place.  
 ***
->Hint: You can always complete annotations with a size threshold enabled and then do on a second round with the threshold disabled to make any additional missed annotations.  
+>Hint: You can always complete annotations with a size threshold enabled and then do a second round reviewing the images with the threshold disabled to make any additional missed annotations.  
 
 ####**Verbose mode**  
 Checking or unchecking Verbose mode does not affect the function of manual classify. If working in Verbose mode, more information about class and set progress is displayed in the MATLAB command window.  
