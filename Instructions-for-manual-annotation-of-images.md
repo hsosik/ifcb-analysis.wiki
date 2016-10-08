@@ -125,7 +125,7 @@ Once files are selected, they should appear with their corresponding paths in th
 ####**Start from classifier**  
 If you have already run an automated classifier on your data, you may wish to start from those results and use manual annotation to correct any errors or further refine broad or mixed group classes. To enable this option, click the box next to **Start from classifier** and then browse to the correct **Class file path**. Note that a third box in the right hand green panel should also appear and list the corresponding class files.  
 
-###Creating or loading a **Category List** ([pale orange panel](#managemcconfig-example) in Manage MCconfig)**
+###Creating or loading a **Category List** ([pale orange panel](#managemcconfig-example) in Manage MCconfig)
 You need to create or load an existing list of class labels. It is advisable to use the _same list within one lab group_ and share the list and alert others if you are adding to the list. Once your list is established, always add to the end of it, not to the beginning or the middle.  
 
 ####**Load/Edit**  
