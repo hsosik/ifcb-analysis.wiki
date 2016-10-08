@@ -75,7 +75,7 @@ If **Larger** or **Smaller** is selected, additional boxes will appear to enter 
 Checking or unchecking Verbose mode does not affect the function of Manual Classify. If working in Verbose mode, more information about class and set progress is displayed in the MATLAB command window.  
 
 ####**Max in left category list**  
-The class list extends along the left, and if desired also along the right, sides of the screen. The list starts on the upper left side. If the list is longer than the screen height, it will be displayed with a scroll bar. You may limit the number of classes displayed on the left side by setting the **Max in left category list** value; the remaining classes in your list will then be displayed along the right side. 
+The class list extends along the left side, and if desired also along the right side, of the screen. The list starts on the upper left side. If the list is longer than the screen height, it will be displayed with a scroll bar. You may limit the number of classes displayed on the left side by setting the **Max in left category list** value; the remaining classes in your list will then be displayed along the right side. 
 
 >Hint: Since scrolling can be inefficient, it is generally best to split long lists between the left and right sides of the screen. The number of classes that fit in a pane without scrolling depends on screen size and resolution and **font size** setting.
 
