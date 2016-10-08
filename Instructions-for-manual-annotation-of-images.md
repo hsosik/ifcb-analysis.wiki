@@ -72,7 +72,7 @@ If **Larger** or **Smaller** is selected, additional boxes will appear to enter 
 >Hint: You can always complete annotations with a size threshold enabled and then do a second round reviewing the images with the threshold disabled to make any additional missed annotations.  
 
 ####**Verbose mode**  
-Checking or unchecking Verbose mode does not affect the function of manual classify. If working in Verbose mode, more information about class and set progress is displayed in the MATLAB command window.  
+Checking or unchecking Verbose mode does not affect the function of Manual Classify. If working in Verbose mode, more information about class and set progress is displayed in the MATLAB command window.  
 
 ####**Max in left category list**  
 The class list can extend on the left and right sides of the screen, starting in the upper left side. If the list is longer than the screen height, it will be displayed with a scroll bar. You may limit the number of classes displayed on the left side by setting this value; the remaining classes in your list will then be displayed on the right. 
