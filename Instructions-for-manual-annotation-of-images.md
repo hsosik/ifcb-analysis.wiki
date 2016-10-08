@@ -92,7 +92,7 @@ Enter a number specifying the length (in micrometers) of the scale bar to be sho
 
 ####**Pixels per micron**  
 Enter a number that specifies how many pixels correspond to each micrometer of length in your images.  
->Hint: You can derive an estimate for your instrument by evaluating known-sized cells and/or beads. Keep in mind that the optical halo around cells and beads may differ and that conversion will depend on image quality (focus).  
+>Hint: You can derive an estimate for your instrument by imaging known-sized cells and/or beads. Keep in mind that the optical halo around cells and beads may differ and that conversion will depend on image quality (focus).  
 
 ####**Alphabetize category list**  
 If checked, the class selection list will display in alphabetical order.
