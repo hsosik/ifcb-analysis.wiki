@@ -219,9 +219,9 @@ There are a number of ways to set up and efficiently make annotations. The secti
 
 ####**SELECT All** buttons on [Manual Classify screen](#manual-classify-window-example) 
 
-1. **SELECT all page** The rectangle around “SELECT all page”, to the upper left of the displayed ROIs, functions similarly to selecting a single ROI. Click on a destination class and then click anywhere with the grey box around “SELECT all page”; press “Enter” and a red number will appear there. **This is equivalent to clicking on every ROI on the page individually.**
+1. **SELECT all page**. The rectangle around “SELECT all page”, to the upper left of the displayed ROIs, functions similarly to selecting a single ROI. Click on a destination class and then click anywhere within the grey box around “SELECT all page”; press “Enter” and a red number (indicating the destination class) will appear there. **This is equivalent to clicking on every ROI on the page individually.**
   
-1. **SELECT remaining in class** For this case, select the destination class, and then click the **SELECT remaining in class** button (to the left of the text). In this case, the ROIs on the current page and all subsequent pages of the current class will be moved to the destination class. NOTE: No ROIs on previous pages of the class will be affected. 
+1. **SELECT remaining in class**. For this case, select the destination class, and then click the **SELECT remaining in class** button (to the left of the text). In this case, the ROIs on the current page and all subsequent pages of the current class will be moved to the destination class. NOTE: No ROIs on previous pages of the class will be affected. 
 
 If these SELECT all features are used effectively, they can save a lot of time spent clicking. If more than half the ROIs on a page need to be moved to the *same* class, use select all. Then, continue with separate destination classes and ROI selections to correct any cases that you did not want to include in the select all operation. **Remember**, only that last destination class selected for a ROI is stored in the result file. 
 
@@ -236,7 +236,7 @@ For example: When viewing class “_Chaetoceros_”, you see some _Chaetoceros_,
 Once again, this is a good time to experiment with the available options, and see what is most efficient for you and your dataset.  
 
 ## Quit
-Clicking the Quit button from the startMC panel, closes the panel and returns to the MATLAB command prompt. If the Quit button is grayed out, ensure that you have already quit from the Edit Configuration and Manual Classifications windows.
+Clicking the **Quit** button from the [startMC panel](#startmc-panel) closes the panel and returns to the MATLAB command prompt. If the **Quit** button is grayed out, ensure that you have already quit from the Edit Configuration and Manual Classifications windows.
 
 ***
 #**Troubleshooting**  
