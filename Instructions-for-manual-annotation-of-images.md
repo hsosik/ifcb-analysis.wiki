@@ -30,7 +30,7 @@ Assume there will be more than one user of an IFCB data set or time series. Even
 1. If you have not already cloned the ifcb-analysis code repository, installed MATLAB, and configured paths in MATLAB, follow the instructions [here](https://github.com/hsosik/ifcb-analysis/wiki).  
 1. Open MATLAB and type `startMC` on the command line.  
 
-      > Hint: This will launch with the most recent configuration (if one exists). You can type startMC(‘default’) to force start up with the default configuration. You can also force start up with a specific saved configuration by inserting the saved configuration file name: e.g., `startMC(‘your_config_path and_filename_here’)` or, if your file is saved in the default path or most recently used path, `startMC('your_filename_here')`.
+      > Hint: This will launch with the most recent configuration (if one exists). You can type `startMC(‘default’)` to force start up with the default configuration. You can also force start up with a specific saved configuration by inserting the saved configuration file name: e.g., `startMC(‘your_config_path and_filename_here’)` or, if your file is saved in the default path or most recently used path, `startMC('your_filename_here')`.
 
 1. A small window will open with three buttons: [Edit Configuration](#edit-configuration), [Start Manual Classify](#manual-annotation), and [Quit](#quit). Click on Edit Configuration.  
 #####startMC panel
@@ -257,3 +257,7 @@ Clicking the **Quit** button from the [startMC panel](#startmc-panel) closes the
 
 1. Return to the Edit Configuration panel and make sure one or more categories are highlighted (for display) in the class list pane.  
 1. If the problem persists: You may have no images to display in the selected categories. This will be reported on the MATLAB command line with the message “No images in class:”. Return to Edit Configuration and choose new categories or new ROI files. 
+
+####* Somehow I got errors and now I cannot close one or more of the startMC windows. The *Quit* options do not work. 
+1. On the MATLAB command line where you originally typed `startMC`, now type `close all force`. 
+2. After all the windows close, type `startMC` on the command line to try again.  
