@@ -1,5 +1,7 @@
 v2 Feature File Content Description
 
+# UNDER CONSTRUCTION - PLEASE BE PATIENT WHILE WE FINALIZE CONTENT AND WORK OUT FORMATTING ISSUES
+
 | Fea v2 label | --------Description---------- | Units | Additional resources 
 | --- | -------------------- | --- | --------------
 |roi_number |Region of interest (ROI) number, consecutive from original data acquisition |NA	||
