@@ -232,3 +232,10 @@ v2 Feature File Content Description
 |HOG79	|sequential element of Histogram of Oriented Gradients (shape feature descriptors) for ROI	|	|HOG.m by O. Ludwig; MathWorks File Exchange; https://www.mathworks.com/matlabcentral/fileexchange/28689-hog-descriptor-for-matlab/content/HOG.m|
 |HOG80	|sequential element of Histogram of Oriented Gradients (shape feature descriptors) for ROI	|	|HOG.m by O. Ludwig; MathWorks File Exchange; https://www.mathworks.com/matlabcentral/fileexchange/28689-hog-descriptor-for-matlab/content/HOG.m|
 |HOG81	|sequential element of Histogram of Oriented Gradients (shape feature descriptors) for ROI	|	|HOG.m by O. Ludwig; MathWorks File Exchange; https://www.mathworks.com/matlabcentral/fileexchange/28689-hog-descriptor-for-matlab/content/HOG.m|
+|Area_over_PerimeterSquared	|	|	||
+|Area_over_Perimeter	|	|	||
+|H90_over_Hflip	|	|	||
+|H90_over_H180	|	|	||
+|Hflip_over_H180	|	|	||
+|summedConvexPerimeter_over_Perimeter	|	|	||
+|rotated_BoundingBox_solidity	|	|	||
