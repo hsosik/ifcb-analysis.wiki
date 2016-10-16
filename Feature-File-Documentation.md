@@ -2,11 +2,12 @@ v2 Feature File Content Description
 
 # UNDER CONSTRUCTION - PLEASE BE PATIENT WHILE WE FINALIZE CONTENT AND WORK OUT FORMATTING ISSUES
 
-| Fea v2 label | --------Description---------- | Units | Additional resources 
-| --- | -------------------- | --- | --------------
-|roi_number |Region of interest (ROI) number, consecutive from original data acquisition |NA	||
-|Area	|cross-sectional area of largest contiguous blob in ROI	|squared pixels	|MATLAB regionprops function|
-|Biovolume	|volume estimate for the largest blob, assuming cross-sections in the third dimension are locally circular (solid of revolution for simple shapes; distance map based for complex shapes)	|cubed pixels	|Moberg and Sosik 2012; doi: 10.4319/lom.2012.10.278|
+|<sub> Fea v2 label |<sub> Description |<sub> Units |<sub> Add'l resources 
+| --- | --- | --- | ---
+|<sub> roi_number |<sub>Region of interest (ROI) number, consecutive from original data acquisition |<sub>NA	||
+|<sub>Area	|<sub>cross-sectional area of largest contiguous blob in ROI	|<sub> squared pixels	|<sub> MATLAB regionprops function|
+|<sub> Biovolume	|<sub> volume estimate for the largest blob, assuming cross-sections in the third dimension are locally circular (solid of revolution for simple shapes; distance map based for complex shapes)	|<sub> cubed pixels	|<sub> Moberg and Sosik 2012; doi: 10.4319/lom.2012.10.278|
+
 |BoundingBox_xwidth	|dimension along the x-axis of the smallest rectangle containing the largest blob	|pixels	|MATLAB regionprops function|
 |BoundingBox_ywidth	|dimension along the y-axis of the smallest rectangle containing the largest blob	|pixels	|MATLAB regionprops function|
 |ConvexArea	|area of the smallest convex polygon that can contain the largest blob (area of the convex hull)	|squared pixels	|MATLAB regionprops function|
