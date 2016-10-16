@@ -6,7 +6,6 @@ v2 Feature File Content Description
 | --- | --------- | --- | ------ |
 |<sub>roi_number	|<sub>Region of interest (ROI) number, consecutive from original data acquisition	|<sub>NA	|<sub>|
 |<sub>Area	|<sub>cross-sectional area of largest contiguous blob in ROI	|<sub>squared pixels	|<sub>MATLAB regionprops function|
-
 |<sub>Biovolume	|<sub>volume estimate for the largest blob, assuming cross-sections in the third dimension are locally circular (solid of revolution for simple shapes; distance map based for complex shapes)	|<sub>cubed pixels	|<sub>Moberg and Sosik 2012; doi: 10.4319/lom.2012.10.278|
 |<sub>BoundingBox_xwidth	|<sub>dimension along the x-axis of the smallest rectangle containing the largest blob	|<sub>pixels	|<sub>MATLAB regionprops function|
 |<sub>BoundingBox_ywidth	|<sub>dimension along the y-axis of the smallest rectangle containing the largest blob	|<sub>pixels	|<sub>MATLAB regionprops function|
@@ -23,7 +22,7 @@ v2 Feature File Content Description
 |<sub>MinorAxisLength	|<sub>length of the minor axis of the ellipse that has the same normalized second central moment as the region	|<sub>pixels	|<sub>MATLAB regionprops function|
 |<sub>Orientation	|<sub>angle between the x-axis and the major axis of the ellipse that has the same second-moments as the blob	|<sub>degrees	|<sub>MATLAB regionprops function|
 |<sub>Perimeter	|<sub>distance around the boundary of the largest blob	|<sub>pixels	|<sub>MATLAB regionprops function|
-|<sub>RWcenter2total_powerratio	|<sub>	|<sub>	|<sub>|
+|<sub>RWcenter2total_powerratio	|<sub>RWcenter2total_powerratio	|<sub>	|<sub>|
 |<sub>RWhalfpowerintegral	|<sub>	|<sub>	|<sub>|
 |<sub>Solidity	|<sub>proportion of the pixels in its convex hull that are also in the largest blob (Area/ConvexArea)	|<sub>dimensionless	|<sub>MATLAB regionprops function|
 |<sub>moment_invariant1	|<sub>first moment invariant (invariant to scale, translation, and rotation) for shape indication	|<sub>	|<sub>DIPUM function invmoments; http://www.imageprocessingplace.com/|
@@ -38,7 +37,7 @@ v2 Feature File Content Description
 |<sub>shapehist_mean_normEqD	|<sub>	|<sub>	|<sub>|
 |<sub>shapehist_median_normEqD	|<sub>	|<sub>	|<sub>|
 |<sub>shapehist_mode_normEqD	|<sub>	|<sub>	|<sub>|
-|<sub>shapehist_skewness_normEqD	|<sub>	|<sub>	|<sub>|
+|<sub>shapehist_skewness _normEqD	|<sub>	|<sub>	|<sub>|
 |<sub>summedArea	|<sub>Area summed for all blobs	|<sub>squared pixels	|<sub>MATLAB regionprops function|
 |<sub>summedBiovolume	|<sub>Biovolume summed for all blobs	|<sub>cubed pixels	|<sub>MATLAB regionprops function|
 |<sub>summedConvexArea	|<sub>ConvexArea summed for all blobs	|<sub>squared pixels	|<sub>MATLAB regionprops function|
@@ -235,10 +234,10 @@ v2 Feature File Content Description
 |<sub>HOG79	|<sub>sequential element of Histogram of Oriented Gradients (shape feature descriptors) for ROI	|<sub>	|<sub>HOG.m by O. Ludwig; MathWorks File Exchange; https://www.mathworks.com/matlabcentral/fileexchange/28689-hog-descriptor-for-matlab/content/HOG.m|
 |<sub>HOG80	|<sub>sequential element of Histogram of Oriented Gradients (shape feature descriptors) for ROI	|<sub>	|<sub>HOG.m by O. Ludwig; MathWorks File Exchange; https://www.mathworks.com/matlabcentral/fileexchange/28689-hog-descriptor-for-matlab/content/HOG.m|
 |<sub>HOG81	|<sub>sequential element of Histogram of Oriented Gradients (shape feature descriptors) for ROI	|<sub>	|<sub>HOG.m by O. Ludwig; MathWorks File Exchange; https://www.mathworks.com/matlabcentral/fileexchange/28689-hog-descriptor-for-matlab/content/HOG.m|
-|<sub>Area_over_PerimeterSquared	|<sub>	|<sub>	|<sub>|
+|<sub>Area_over _PerimeterSquared	|<sub>	|<sub>	|<sub>|
 |<sub>Area_over_Perimeter	|<sub>	|<sub>	|<sub>|
 |<sub>H90_over_Hflip	|<sub>	|<sub>	|<sub>|
 |<sub>H90_over_H180	|<sub>	|<sub>	|<sub>|
 |<sub>Hflip_over_H180	|<sub>	|<sub>	|<sub>|
-|<sub>summedConvexPerimeter_over_Perimeter	|<sub>	|<sub>	|<sub>|
-|<sub>rotated_BoundingBox_solidity	|<sub>	|<sub>	|<sub>|
+|<sub>summedConvexPerimeter _over_Perimeter	|<sub>	|<sub>	|<sub>|
+|<sub>rotated_BoundingBox _solidity	|<sub>	|<sub>	|<sub>|
