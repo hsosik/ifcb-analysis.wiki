@@ -239,5 +239,5 @@ v2 Feature File Content Description
 |<sub>H90_over_Hflip	|<sub>	|<sub>	|<sub>|
 |<sub>H90_over_H180	|<sub>	|<sub>	|<sub>|
 |<sub>Hflip_over_H180	|<sub>	|<sub>	|<sub>|
-|<sub>summedConvexPerimeter _over_Perimeter	|<sub>	|<sub>	|<sub>|
+|<sub>summedConvex Perimeter _over_Perimeter	|<sub>	|<sub>	|<sub>|
 |<sub>rotated_BoundingBox _solidity	|<sub>	|<sub>	|<sub>|
