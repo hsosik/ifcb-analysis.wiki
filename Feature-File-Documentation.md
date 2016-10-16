@@ -11,7 +11,7 @@ v2 Feature File Content Description
 |<sub>BoundingBox_ywidth	|<sub>dimension along the y-axis of the smallest rectangle containing the largest blob	|<sub>pixels	|<sub>MATLAB regionprops function|
 |<sub>ConvexArea	|<sub>area of the smallest convex polygon that can contain the largest blob (area of the convex hull)	|<sub>squared pixels	|<sub>MATLAB regionprops function|
 |<sub>ConvexPerimeter	|<sub>perimeter of the smallest convex polygon that can contain the largest blob	|<sub>pixels	|<sub>MATLAB regionprops function; computed from ConvexHull|
-|<sub>Eccentricity	|<sub>eccentricity of the ellipse that has the same second-moments as the largest blob (0 = circle, 1 = line segment)	|<sub>dimensionless	|<sub>MATLAB regionprops function|
+|<sub>Eccentricity	|<sub>eccentricity of the ellipse that has the same second-moments as the largest blob (0 = circle, 1 = line segment)	|<sub>dimension- less	|<sub>MATLAB regionprops function|
 |<sub>EquivDiameter	|<sub>diameter of circle with same area as largest blob	|<sub>pixels	|<sub>MATLAB regionprops function|
 |<sub>Extent	|<sub>area divided by the area of the bounding box	|<sub>pixels	|<sub>MATLAB regionprops function|
 |<sub>FeretDiameter	|<sub>**INCORRECTLY computed in v2**; maximum distance between any two points along the boundary of the largest blob ("caliper diameter")	|<sub>pixels	|<sub>MATLAB regionprops function; computed from ConvexHull|
@@ -22,9 +22,9 @@ v2 Feature File Content Description
 |<sub>MinorAxisLength	|<sub>length of the minor axis of the ellipse that has the same normalized second central moment as the region	|<sub>pixels	|<sub>MATLAB regionprops function|
 |<sub>Orientation	|<sub>angle between the x-axis and the major axis of the ellipse that has the same second-moments as the blob	|<sub>degrees	|<sub>MATLAB regionprops function|
 |<sub>Perimeter	|<sub>distance around the boundary of the largest blob	|<sub>pixels	|<sub>MATLAB regionprops function|
-|<sub>RWcenter2total_powerratio	|<sub>RWcenter2total_powerratio	|<sub>	|<sub>|
+|<sub>RWcenter2total_powerratio	|<sub>	|<sub>	|<sub>|
 |<sub>RWhalfpowerintegral	|<sub>	|<sub>	|<sub>|
-|<sub>Solidity	|<sub>proportion of the pixels in its convex hull that are also in the largest blob (Area/ConvexArea)	|<sub>dimensionless	|<sub>MATLAB regionprops function|
+|<sub>Solidity	|<sub>proportion of the pixels in its convex hull that are also in the largest blob (Area/ConvexArea)	|<sub>dimension- less	|<sub>MATLAB regionprops function|
 |<sub>moment_invariant1	|<sub>first moment invariant (invariant to scale, translation, and rotation) for shape indication	|<sub>	|<sub>DIPUM function invmoments; http://www.imageprocessingplace.com/|
 |<sub>moment_invariant2	|<sub>second moment invariant (invariant to scale, translation, and rotation) for shape indication, computed for the largest blob	|<sub>	|<sub>DIPUM function invmoments; D27http://www.imageprocessingplace.com/D70|
 |<sub>moment_invariant3	|<sub>third moment invariant (invariant to scale, translation, and rotation) for shape indication, computed for the largest blob	|<sub>	|<sub>DIPUM function invmoments; http://www.imageprocessingplace.com/|
@@ -33,7 +33,7 @@ v2 Feature File Content Description
 |<sub>moment_invariant6	|<sub>sixth moment invariant (invariant to scale, translation, and rotation) for shape indication, computed for the largest blob	|<sub>	|<sub>DIPUM function invmoments; http://www.imageprocessingplace.com/|
 |<sub>moment_invariant7	|<sub>seventh moment invariant (invariant to scale, translation, and rotation) for shape indication, , computed for the largest blob	|<sub>	|<sub>DIPUM function invmoments; http://www.imageprocessingplace.com/|
 |<sub>numBlobs	|<sub>number of separate connected blobs in ROI	|<sub>NA	|<sub>|
-|<sub>shapehist_kurtosis_normEqD	|<sub>	|<sub>	|<sub>|
+|<sub>shapehist_kurtosis _normEqD	|<sub>	|<sub>	|<sub>|
 |<sub>shapehist_mean_normEqD	|<sub>	|<sub>	|<sub>|
 |<sub>shapehist_median_normEqD	|<sub>	|<sub>	|<sub>|
 |<sub>shapehist_mode_normEqD	|<sub>	|<sub>	|<sub>|
@@ -53,106 +53,106 @@ v2 Feature File Content Description
 |<sub>texture_third_moment	|<sub>Normalized third moment pixel gray levels inside blob after brightness adjustment so that 1% of pixels are saturated high and low	|<sub>	|<sub>MATLAB imadjust function; DIPUM statxture function, http://www.imageprocessingplace.com/|
 |<sub>texture_uniformity	|<sub>Uniformity measure of pixel gray levels inside blob after brightness adjustment so that 1% of pixels are saturated high and low	|<sub>	|<sub>MATLAB imadjust function; DIPUM statxture function, http://www.imageprocessingplace.com/|
 |<sub>RotatedArea	|<sub>Area of largest blob after rotation to align major axis along x-axis	|<sub>squared pixels	|<sub>MATLAB regionprops function|
-|<sub>RotatedBoundingBox_xwidth	|<sub>dimension along the x-axis of the smallest rectangle containing the largest blob after rotation to align major axis along x-axis	|<sub>pixels	|<sub>MATLAB regionprops function|
-|<sub>RotatedBoundingBox_ywidth	|<sub>dimension along the y-axis of the smallest rectangle containing the largest blob after rotation to align major axis along x-axis	|<sub>pixels	|<sub>MATLAB regionprops function|
-|<sub>Wedge01	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge02	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge03	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge04	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge05	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge06	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge07	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge08	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge09	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge10	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge11	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge12	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge13	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge14	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge15	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge16	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge17	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge18	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge19	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge20	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge21	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge22	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge23	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge24	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge25	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge26	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge27	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge28	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge29	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge30	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge31	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge32	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge33	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge34	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge35	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge36	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge37	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge38	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge39	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge40	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge41	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge42	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge43	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge44	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge45	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge46	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge47	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Wedge48	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring01	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring02	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring03	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring04	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring05	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring06	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring07	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring08	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring09	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring10	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring11	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring12	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring13	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring14	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring15	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring16	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring17	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring18	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring19	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring20	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring21	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring22	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring23	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring24	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring25	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring26	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring27	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring28	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring29	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring30	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring31	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring32	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring33	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring34	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring35	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring36	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring37	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring38	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring39	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring40	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring41	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring42	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring43	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring44	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring45	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring46	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring47	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring48	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring49	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
-|<sub>Ring50	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimensionless	|<sub>|
+|<sub>RotatedBoundingBox _xwidth	|<sub>dimension along the x-axis of the smallest rectangle containing the largest blob after rotation to align major axis along x-axis	|<sub>pixels	|<sub>MATLAB regionprops function|
+|<sub>RotatedBoundingBox _ywidth	|<sub>dimension along the y-axis of the smallest rectangle containing the largest blob after rotation to align major axis along x-axis	|<sub>pixels	|<sub>MATLAB regionprops function|
+|<sub>Wedge01	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge02	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge03	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge04	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge05	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge06	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge07	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge08	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge09	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge10	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge11	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge12	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge13	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge14	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge15	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge16	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge17	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge18	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge19	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge20	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge21	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge22	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge23	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge24	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge25	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge26	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge27	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge28	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge29	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge30	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge31	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge32	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge33	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge34	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge35	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge36	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge37	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge38	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge39	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge40	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge41	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge42	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge43	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge44	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge45	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge46	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge47	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Wedge48	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring01	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring02	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring03	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring04	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring05	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring06	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring07	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring08	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring09	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring10	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring11	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring12	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring13	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring14	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring15	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring16	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring17	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring18	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring19	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring20	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring21	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring22	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring23	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring24	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring25	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring26	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring27	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring28	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring29	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring30	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring31	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring32	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring33	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring34	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring35	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring36	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring37	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring38	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring39	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring40	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring41	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring42	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring43	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring44	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring45	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring46	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring47	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring48	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring49	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>Ring50	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
 |<sub>HOG01	|<sub>sequential element of Histogram of Oriented Gradients (shape feature descriptors) for ROI	|<sub>	|<sub>HOG.m by O. Ludwig; MathWorks File Exchange; https://www.mathworks.com/matlabcentral/fileexchange/28689-hog-descriptor-for-matlab/content/HOG.m|
 |<sub>HOG02	|<sub>sequential element of Histogram of Oriented Gradients (shape feature descriptors) for ROI	|<sub>	|<sub>HOG.m by O. Ludwig; MathWorks File Exchange; https://www.mathworks.com/matlabcentral/fileexchange/28689-hog-descriptor-for-matlab/content/HOG.m|
 |<sub>HOG03	|<sub>sequential element of Histogram of Oriented Gradients (shape feature descriptors) for ROI	|<sub>	|<sub>HOG.m by O. Ludwig; MathWorks File Exchange; https://www.mathworks.com/matlabcentral/fileexchange/28689-hog-descriptor-for-matlab/content/HOG.m|
