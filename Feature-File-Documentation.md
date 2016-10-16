@@ -2,8 +2,8 @@ v2 Feature File Content Description
 
 # UNDER CONSTRUCTION - PLEASE BE PATIENT WHILE WE FINALIZE CONTENT AND WORK OUT FORMATTING ISSUES
 
-|<sub> Fea v2 label |<sub> Description |<sub> Units |<sub> Add'l resources 
-| --- | --- | --- | ---
+|<sub> Fea v2 label |<sub> Description |<sub> Units |<sub> Additional resources 
+| --- | --------- | --- | ------
 |<sub>roi_number	|<sub>Region of interest (ROI) number, consecutive from original data acquisition	|<sub>NA	|<sub>
 |<sub>Area	|<sub>cross-sectional area of largest contiguous blob in ROI	|<sub>squared pixels	|<sub>MATLAB regionprops function
 |<sub>Biovolume	|<sub>volume estimate for the largest blob, assuming cross-sections in the third dimension are locally circular (solid of revolution for simple shapes; distance map based for complex shapes)	|<sub>cubed pixels	|<sub>Moberg and Sosik 2012; doi: 10.4319/lom.2012.10.278
