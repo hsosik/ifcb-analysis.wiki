@@ -4,6 +4,7 @@
 [[Configuration Editor|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#edit-configuration]]  
 [[Manual Annotation|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#manual-annotation]]  
 [[Output File Format|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#output-file-format]]  
+[[Advanced User Topics|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#advanced-user-topics]]  
 [[Troubleshooting|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#troubleshooting]]  
 
 
@@ -254,8 +255,17 @@ The manual result mat files contain the following variables:
 
 *classlist
 
-MORE INFO COMING SOON
+**MORE INFO COMING SOON
  
+# Advanced User Topics
+
+**SECTION UNDER CONSTRUCTION
+
+## Command line input of a list of data files
+
+## Replacing classifier results with output from a new automated classifier
+
+## What else?
 
 ***
 #**Troubleshooting**  
