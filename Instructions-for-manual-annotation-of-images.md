@@ -3,8 +3,9 @@
 [[Getting Started|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#getting-started]]  
 [[Configuration Editor|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#edit-configuration]]  
 [[Manual Annotation|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#manual-annotation]]  
-[[Output File Format|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#output-file-format]]
+[[Output File Format|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#output-file-format]]  
 [[Troubleshooting|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#troubleshooting]]  
+
 
 ***
 
