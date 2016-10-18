@@ -245,12 +245,16 @@ Clicking the **Quit** button from the [startMC panel](#startmc-panel) closes the
 Manual Classification results are stored in individual mat files, one for each original ROI file, with the same name as the original data file, except with the .mat extension (e.g. raw data D20141117T000015_IFCB102.roi; manual results D20141117T000015_IFCB102.mat). We recommend that all manual output files for a data set are stored in a single location that is shared among users of the data set. 
 
 The manual result mat files contain the following variables:
-class2use_manual
-default_class_original
-list_titles 
-classlist
 
-Each file 
+*class2use_manual
+
+*default_class_original
+
+*list_titles 
+
+*classlist
+
+MORE INFO COMING SOON
  
 
 ***
