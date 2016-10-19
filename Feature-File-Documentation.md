@@ -22,7 +22,7 @@ v2 Feature File Content Description
 |<sub>MinorAxisLength	|<sub>length of the minor axis of the ellipse that has the same normalized second central moment as the region	|<sub>pixels	|<sub>MATLAB regionprops function|
 |<sub>Orientation	|<sub>angle between the x-axis and the major axis of the ellipse that has the same second-moments as the blob	|<sub>degrees	|<sub>MATLAB regionprops function|
 |<sub>Perimeter	|<sub>distance around the boundary of the largest blob	|<sub>pixels	|<sub>MATLAB regionprops function|
-|<sub>RWcenter2total _powerratio	|<sub>	|<sub>	|<sub>|
+|<sub>RWcenter2total_powerratio	|<sub>	|<sub>	|<sub>|
 |<sub>RWhalfpowerintegral	|<sub>	|<sub>	|<sub>|
 |<sub>Solidity	|<sub>proportion of the pixels in its convex hull that are also in the largest blob (Area/ConvexArea)	|<sub>dimension- less	|<sub>MATLAB regionprops function|
 |<sub>moment_invariant1	|<sub>first moment invariant (invariant to scale, translation, and rotation) for shape indication	|<sub>	|<sub>DIPUM function invmoments; http://www.imageprocessingplace.com/|
@@ -33,126 +33,126 @@ v2 Feature File Content Description
 |<sub>moment_invariant6	|<sub>sixth moment invariant (invariant to scale, translation, and rotation) for shape indication, computed for the largest blob	|<sub>	|<sub>DIPUM function invmoments; http://www.imageprocessingplace.com/|
 |<sub>moment_invariant7	|<sub>seventh moment invariant (invariant to scale, translation, and rotation) for shape indication, , computed for the largest blob	|<sub>	|<sub>DIPUM function invmoments; http://www.imageprocessingplace.com/|
 |<sub>numBlobs	|<sub>number of separate connected blobs in ROI	|<sub>NA	|<sub>|
-|<sub>shapehist_kurtosis _normEqD	|<sub>	|<sub>	|<sub>|
-|<sub>shapehist_mean _normEqD	|<sub>	|<sub>	|<sub>|
-|<sub>shapehist_median _normEqD	|<sub>	|<sub>	|<sub>|
-|<sub>shapehist_mode _normEqD	|<sub>	|<sub>	|<sub>|
-|<sub>shapehist_skewness _normEqD	|<sub>	|<sub>	|<sub>|
+|<sub>shapehist_kurtosis_normEqD	|<sub>	|<sub>	|<sub>|
+|<sub>shapehist_mean_normEqD	|<sub>	|<sub>	|<sub>|
+|<sub>shapehist_median_normEqD	|<sub>	|<sub>	|<sub>|
+|<sub>shapehist_mode_normEqD	|<sub>	|<sub>	|<sub>|
+|<sub>shapehist_skewness_normEqD	|<sub>	|<sub>	|<sub>|
 |<sub>summedArea	|<sub>Area summed for all blobs	|<sub>squared pixels	|<sub>MATLAB regionprops function|
 |<sub>summedBiovolume	|<sub>Biovolume summed for all blobs	|<sub>cubed pixels	|<sub>MATLAB regionprops function|
 |<sub>summedConvexArea	|<sub>ConvexArea summed for all blobs	|<sub>squared pixels	|<sub>MATLAB regionprops function|
-|<sub>summedConvex Perimeter	|<sub>ConvexPerimeter summed for all blobs	|<sub>pixels	|<sub>MATLAB regionprops function|
-|<sub>summedFeret Diameter	|<sub>**INCORRECTLY computed in v2**; FeretDiameter summed for all+ blobs	|<sub>pixels	|<sub>MATLAB regionprops function; computed from ConvexHull|
-|<sub>summedMajorAxis Length	|<sub>MajorAxisLength summed for all blobs	|<sub>pixels	|<sub>MATLAB regionprops function|
-|<sub>summedMinorAxis Length	|<sub>MinorAxisLength summed for all blobs	|<sub>pixels	|<sub>MATLAB regionprops function|
+|<sub>summedConvexPerimeter	|<sub>ConvexPerimeter summed for all blobs	|<sub>pixels	|<sub>MATLAB regionprops function|
+|<sub>summedFeretDiameter	|<sub>**INCORRECTLY computed in v2**; FeretDiameter summed for all+ blobs	|<sub>pixels	|<sub>MATLAB regionprops function; computed from ConvexHull|
+|<sub>summedMajorAxisLength	|<sub>MajorAxisLength summed for all blobs	|<sub>pixels	|<sub>MATLAB regionprops function|
+|<sub>summedMinorAxisLength	|<sub>MinorAxisLength summed for all blobs	|<sub>pixels	|<sub>MATLAB regionprops function|
 |<sub>summedPerimeter	|<sub>Perimeter summed for all blobs	|<sub>pixels	|<sub>MATLAB regionprops function|
-|<sub>texture_average _contrast	|<sub>Average contrast of pixel gray levels inside blob after brightness adjustment so that 1% of pixels are saturated high and low	|<sub>	|<sub>MATLAB imadjust function; DIPUM statxture function, http://www.imageprocessingplace.com/|
-|<sub>texture_average _gray_level	|<sub>Average gray level of pixels inside blob after brightness adjustment so that 1% of pixels are saturated high and low	|<sub>NA	|<sub>MATLAB imadjust function; DIPUM statxture function, http://www.imageprocessingplace.com/|
+|<sub>texture_average_contrast	|<sub>Average contrast of pixel gray levels inside blob after brightness adjustment so that 1% of pixels are saturated high and low	|<sub>	|<sub>MATLAB imadjust function; DIPUM statxture function, http://www.imageprocessingplace.com/|
+|<sub>texture_average_gray_level	|<sub>Average gray level of pixels inside blob after brightness adjustment so that 1% of pixels are saturated high and low	|<sub>NA	|<sub>MATLAB imadjust function; DIPUM statxture function, http://www.imageprocessingplace.com/|
 |<sub>texture_entropy	|<sub>Entropy (measure of randomness) of pixel gray levels inside blob after brightness adjustment so that 1% of pixels are saturated high and low	|<sub>	|<sub>MATLAB imadjust function; DIPUM statxture function, http://www.imageprocessingplace.com/|
 |<sub>texture_smoothness	|<sub>Smoothness measure of pixel gray levels inside blob after brightness adjustment so that 1% of pixels are saturated high and low	|<sub>	|<sub>MATLAB imadjust function; DIPUM statxture function, http://www.imageprocessingplace.com/|
 |<sub>texture_third_moment	|<sub>Normalized third moment pixel gray levels inside blob after brightness adjustment so that 1% of pixels are saturated high and low	|<sub>	|<sub>MATLAB imadjust function; DIPUM statxture function, http://www.imageprocessingplace.com/|
 |<sub>texture_uniformity	|<sub>Uniformity measure of pixel gray levels inside blob after brightness adjustment so that 1% of pixels are saturated high and low	|<sub>	|<sub>MATLAB imadjust function; DIPUM statxture function, http://www.imageprocessingplace.com/|
 |<sub>RotatedArea	|<sub>Area of largest blob after rotation to align major axis along x-axis	|<sub>squared pixels	|<sub>MATLAB regionprops function|
-|<sub>RotatedBoundingBox _xwidth	|<sub>dimension along the x-axis of the smallest rectangle containing the largest blob after rotation to align major axis along x-axis	|<sub>pixels	|<sub>MATLAB regionprops function|
-|<sub>RotatedBoundingBox _ywidth	|<sub>dimension along the y-axis of the smallest rectangle containing the largest blob after rotation to align major axis along x-axis	|<sub>pixels	|<sub>MATLAB regionprops function|
-|<sub>Wedge01	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge02	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge03	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge04	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge05	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge06	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge07	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge08	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge09	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge10	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge11	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge12	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge13	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge14	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge15	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge16	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge17	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge18	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge19	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge20	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge21	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge22	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge23	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge24	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge25	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge26	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge27	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge28	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge29	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge30	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge31	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge32	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge33	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge34	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge35	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge36	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge37	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge38	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge39	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge40	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge41	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge42	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge43	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge44	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge45	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge46	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge47	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Wedge48	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring01	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring02	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring03	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring04	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring05	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring06	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring07	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring08	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring09	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring10	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring11	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring12	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring13	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring14	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring15	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring16	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring17	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring18	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring19	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring20	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring21	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring22	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring23	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring24	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring25	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring26	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring27	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring28	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring29	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring30	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring31	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring32	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring33	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring34	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring35	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring36	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring37	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring38	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring39	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring40	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring41	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring42	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring43	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring44	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring45	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring46	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring47	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring48	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring49	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
-|<sub>Ring50	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>|
+|<sub>RotatedBoundingBox_xwidth	|<sub>dimension along the x-axis of the smallest rectangle containing the largest blob after rotation to align major axis along x-axis	|<sub>pixels	|<sub>MATLAB regionprops function|
+|<sub>RotatedBoundingBox_ywidth	|<sub>dimension along the y-axis of the smallest rectangle containing the largest blob after rotation to align major axis along x-axis	|<sub>pixels	|<sub>MATLAB regionprops function|
+|<sub>Wedge01	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge02	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge03	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge04	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge05	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge06	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge07	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge08	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge09	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge10	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge11	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge12	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge13	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge14	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge15	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge16	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge17	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge18	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge19	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge20	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge21	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge22	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge23	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge24	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge25	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge26	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge27	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge28	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge29	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge30	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge31	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge32	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge33	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge34	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge35	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge36	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge37	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge38	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge39	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge40	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge41	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge42	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge43	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge44	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge45	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge46	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge47	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Wedge48	|<sub>relative power in sequential radial wedge in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring01	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring02	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring03	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring04	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring05	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring06	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring07	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring08	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring09	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring10	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring11	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring12	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring13	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring14	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring15	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring16	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring17	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring18	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring19	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring20	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring21	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring22	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring23	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring24	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring25	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring26	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring27	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring28	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring29	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring30	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring31	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring32	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring33	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring34	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring35	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring36	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring37	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring38	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring39	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring40	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring41	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring42	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring43	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring44	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring45	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring46	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring47	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring48	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring49	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
+|<sub>Ring50	|<sub>relative power in sequential concentric ring in frequency space (2-D FFT) for blob image	|<sub>dimension- less	|<sub>modified version of diffraction pattern sampling method developed by George, N. and S.G. Wang (1994) Applied Optics, 33: 3127-3134.|
 |<sub>HOG01	|<sub>sequential element of Histogram of Oriented Gradients (shape feature descriptors) for ROI	|<sub>	|<sub>HOG.m by O. Ludwig; MathWorks File Exchange; https://www.mathworks.com/matlabcentral/fileexchange/28689-hog-descriptor-for-matlab/content/HOG.m|
 |<sub>HOG02	|<sub>sequential element of Histogram of Oriented Gradients (shape feature descriptors) for ROI	|<sub>	|<sub>HOG.m by O. Ludwig; MathWorks File Exchange; https://www.mathworks.com/matlabcentral/fileexchange/28689-hog-descriptor-for-matlab/content/HOG.m|
 |<sub>HOG03	|<sub>sequential element of Histogram of Oriented Gradients (shape feature descriptors) for ROI	|<sub>	|<sub>HOG.m by O. Ludwig; MathWorks File Exchange; https://www.mathworks.com/matlabcentral/fileexchange/28689-hog-descriptor-for-matlab/content/HOG.m|
@@ -234,10 +234,10 @@ v2 Feature File Content Description
 |<sub>HOG79	|<sub>sequential element of Histogram of Oriented Gradients (shape feature descriptors) for ROI	|<sub>	|<sub>HOG.m by O. Ludwig; MathWorks File Exchange; https://www.mathworks.com/matlabcentral/fileexchange/28689-hog-descriptor-for-matlab/content/HOG.m|
 |<sub>HOG80	|<sub>sequential element of Histogram of Oriented Gradients (shape feature descriptors) for ROI	|<sub>	|<sub>HOG.m by O. Ludwig; MathWorks File Exchange; https://www.mathworks.com/matlabcentral/fileexchange/28689-hog-descriptor-for-matlab/content/HOG.m|
 |<sub>HOG81	|<sub>sequential element of Histogram of Oriented Gradients (shape feature descriptors) for ROI	|<sub>	|<sub>HOG.m by O. Ludwig; MathWorks File Exchange; https://www.mathworks.com/matlabcentral/fileexchange/28689-hog-descriptor-for-matlab/content/HOG.m|
-|<sub>Area_over _PerimeterSquared	|<sub>	|<sub>	|<sub>|
-|<sub>Area_over_Perimeter	|<sub>	|<sub>	|<sub>|
-|<sub>H90_over_Hflip	|<sub>	|<sub>	|<sub>|
-|<sub>H90_over_H180	|<sub>	|<sub>	|<sub>|
-|<sub>Hflip_over_H180	|<sub>	|<sub>	|<sub>|
-|<sub>summedConvex Perimeter _over_Perimeter	|<sub>	|<sub>	|<sub>|
-|<sub>rotated_BoundingBox _solidity	|<sub>	|<sub>	|<sub>|
+|<sub>Area_over_PerimeterSquared	|<sub>Area divided by squared Perimeter	|<sub>	|<sub>computed from MATLAB regionprops function output|
+|<sub>Area_over_Perimeter	|<sub>Area divided by Perimeter	|<sub>	|<sub>computed from MATLAB regionprops function output|
+|<sub>H90_over_Hflip	|<sub>H90 divided by Hflip	|<sub>	|<sub>computed from HausdorffDist.m output|
+|<sub>H90_over_H180	|<sub>H90 divided by H180	|<sub>	|<sub>computed from HausdorffDist.m output|
+|<sub>Hflip_over_H180	|<sub>Hflip divided by H180	|<sub>	|<sub>computed from HausdorffDist.m output|
+|<sub>summedConvexPerimeter_over_Perimeter	|<sub>summedConvexPerimeter divided by Perimeter	|<sub>	|<sub>computed from MATLAB regionprops function output|
+|<sub>rotated_BoundingBox_solidity	|<sub>solidity of the bounding box for the blob after rotation to horizontally align the major axis	|<sub>	|<sub>MATLAB regionprops function|
