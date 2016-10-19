@@ -247,16 +247,19 @@ Manual Classification results are stored in individual mat files, one for each o
 
 The manual result mat files contain the following variables:
 
-*class2use_manual
+_class2use_manual_ : vector of class labels
 
-*default_class_original
+_default_class_original_ : label for class chosen as default when manual annotations were started (if not started from an automated classifier)
 
-*list_titles 
+_list_titles_ : column labels for _classlist_
 
-*classlist
+_classlist_ : matrix containing annotation results, one row for each image (ROI)
+  *  column 1: ROI number in the original IFCB data file
+  *  column 2: Class (index number in class2use_manual) assigned manually; NaN if no manual annotation made
+  *  column 3: Class assigned by an automated classifier used for initial annotation
 
-**MORE INFO COMING SOON
- 
+***During display in Manual Classify, column 3 is assumed to be verified as correct, if column 2 contains NaN; otherwise column 2 is correct and column 3 is ignored.*** 
+
 # Advanced User Topics
 
 **SECTION UNDER CONSTRUCTION
@@ -290,3 +293,4 @@ The manual result mat files contain the following variables:
 ####* Somehow I got errors and now I cannot close one or more of the startMC windows. The *Quit* options do not work. 
 1. On the MATLAB command line where you originally typed `startMC`, now type `close all force`. 
 2. After all the windows close, type `startMC` on the command line to try again.  
+***
