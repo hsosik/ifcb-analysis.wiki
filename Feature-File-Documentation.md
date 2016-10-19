@@ -22,7 +22,7 @@ v2 Feature File Content Description
 |<sub>MinorAxisLength	|<sub>length of the minor axis of the ellipse that has the same normalized second central moment as the region	|<sub>pixels	|<sub>MATLAB regionprops function|
 |<sub>Orientation	|<sub>angle between the x-axis and the major axis of the ellipse that has the same second-moments as the blob	|<sub>degrees	|<sub>MATLAB regionprops function|
 |<sub>Perimeter	|<sub>distance around the boundary of the largest blob	|<sub>pixels	|<sub>MATLAB regionprops function|
-|<sub>RWcenter2total_powerratio	|<sub>	|<sub>	|<sub>|
+|<sub>RWcenter2total _powerratio	|<sub>	|<sub>	|<sub>|
 |<sub>RWhalfpowerintegral	|<sub>	|<sub>	|<sub>|
 |<sub>Solidity	|<sub>proportion of the pixels in its convex hull that are also in the largest blob (Area/ConvexArea)	|<sub>dimension- less	|<sub>MATLAB regionprops function|
 |<sub>moment_invariant1	|<sub>first moment invariant (invariant to scale, translation, and rotation) for shape indication	|<sub>	|<sub>DIPUM function invmoments; http://www.imageprocessingplace.com/|
@@ -47,7 +47,7 @@ v2 Feature File Content Description
 |<sub>summedMinorAxisLength	|<sub>MinorAxisLength summed for all blobs	|<sub>pixels	|<sub>MATLAB regionprops function|
 |<sub>summedPerimeter	|<sub>Perimeter summed for all blobs	|<sub>pixels	|<sub>MATLAB regionprops function|
 |<sub>texture_average_contrast	|<sub>Average contrast of pixel gray levels inside blob after brightness adjustment so that 1% of pixels are saturated high and low	|<sub>	|<sub>MATLAB imadjust function; DIPUM statxture function, http://www.imageprocessingplace.com/|
-|<sub>texture_average_gray_level	|<sub>Average gray level of pixels inside blob after brightness adjustment so that 1% of pixels are saturated high and low	|<sub>NA	|<sub>MATLAB imadjust function; DIPUM statxture function, http://www.imageprocessingplace.com/|
+|<sub>texture_average _gray_level	|<sub>Average gray level of pixels inside blob after brightness adjustment so that 1% of pixels are saturated high and low	|<sub>NA	|<sub>MATLAB imadjust function; DIPUM statxture function, http://www.imageprocessingplace.com/|
 |<sub>texture_entropy	|<sub>Entropy (measure of randomness) of pixel gray levels inside blob after brightness adjustment so that 1% of pixels are saturated high and low	|<sub>	|<sub>MATLAB imadjust function; DIPUM statxture function, http://www.imageprocessingplace.com/|
 |<sub>texture_smoothness	|<sub>Smoothness measure of pixel gray levels inside blob after brightness adjustment so that 1% of pixels are saturated high and low	|<sub>	|<sub>MATLAB imadjust function; DIPUM statxture function, http://www.imageprocessingplace.com/|
 |<sub>texture_third_moment	|<sub>Normalized third moment pixel gray levels inside blob after brightness adjustment so that 1% of pixels are saturated high and low	|<sub>	|<sub>MATLAB imadjust function; DIPUM statxture function, http://www.imageprocessingplace.com/|
