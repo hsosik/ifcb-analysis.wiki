@@ -33,11 +33,11 @@ v2 Feature File Content Description
 |<sub>moment_invariant6	|<sub>sixth moment invariant (invariant to scale, translation, and rotation) for shape indication, computed for the largest blob	|<sub>	|<sub>DIPUM function invmoments; http://www.imageprocessingplace.com/|
 |<sub>moment_invariant7	|<sub>seventh moment invariant (invariant to scale, translation, and rotation) for shape indication, , computed for the largest blob	|<sub>	|<sub>DIPUM function invmoments; http://www.imageprocessingplace.com/|
 |<sub>numBlobs	|<sub>number of separate connected blobs in ROI	|<sub>NA	|<sub>|
-|<sub>shapehist_kurtosis_normEqD	|<sub>	|<sub>	|<sub>|
-|<sub>shapehist_mean_normEqD	|<sub>	|<sub>	|<sub>|
-|<sub>shapehist_median_normEqD	|<sub>	|<sub>	|<sub>|
-|<sub>shapehist_mode_normEqD	|<sub>	|<sub>	|<sub>|
-|<sub>shapehist_skewness_normEqD	|<sub>	|<sub>	|<sub>|
+|<sub>shapehist_kurtosis _normEqD	|<sub>	|<sub>	|<sub>|
+|<sub>shapehist_mean _normEqD	|<sub>	|<sub>	|<sub>|
+|<sub>shapehist_median _normEqD	|<sub>	|<sub>	|<sub>|
+|<sub>shapehist_mode _normEqD	|<sub>	|<sub>	|<sub>|
+|<sub>shapehist_skewness _normEqD	|<sub>	|<sub>	|<sub>|
 |<sub>summedArea	|<sub>Area summed for all blobs	|<sub>squared pixels	|<sub>MATLAB regionprops function|
 |<sub>summedBiovolume	|<sub>Biovolume summed for all blobs	|<sub>cubed pixels	|<sub>MATLAB regionprops function|
 |<sub>summedConvexArea	|<sub>ConvexArea summed for all blobs	|<sub>squared pixels	|<sub>MATLAB regionprops function|
