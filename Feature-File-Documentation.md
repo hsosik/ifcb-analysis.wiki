@@ -234,10 +234,10 @@ v2 Feature File Content Description
 |<sub>HOG79	|<sub>sequential element of Histogram of Oriented Gradients (shape feature descriptors) for ROI	|<sub>	|<sub>HOG.m by O. Ludwig; MathWorks File Exchange; https://www.mathworks.com/matlabcentral/fileexchange/28689-hog-descriptor-for-matlab/content/HOG.m|
 |<sub>HOG80	|<sub>sequential element of Histogram of Oriented Gradients (shape feature descriptors) for ROI	|<sub>	|<sub>HOG.m by O. Ludwig; MathWorks File Exchange; https://www.mathworks.com/matlabcentral/fileexchange/28689-hog-descriptor-for-matlab/content/HOG.m|
 |<sub>HOG81	|<sub>sequential element of Histogram of Oriented Gradients (shape feature descriptors) for ROI	|<sub>	|<sub>HOG.m by O. Ludwig; MathWorks File Exchange; https://www.mathworks.com/matlabcentral/fileexchange/28689-hog-descriptor-for-matlab/content/HOG.m|
-|<sub>Area_over_PerimeterSquared	|<sub>Area divided by squared Perimeter	|<sub>	|<sub>computed from MATLAB regionprops function output|
+|<sub>Area_over_ PerimeterSquared	|<sub>Area divided by squared Perimeter	|<sub>	|<sub>computed from MATLAB regionprops function output|
 |<sub>Area_over_Perimeter	|<sub>Area divided by Perimeter	|<sub>	|<sub>computed from MATLAB regionprops function output|
 |<sub>H90_over_Hflip	|<sub>H90 divided by Hflip	|<sub>	|<sub>computed from HausdorffDist.m output|
 |<sub>H90_over_H180	|<sub>H90 divided by H180	|<sub>	|<sub>computed from HausdorffDist.m output|
 |<sub>Hflip_over_H180	|<sub>Hflip divided by H180	|<sub>	|<sub>computed from HausdorffDist.m output|
 |<sub>summedConvexPerimeter _over_Perimeter	|<sub>summedConvexPerimeter divided by Perimeter	|<sub>	|<sub>computed from MATLAB regionprops function output|
-|<sub>rotated_BoundingBox_solidity	|<sub>solidity of the bounding box for the blob after rotation to horizontally align the major axis	|<sub>	|<sub>MATLAB regionprops function|
+|<sub>rotated_BoundingBox _solidity	|<sub>solidity of the bounding box for the blob after rotation to horizontally align the major axis	|<sub>	|<sub>MATLAB regionprops function|
