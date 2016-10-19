@@ -239,5 +239,5 @@ v2 Feature File Content Description
 |<sub>H90_over_Hflip	|<sub>H90 divided by Hflip	|<sub>	|<sub>computed from HausdorffDist.m output|
 |<sub>H90_over_H180	|<sub>H90 divided by H180	|<sub>	|<sub>computed from HausdorffDist.m output|
 |<sub>Hflip_over_H180	|<sub>Hflip divided by H180	|<sub>	|<sub>computed from HausdorffDist.m output|
-|<sub>summedConvexPerimeter_over_Perimeter	|<sub>summedConvexPerimeter divided by Perimeter	|<sub>	|<sub>computed from MATLAB regionprops function output|
+|<sub>summedConvexPerimeter _over_Perimeter	|<sub>summedConvexPerimeter divided by Perimeter	|<sub>	|<sub>computed from MATLAB regionprops function output|
 |<sub>rotated_BoundingBox_solidity	|<sub>solidity of the bounding box for the blob after rotation to horizontally align the major axis	|<sub>	|<sub>MATLAB regionprops function|
