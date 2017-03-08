@@ -115,7 +115,7 @@ See example call by typing help on the MATLAB command line:
 
 ## Summarize random forest classification results by class
 
-Once a set of classifier output files exist, they are summarized (in one mat-file) according to the number of targets identified in each class for each time point. Results are reported counting each targets winning class as the one with the highest score, and also counting only those targets whose highest score exceeds the threshold for maximum accuracy for that class (if not, the target counted as "unclassified").
+Once a set of classifier output files exist, they are summarized (in one mat-file) according to the number of targets identified in each class for each time point. Results are reported counting each target's winning class as the one with the highest score, and also counting only those targets whose highest score exceeds the threshold for maximum accuracy for that class (if not, the target counted as "unclassified").
 
 Start function where user must specify data access locations as input:
 
