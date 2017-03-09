@@ -38,7 +38,7 @@ ml = IFCB_volume_analyzed( myfiles )
 
 ## Extract the date and time from a sample file name and convert it to MATLAB serial date numbers (for convenient plotting, for instance)
 
-Use the function **IFCB_file2date**, which accepts as input one file name (either full path on disk or web services URL) or a list of file names (in which as the output is a vector of the same length)
+Use the function **IFCB_file2date**, which accepts as input one file name or a list of file names (in which as the output is a vector of the same length)
 
 Like this for one file at a time:
 
