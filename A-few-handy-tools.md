@@ -42,11 +42,11 @@ Use the function **IFCB_file2date**, which accepts as input one file name (eithe
 
 Like this for one file at a time:
 
-IFCB_file2date('D20141118T234705_IFCB102')
+IFCB_file2date( 'D20141118T234705_IFCB102' )
 
 Or input a list of file names:
 
-myfiles = {'D20141118T234705_IFCB102'; 'D20141106T132705_IFCB102'}
+myfiles = { 'D20141118T234705_IFCB102'; 'D20141106T132705_IFCB102' }
 
-IFCB_file2date(myfiles)
+IFCB_file2date( myfiles  )
 
