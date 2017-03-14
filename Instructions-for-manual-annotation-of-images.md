@@ -45,7 +45,7 @@ Assume there will be more than one user of an IFCB data set or time series. Even
 
 ***  
 
-#**Edit Configuration**
+# **Edit Configuration**
 
 These instructions assume a blank slate in the configuration editor (default configuration), or that you have not previously used Manual Classify on your computer. At any time, you can return to the default configuration from the configuration editor menu:  **File -> Reset default configuration (Ctrl +R).** 
 > Note: If you already have a saved configuration file, proceed to [Saving and Loading Configuration Files](#saving-and-loading-configuration-files)
@@ -273,24 +273,24 @@ _classlist_ : matrix containing annotation results, one row for each image (ROI)
 ***
 # **Troubleshooting**  
 
-####* Some items appear off the top, bottom, or sides of the ManageMCconfig or the Manual Classify window  
+#### * Some items appear off the top, bottom, or sides of the ManageMCconfig or the Manual Classify window  
 
 1. Quit manual classify and Exit from MATLAB. 
 1. Adjust your screen resolution to the highest resolution available.
 1. In MSWindows, ensure that your display options have "size of text, apps, and other items" set to 100% (or less).    
 1. Open MATLAB again and run startMC. 
 
-####* Errors occur that prevent the Edit Configuration screen successfully displaying  
+#### * Errors occur that prevent the Edit Configuration screen successfully displaying  
 
 1. Restart with the default configuration: **startMC('default)**  
 1. Then load and edit an existing configuration, if desired ([Saving and Loading Configuration Files](#saving-and-loading-configuration-files)).
 
-####* Nothing happens when I click the **Start Manual Classify** button from the startMC panel.  
+#### * Nothing happens when I click the **Start Manual Classify** button from the startMC panel.  
 
 1. Return to the Edit Configuration panel and make sure one or more categories are highlighted (for display) in the class list pane.  
 1. If the problem persists: You may have no images to display in the selected categories. This will be reported on the MATLAB command line with the message “No images in class:”. Return to Edit Configuration and choose new categories or new ROI files. 
 
-####* Somehow I got errors and now I cannot close one or more of the startMC windows. The *Quit* options do not work. 
+#### * Somehow I got errors and now I cannot close one or more of the startMC windows. The *Quit* options do not work. 
 1. On the MATLAB command line where you originally typed `startMC`, now type `close all force`. 
 2. After all the windows close, type `startMC` on the command line to try again.  
 ***
