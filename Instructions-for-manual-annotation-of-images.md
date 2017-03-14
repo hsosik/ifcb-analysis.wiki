@@ -1,4 +1,4 @@
-#Quick Topic Links:  
+## Quick Topic Links:  
 [[Advice to users|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#advice-to-users-1]]  
 [[Getting Started|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#getting-started]]  
 [[Configuration Editor|https://github.com/hsosik/ifcb-analysis/wiki/Instructions-for-manual-annotation-of-images#edit-configuration]]  
