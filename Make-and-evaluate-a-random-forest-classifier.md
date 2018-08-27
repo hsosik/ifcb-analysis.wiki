@@ -52,13 +52,15 @@ Start function where user must specify data access locations and number of trees
 
 /ifcb-analysis/classification/make_TreeBaggerClassifier_user_training.m
 
-The function **make_TreeBaggerClassifier_user_training** takes three input variables: 
+The function **make_TreeBaggerClassifier_user_training** takes four input variables: 
 
 1. string specifying local directory for compiled training set (features) and classifier output, 
 
 2. string specifying name of file that contains your training features, 
 
-3. number of decision trees to include in the assemblage (forest). 
+3. string specifying leading characters of the file name for the saved classifier (the leading characters will be automatically appended with current date), 
+
+4. number of decision trees to include in the assemblage (forest). 
 
 See example call by typing help on the MATLAB command line:
 
