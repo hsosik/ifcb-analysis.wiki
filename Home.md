@@ -21,6 +21,7 @@ Plus optional but highly recommended:
 * [[Get code using git command-line tools for Linux or Mac]]
 
 ## How use the code:
+* [IFCB workflow overview chart](https://github.com/hsosik/ifcb-analysis/raw/master/Development/IFCB%20workflow%20chart.png)
 * [Flow chart for IFCB data processing](https://beagle.whoi.edu/redmine/attachments/download/1724/IFCB_proc_flowchart_2014.pdf)
 * [Overview](./Blob-extraction,-feature-extraction,-and-classifier-application#Overview)
 * [Access to test data and products](./Blob-extraction,-feature-extraction,-and-classifier-application#access-to-test-data-and-products)
