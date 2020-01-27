@@ -282,7 +282,7 @@ _classlist_ : matrix containing annotation results, one row for each image (ROI)
 
 #### * Errors occur that prevent the Edit Configuration screen successfully displaying  
 
-1. Restart with the default configuration: **startMC('default)**  
+1. Restart with the default configuration: **startMC('default')**  
 1. Then load and edit an existing configuration, if desired ([Saving and Loading Configuration Files](#saving-and-loading-configuration-files)).
 
 #### * Nothing happens when I click the **Start Manual Classify** button from the startMC panel.  
