@@ -1,6 +1,43 @@
-v2 Feature File Content Description
+1. [v4 Feature File Content Description](#v4-Feature-Descriptions)
+2. [v2 Feature File Content Description](#v2-Feature-Descriptions)
 
-# UNDER CONSTRUCTION - PLEASE BE PATIENT WHILE WE FINALIZE CONTENT AND WORK OUT FORMATTING ISSUES
+## v4 Feature Descriptions
+
+|<sub> Fea v2 label |<sub> Description |<sub> Units |<sub> Additional resources| 
+| --- | --------- | --- | ------ |
+|<sub>roi_number	|<sub>Region of interest (ROI) number, consecutive from original data acquisition	|<sub>NA	|<sub>|
+|<sub>Area	|<sub>cross-sectional area of largest contiguous blob in ROI	|<sub>squared pixels	|<sub>MATLAB regionprops function|
+|<sub>Biovolume	|<sub>volume estimate for the largest blob, assuming cross-sections in the third dimension are locally circular (solid of revolution for simple shapes; distance map based for complex shapes)	|<sub>cubed pixels	|<sub>Moberg and Sosik 2012; doi: 10.4319/lom.2012.10.278|
+|<sub>BoundingBox_xwidth	|<sub>dimension along the x-axis of the smallest rectangle containing the largest blob	|<sub>pixels	|<sub>MATLAB regionprops function|
+|<sub>BoundingBox_ywidth	|<sub>dimension along the y-axis of the smallest rectangle containing the largest blob	|<sub>pixels	|<sub>MATLAB regionprops function|
+|<sub>ConvexArea	|<sub>area of the smallest convex polygon that can contain the largest blob (area of the convex hull)	|<sub>squared pixels	|<sub>MATLAB regionprops function|
+|<sub>ConvexPerimeter	|<sub>perimeter of the smallest convex polygon that can contain the largest blob	|<sub>pixels	|<sub>MATLAB regionprops function; computed from ConvexHull|
+|<sub>Eccentricity	|<sub>eccentricity of the ellipse that has the same second-moments as the largest blob (0 = circle, 1 = line segment)	|<sub>dimension- less	|<sub>MATLAB regionprops function|
+|<sub>EquivDiameter	|<sub>diameter of circle with same area as largest blob	|<sub>pixels	|<sub>MATLAB regionprops function|
+|<sub>Extent	|<sub>area divided by the area of the bounding box	|<sub>pixels	|<sub>MATLAB regionprops function|
+|<sub>MajorAxisLength	|<sub>length of the major axis of the ellipse that has the same normalized second central moment as the region	|<sub>pixels	|<sub>MATLAB regionprops function|
+|<sub>MinorAxisLength	|<sub>length of the minor axis of the ellipse that has the same normalized second central moment as the region	|<sub>pixels	|<sub>MATLAB regionprops function|
+|<sub>Orientation	|<sub>angle between the x-axis and the major axis of the ellipse that has the same second-moments as the blob	|<sub>degrees	|<sub>MATLAB regionprops function|
+|<sub>Perimeter	|<sub>distance around the boundary of the largest blob	|<sub>pixels	|<sub>implementation of Benkrid and Crookes (2000) estimator|
+|<sub>RepresentativeWidth |<sub>representative width of the largest blob, computed from shortest transects between perimeter edges, associated with distance map biovolume algorithm |<sub>pixels	|<sub>Moberg and Sosik 2012; doi: 10.4319/lom.2012.10.278|
+|<sub>Solidity	|<sub>proportion of the pixels in its convex hull that are also in the largest blob (Area/ConvexArea)	|<sub>dimension- less	|<sub>MATLAB regionprops function|
+|<sub>SurfaceArea|<sub>surface area estimate for the largest blob, assuming cross-sections in the third dimension are locally circular (solid of revolution for simple shapes; distance map based for complex shapes)	|<sub>squared pixels	|<sub>adapted from Moberg and Sosik 2012; doi: 10.4319/lom.2012.10.278|
+|<sub>maxFeretDiameter|<sub>maximum distance between any two points along the boundary of the largest blob ("caliper diameter")	|<sub>pixels	|<sub> computed from ConvexHull|
+|<sub>minFeretDiameter|<sub>minimum distance between any two points along the boundary of the largest blob	|<sub>pixels	|<sub> computed from ConvexHull|
+|<sub>numBlobs	|<sub>number of separate connected blobs in ROI	|<sub>NA	|<sub>|
+|<sub>summedArea	|<sub>Area summed for all blobs	|<sub>squared pixels	|<sub>MATLAB regionprops function|
+|<sub>summedBiovolume	|<sub>Biovolume summed for all blobs	|<sub>cubed pixels	|<sub>Moberg and Sosik 2012; doi: 10.4319/lom.2012.10.278|
+|<sub>summedConvexArea	|<sub>ConvexArea summed for all blobs	|<sub>squared pixels	|<sub>MATLAB regionprops function|
+|<sub>summedConvexPerimeter	|<sub>ConvexPerimeter summed for all blobs	|<sub>pixels	|<sub>MATLAB regionprops function|
+|<sub>summedMajorAxisLength	|<sub>MajorAxisLength summed for all blobs	|<sub>pixels	|<sub>MATLAB regionprops function|
+|<sub>summedMinorAxisLength	|<sub>MinorAxisLength summed for all blobs	|<sub>pixels	|<sub>MATLAB regionprops function|
+|<sub>summedPerimeter	|<sub>Perimeter summed for all blobs	|<sub>pixels	|<sub>MATLAB regionprops function|
+|<sub>summedSurfaceArea	|<sub>Surface area summed for all blobs	|<sub>squared pixels	|<sub> adapted from Moberg and Sosik 2012; doi: 10.4319/lom.2012.10.278|
+|<sub>Area_over_PerimeterSquared	|<sub>Area divided by squared Perimeter	|<sub>dimension- less |<sub>computed from MATLAB regionprops function output|
+|<sub>Area_over_Perimeter	|<sub>Area divided by perimeter	|<sub>pixels	|<sub>computed from MATLAB regionprops function output|
+|<sub>summedConvexPerimeter_over_Perimeter |<sub>summed convex perimeter divided by Perimeter	|<sub>dimension- less |<sub>computed from MATLAB regionprops function output|
+
+## v2 Feature Descriptions
 
 |<sub> Fea v2 label |<sub> Description |<sub> Units |<sub> Additional resources| 
 | --- | --------- | --- | ------ |
